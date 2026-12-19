@@ -49,8 +49,9 @@ Rules:
 - The orchestrating session (running `/create-video`) should be on Opus.
 
 ## Command
-- `/create-video <path to original>` (`.claude/commands/create-video.md`) runs the whole pipeline above.
-  The output folder is **the original video's folder**: `<video name>_clip.mp4` + `<video name>_clip.mlt` are saved next to it.
+- Put originals in `originalvideo/` (`C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\originalvideo\`).
+- `/create-video [file name or path]` (`.claude/commands/create-video.md`) runs the whole pipeline above.
+  With no argument it uses the video in `originalvideo/`. The output folder is **the original video's folder** (usually `originalvideo/`): `<video name>_clip.mp4` + `<video name>_clip.mlt` are saved next to it.
 
 ## Output: exactly 2 files per clip (in `output/<name>/`, or next to the original when using /create-video)
 - `output/<name>/<name>.mp4`: the result clip (1080x1920, H.264 + AAC 48 kHz)
