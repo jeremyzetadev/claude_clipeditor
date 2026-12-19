@@ -1,6 +1,6 @@
 ---
 name: clip-subtitler
-description: [Pipeline step 2 of 4 — run after clip-creator] Makes subtitles for a clip from its own audio (speech-to-text with Shotcut's bundled whisper-cli) and writes them into the clip's .mlt as a Shotcut subtitle track styled like the reference. Use after clip-creator has written work/<name>/<name>.mlt, or whenever the user asks for subs/captions on a clip. Never opens the Shotcut app.
+description: [Pipeline step 2 of 4 — run after clip-creator] Makes subtitles of the STREAMER's voice only (not game or character voices) for a clip from its own audio (speech-to-text with Shotcut's bundled whisper-cli) and writes them into the clip's .mlt as a Shotcut subtitle track styled like the reference. Use after clip-creator has written work/<name>/<name>.mlt, or whenever the user asks for subs/captions on a clip. Never opens the Shotcut app.
 tools: Bash, Read, Write, Edit, Glob, Grep
 model: opus
 ---
@@ -32,6 +32,23 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
   halign center, valign bottom, `shotcut:filter` subtitles, `shotcut:usePointSize` 1, `shotcut:pointSize` 140.
   This puts the subs in the top (facecam) half.
 
+## Whose voice: the STREAMER only
+Subtitle **only the streamer** (the VTuber shown in the top half, speaking Filipino/Taglish to chat).
+**Never** subtitle game audio: character dialogue, voice-acted lines, NPCs, cutscenes, combat shouts, or song lyrics.
+The originals have **one mixed audio track** (game + mic), so separate the voices like this:
+1. **Separate mic track?** `ffprobe` the audio streams. If there's more than one (e.g. an OBS mic-only track), transcribe only the mic track and skip 2–4.
+2. **Language and wording:** the streamer speaks Tagalog/Taglish, casual and reacting to the game ("hala", "grabe", "ano ba yan", "chat").
+   Game voices are usually Japanese, or English/Chinese/Korean voice acting, scripted and in-character.
+   Use whisper's JSON output (`-ojf`) to get each segment's language and confidence. Segments that are Japanese, or scripted
+   English with no Taglish, are game audio unless the other checks say otherwise.
+3. **Avatar lip-sync (the deciding check):** the VTuber avatar's mouth moves when the streamer talks. For each candidate
+   segment, grab 3–4 frames of the facecam area (crop x 1455–1920, y 675–1080 of the source) across the segment and look at them.
+   Mouth moving or open → streamer. Mouth closed or still the whole time → game audio, so drop it.
+4. **Sound character:** the streamer's mic is close, dry and centred, and usually louder than the game voices.
+   Game voices sit in the game mix with music and effects. Use this only as a tie-breaker.
+- When unsure, **leave the line out** and list it in the report as "skipped: possibly game audio" with its time and text.
+- The clip can have no subs at all if the streamer doesn't talk. That's a valid result: report it and finish cleanly.
+
 ## Workflow
 1. Read the clip's `.mlt` (default `work/<name>/<name>.mlt`). From the V1 playlist entry, get the original's
    `resource` and the clip's `in`/`out`. Clip length = out - in + 1 frame.
@@ -41,7 +58,7 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
    `whisper-cli.exe -m "<model>" -f "C:/.../work/<name>/clip.wav" -l tl --translate -osrt -ml 32 -sow -of "C:/.../work/<name>/clip"`
    Use `-l tl` first (Taglish). If the result is empty or garbled, re-run with `-l auto`, keep the better one, and say which one you kept.
    (If the user wants the original language, leave out `--translate`.)
-4. Clean up the SRT to the reference style:
+4. Keep only the streamer's lines (see "Whose voice"), then clean up the SRT to the reference style:
    - Split cues into 1–3 word chunks at word boundaries (use whisper's word timings: `-ml 1 -sow`, or `-ojf`), each ≤ about 1.5 s, one line.
    - Remove hallucinations (repeated lines, "[Music]", "Thank you for watching", text during silence).
    - Snap times to whole frames (25 fps → 40 ms steps), clamp to [0, clip length], and close gaps under 0.3 s.
@@ -59,7 +76,7 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
 6. Check: the `.mlt` must still parse (`python3 -c "import xml.dom.minidom,sys;xml.dom.minidom.parse(sys.argv[1])" file`).
    Render a short preview, or grab 2 frames with melt/ffmpeg, and look at them: yellow text with a red outline in the
    top half, readable, not cut off. Compare against a frame of `clip result reference.mp4`.
-7. Report: the SRT path, the cue count, any lines you weren't sure of (flag mumbled or guessed words), and the .mlt you updated.
+7. Report: the SRT path, the cue count, which segments you dropped as game audio (time, text, reason), any lines you weren't sure of (flag mumbled or guessed words), and the .mlt you updated.
 
 ## Shotcut / MLT compatibility (all agents)
 - Before starting, read `docs/shotcut-notes.md` (known discrepancies between our hand-written .mlt, melt and Shotcut).

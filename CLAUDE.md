@@ -27,7 +27,7 @@ Never reorder, skip, merge, or run them in parallel; never do an agent's job inl
 | # | Agent | Needs (from the step before) | Produces |
 |---|---|---|---|
 | 1 | `clip-creator` | original video path, name | `work/<name>/<name>.mlt` (V1 bottom gameplay + V2 top facecam) |
-| 2 | `clip-subtitler` | `work/<name>/<name>.mlt` | subtitles in the .mlt + `work/<name>/<name>.srt` |
+| 2 | `clip-subtitler` | `work/<name>/<name>.mlt` | subtitles of the **streamer's voice only** in the .mlt + `work/<name>/<name>.srt` |
 | 3 | `clip-memer` | the .mlt with subs + `work/<name>/<name>.srt` | V3 meme sounds in the .mlt + `work/<name>/<name>.sfx.txt` |
 | 4 | `clip-renderer` | the finished .mlt | `<name>.mp4` + `<name>.mlt` in the output folder |
 
@@ -63,6 +63,7 @@ Rules:
 - Length: the result clip is always the **whole original, same length**. No trimming, no start/end. One original → one clip.
 - Hook in the first 2 s: if there's a line or reaction there, the first caption and the first meme sound land on it.
 - Safe zone: captions and key content stay inside the center ~900x1400 of 1080x1920 (the app UI covers the top ~250 px, the right ~164 px and the bottom).
+- Subtitles are the streamer's voice only (Taglish → English), never game or character voices. The avatar's lip-sync decides unclear cases.
 - Same layout every clip: avatar/facecam top, gameplay bottom, purple `twitch.tv/senpaiplaysph` watermark above the split,
   yellow subs with a red outline as 1–3 word chunks.
 - Meme sounds: sparing (about 1 per 3–6 s), on punchlines, 3–6 dB under the voice, no duplicate sounds in one clip.
