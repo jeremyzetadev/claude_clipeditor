@@ -83,10 +83,11 @@ Rules:
 
 ## Git (milestone commits)
 - The remote `origin` (https://github.com/jeremyzetadev/claude_clipeditor, `main`) is a full copy of the project,
-  media included. There's no .gitignore on purpose, so the setup can be rebuilt if this PC is lost.
+  media included (reference videos, sounds, templates), so the setup can be rebuilt if this PC is lost.
+  **Exception:** `.gitignore` excludes `originalvideo/` (originals and their rendered clips change every run, so they're not versioned).
 - After every milestone or big update, use the `milestone-commit` skill (`.claude/skills/milestone-commit/SKILL.md`):
   it reviews, commits and pushes. Milestones: agent/command/skill changes, CLAUDE.md rule changes, reference/template/notes
-  changes, a verified clip render, a verified fix.
+  changes, a verified clip render (commits the agent/profile/notes changes and `work/`; the clip itself stays local in `originalvideo/`), a verified fix.
 
 ## Gotchas
 - Render with `width=1080 height=1920 sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16 progressive=1`.

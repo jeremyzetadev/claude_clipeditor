@@ -6,14 +6,15 @@ description: Commit and push the claude_clipeditor project to GitHub when a mile
 # Milestone commit
 
 The user wants the GitHub remote (`origin` = https://github.com/jeremyzetadev/claude_clipeditor, branch `main`)
-to always be a full copy of this project, media included (there's no .gitignore on purpose).
+to always be a full copy of this project, media included, **except `originalvideo/`** (listed in `.gitignore`: originals and
+their rendered clips change every run). Never force-add anything from `originalvideo/`.
 At each milestone: commit **and** push.
 
 ## When it's a milestone
 - Agents/commands/skills: added, removed, renamed, or their workflow or rules changed
 - CLAUDE.md: rules, pipeline order, quality rules or paths changed
 - `reference/`, `docs/shotcut-notes.md` or the templates changed
-- A clip was rendered successfully (commit its `.mp4` + `.mlt`, and the `work/<name>/` files)
+- A clip was rendered successfully (commit the `work/<name>/` files and any agent/profile/notes updates; the clip `.mp4` + `.mlt` in `originalvideo/` are ignored)
 - A bug or discrepancy was fixed and verified
 - The user asks for it
 Wait until the work is finished and checked (e.g. a render verified), so you don't commit something half-done.
@@ -24,7 +25,7 @@ Wait until the work is finished and checked (e.g. a render verified), so you don
    - No secrets: scan the changed text files for tokens, passwords, API keys or `.env` content. If you find any, stop and ask.
    - Large files: GitHub rejects files over 100 MB and warns over 50 MB. Find them with
      `find . -path ./.git -prune -o -type f -size +50M -print`. If any are over 100 MB, stop and suggest Git LFS before committing.
-3. `git add -A` (the whole project is tracked by design).
+3. `git add -A` (everything except what `.gitignore` excludes: `originalvideo/`).
 4. Commit with a clear milestone message:
    - First line: the milestone, ≤ 72 chars, imperative ("Add clip-memer agent", "Render samplevideo clip").
    - Body: 1–4 lines on what changed and why, and for a clip: its name, length and the agents run.
