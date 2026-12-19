@@ -71,6 +71,13 @@ The originals have **one mixed audio track** (game + mic), so separate the voice
    `whisper-cli.exe -m "<model>" -f "C:/.../work/<name>/win1.wav" -l en -mc 0 -osrt -ojf -of "C:/.../work/<name>/win1_en"`
    Add `--translate` only if the window comes out in Tagalog. Never use `--prompt` (it causes loops; see the profile).
    Use `-ojf` on the kept pass to get word timings for the 1–3 word chunks.
+   - **Optional second opinion (noisy windows):** run `tools/voice_separation/separate.sh "<original>" "work/<name>/sep"` once
+     (Demucs; takes ~15–60 s on the CPU) and transcribe the same windows from `sep/vocals_16k.wav`. Keep whichever pass gives real words.
+     Log in the profile whether it helped. Skip this if the script says the venv is missing.
+   - **Judging between passes:** prefer the version made of real English/Tagalog words or known names (see the profile's
+     vocabulary) over non-words. Example: the passes gave "Habochinko" and "How about Shinko?"; the user confirmed
+     "How about Shinko?". A non-word that matches no language or known name is a mis-hearing: pick the real-word pass,
+     or skip the line if no pass makes sense.
 4. Keep only the streamer's lines (see "Whose voice"), then clean up the SRT to the reference style:
    - Split cues into 1–3 word chunks at word boundaries (use whisper's word timings: `-ml 1 -sow`, or `-ojf`), each ≤ about 1.5 s, one line.
    - Remove hallucinations (repeated lines, "[Music]", "Thank you for watching", text during silence).

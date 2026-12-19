@@ -1,0 +1,143 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2800
+			},
+			"text": " *Splash*",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.999953,
+					"t_dtw": -1
+				},
+				{
+					"text": " *",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,350"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 350
+					},
+					"id": 1853,
+					"p": 0.967713,
+					"t_dtw": -1
+				},
+				{
+					"text": "S",
+					"timestamps": {
+						"from": "00:00:00,350",
+						"to": "00:00:00,690"
+					},
+					"offsets": {
+						"from": 350,
+						"to": 690
+					},
+					"id": 50,
+					"p": 0.210515,
+					"t_dtw": -1
+				},
+				{
+					"text": "pl",
+					"timestamps": {
+						"from": "00:00:00,690",
+						"to": "00:00:01,380"
+					},
+					"offsets": {
+						"from": 690,
+						"to": 1380
+					},
+					"id": 564,
+					"p": 0.995046,
+					"t_dtw": -1
+				},
+				{
+					"text": "ash",
+					"timestamps": {
+						"from": "00:00:01,380",
+						"to": "00:00:02,420"
+					},
+					"offsets": {
+						"from": 1380,
+						"to": 2420
+					},
+					"id": 1299,
+					"p": 0.99827,
+					"t_dtw": -1
+				},
+				{
+					"text": "*",
+					"timestamps": {
+						"from": "00:00:02,420",
+						"to": "00:00:02,790"
+					},
+					"offsets": {
+						"from": 2420,
+						"to": 2790
+					},
+					"id": 9,
+					"p": 0.999973,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_140]",
+					"timestamps": {
+						"from": "00:00:02,800",
+						"to": "00:00:02,800"
+					},
+					"offsets": {
+						"from": 2800,
+						"to": 2800
+					},
+					"id": 50505,
+					"p": 0.99999,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

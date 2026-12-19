@@ -1,0 +1,393 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "auto",
+		"translate": false
+	},
+	"result": {
+		"language": "tl"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2000
+			},
+			"text": " Habochinko.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.449931,
+					"t_dtw": -1
+				},
+				{
+					"text": " Hab",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,600"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 600
+					},
+					"id": 14225,
+					"p": 0.189976,
+					"t_dtw": -1
+				},
+				{
+					"text": "och",
+					"timestamps": {
+						"from": "00:00:00,600",
+						"to": "00:00:01,180"
+					},
+					"offsets": {
+						"from": 600,
+						"to": 1180
+					},
+					"id": 8997,
+					"p": 0.503099,
+					"t_dtw": -1
+				},
+				{
+					"text": "ink",
+					"timestamps": {
+						"from": "00:00:01,190",
+						"to": "00:00:01,780"
+					},
+					"offsets": {
+						"from": 1190,
+						"to": 1780
+					},
+					"id": 475,
+					"p": 0.87015,
+					"t_dtw": -1
+				},
+				{
+					"text": "o",
+					"timestamps": {
+						"from": "00:00:01,780",
+						"to": "00:00:02,000"
+					},
+					"offsets": {
+						"from": 1780,
+						"to": 2000
+					},
+					"id": 78,
+					"p": 0.997893,
+					"t_dtw": -1
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:02,000",
+						"to": "00:00:02,000"
+					},
+					"offsets": {
+						"from": 2000,
+						"to": 2000
+					},
+					"id": 13,
+					"p": 0.347036,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_100]",
+					"timestamps": {
+						"from": "00:00:02,000",
+						"to": "00:00:02,000"
+					},
+					"offsets": {
+						"from": 2000,
+						"to": 2000
+					},
+					"id": 50465,
+					"p": 0.073068,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,000",
+				"to": "00:00:04,000"
+			},
+			"offsets": {
+				"from": 2000,
+				"to": 4000
+			},
+			"text": " It's a Magician?",
+			"tokens": [
+				{
+					"text": " It",
+					"timestamps": {
+						"from": "00:00:02,000",
+						"to": "00:00:02,300"
+					},
+					"offsets": {
+						"from": 2000,
+						"to": 2300
+					},
+					"id": 467,
+					"p": 0.231061,
+					"t_dtw": -1
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:02,300",
+						"to": "00:00:02,600"
+					},
+					"offsets": {
+						"from": 2300,
+						"to": 2600
+					},
+					"id": 311,
+					"p": 0.735312,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:02,650",
+						"to": "00:00:02,750"
+					},
+					"offsets": {
+						"from": 2650,
+						"to": 2750
+					},
+					"id": 257,
+					"p": 0.721684,
+					"t_dtw": -1
+				},
+				{
+					"text": " Mag",
+					"timestamps": {
+						"from": "00:00:02,750",
+						"to": "00:00:03,200"
+					},
+					"offsets": {
+						"from": 2750,
+						"to": 3200
+					},
+					"id": 6395,
+					"p": 0.197843,
+					"t_dtw": -1
+				},
+				{
+					"text": "ician",
+					"timestamps": {
+						"from": "00:00:03,200",
+						"to": "00:00:04,000"
+					},
+					"offsets": {
+						"from": 3200,
+						"to": 4000
+					},
+					"id": 9027,
+					"p": 0.789547,
+					"t_dtw": -1
+				},
+				{
+					"text": "?",
+					"timestamps": {
+						"from": "00:00:04,000",
+						"to": "00:00:04,000"
+					},
+					"offsets": {
+						"from": 4000,
+						"to": 4000
+					},
+					"id": 30,
+					"p": 0.588438,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_200]",
+					"timestamps": {
+						"from": "00:00:04,000",
+						"to": "00:00:04,000"
+					},
+					"offsets": {
+						"from": 4000,
+						"to": 4000
+					},
+					"id": 50565,
+					"p": 0.247494,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,000",
+				"to": "00:00:05,300"
+			},
+			"offsets": {
+				"from": 4000,
+				"to": 5300
+			},
+			"text": " Oh, it's a Midge.",
+			"tokens": [
+				{
+					"text": " Oh",
+					"timestamps": {
+						"from": "00:00:04,000",
+						"to": "00:00:04,180"
+					},
+					"offsets": {
+						"from": 4000,
+						"to": 4180
+					},
+					"id": 876,
+					"p": 0.43569,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:04,180",
+						"to": "00:00:04,360"
+					},
+					"offsets": {
+						"from": 4180,
+						"to": 4360
+					},
+					"id": 11,
+					"p": 0.66822,
+					"t_dtw": -1
+				},
+				{
+					"text": " it",
+					"timestamps": {
+						"from": "00:00:04,360",
+						"to": "00:00:04,540"
+					},
+					"offsets": {
+						"from": 4360,
+						"to": 4540
+					},
+					"id": 309,
+					"p": 0.88587,
+					"t_dtw": -1
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:04,540",
+						"to": "00:00:04,720"
+					},
+					"offsets": {
+						"from": 4540,
+						"to": 4720
+					},
+					"id": 311,
+					"p": 0.997253,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:04,720",
+						"to": "00:00:04,810"
+					},
+					"offsets": {
+						"from": 4720,
+						"to": 4810
+					},
+					"id": 257,
+					"p": 0.982235,
+					"t_dtw": -1
+				},
+				{
+					"text": " M",
+					"timestamps": {
+						"from": "00:00:04,810",
+						"to": "00:00:04,890"
+					},
+					"offsets": {
+						"from": 4810,
+						"to": 4890
+					},
+					"id": 376,
+					"p": 0.447042,
+					"t_dtw": -1
+				},
+				{
+					"text": "idge",
+					"timestamps": {
+						"from": "00:00:04,890",
+						"to": "00:00:05,300"
+					},
+					"offsets": {
+						"from": 4890,
+						"to": 5300
+					},
+					"id": 3815,
+					"p": 0.941663,
+					"t_dtw": -1
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:05,300",
+						"to": "00:00:05,300"
+					},
+					"offsets": {
+						"from": 5300,
+						"to": 5300
+					},
+					"id": 13,
+					"p": 0.657886,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_265]",
+					"timestamps": {
+						"from": "00:00:05,300",
+						"to": "00:00:05,300"
+					},
+					"offsets": {
+						"from": 5300,
+						"to": 5300
+					},
+					"id": 50630,
+					"p": 0.875518,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

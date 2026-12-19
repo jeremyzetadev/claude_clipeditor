@@ -106,7 +106,7 @@
     <filter id="filter_sfx0">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
-      <property name="level">-13</property>
+      <property name="level">-11</property>
       <property name="mlt_service">volume</property>
       <property name="shotcut:filter">audioGain</property>
     </filter>
@@ -125,7 +125,7 @@
     <filter id="filter_sfx1">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
-      <property name="level">-6</property>
+      <property name="level">-3</property>
       <property name="mlt_service">volume</property>
       <property name="shotcut:filter">audioGain</property>
     </filter>
@@ -144,7 +144,7 @@
     <filter id="filter_sfx2">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
-      <property name="level">-21</property>
+      <property name="level">-18</property>
       <property name="mlt_service">volume</property>
       <property name="shotcut:filter">audioGain</property>
     </filter>
@@ -152,11 +152,11 @@
   <playlist id="playlist2">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V3</property>
-    <entry producer="chain2" in="00:00:00.000" out="00:00:01.160"/>
-    <blank length="00:00:02.840"/>
-    <entry producer="chain3" in="00:00:00.280" out="00:00:01.840"/>
-    <blank length="00:00:03.960"/>
-    <entry producer="chain4" in="00:00:00.000" out="00:00:00.880"/>
+    <entry producer="chain2" in="00:00:00.000" out="00:00:00.920"/>
+    <blank length="00:00:03.080"/>
+    <entry producer="chain3" in="00:00:00.240" out="00:00:02.000"/>
+    <blank length="00:00:04.120"/>
+    <entry producer="chain4" in="00:00:00.080" out="00:00:00.600"/>
   </playlist>
   <tractor id="tractor1" title="Shotcut version 26.2.26" in="00:00:00.000" out="00:00:10.480">
     <property name="shotcut">1</property>
@@ -245,35 +245,43 @@
       <property name="mlt_service">subtitle_feed</property>
       <property name="shotcut:hidden">1</property>
       <property name="text">1
-00:00:07,160 --&gt; 00:00:07,560
-is it a
+00:00:05,840 --&gt; 00:00:06,480
+how about
 
 2
-00:00:07,560 --&gt; 00:00:08,880
-like magician?
+00:00:06,480 --&gt; 00:00:07,560
+Shinko?
 
 3
-00:00:08,880 --&gt; 00:00:09,560
-oh, it's a
+00:00:07,560 --&gt; 00:00:08,120
+is it a
 
 4
+00:00:08,120 --&gt; 00:00:09,040
+like magician?
+
+5
+00:00:09,040 --&gt; 00:00:09,560
+oh, it's a
+
+6
 00:00:09,560 --&gt; 00:00:10,480
-mage
+mage!
 </property>
     </filter>
     <filter id="filter4" out="00:00:10.480">
       <property name="geometry">173 -23 1493 224 1</property>
       <property name="family">Verdana</property>
-      <property name="size">186</property>
-      <property name="weight">400</property>
+      <property name="size">196</property>
+      <property name="weight">700</property>
       <property name="style">normal</property>
       <property name="fgcolour">#ffffc927</property>
       <property name="bgcolour">#00000000</property>
-      <property name="olcolour">#aaff0000</property>
+      <property name="olcolour">#ffe01000</property>
       <property name="pad">0</property>
       <property name="halign">center</property>
       <property name="valign">bottom</property>
-      <property name="outline">5</property>
+      <property name="outline">11</property>
       <property name="underline">0</property>
       <property name="strikethrough">0</property>
       <property name="opacity">1.0</property>

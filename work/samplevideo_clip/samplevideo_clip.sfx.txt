@@ -1,9 +1,11 @@
-samplevideo_clip - V3 meme sounds (clip 10.52 s, 25 fps)
-Speech loudness (streamer section 5.6-10.5 s): -25.2 LUFS; target for sounds about -30 LUFS (4.5-5 dB under).
+samplevideo_clip - V3 meme sound cues (clip-memer, 2026-12-19, re-run)
+Clip: 263 frames @ 25 fps (length 00:00:10.520, tractor out 00:00:10.480)
+Speech loudness (5.84-10.48 s, with music under it): -21.9 LUFS. Target for sounds: about 3-6 dB under.
 
-time (start-end)   sound file (reference/memesounds/)              in-out (file)   gain    reason
-00:00:00.000-01.200  sfx/whoosh(zoominout).mp3                    0.000-1.160     -13 dB  hook: whoosh peak (~0.3 s) lands on the hard cut from the SWORDSMAN title card to gameplay at 0.32 s
-00:00:04.040-05.640  Anime WOW - Sound Effect (HD).mp3            0.280-1.840     -6 dB   amazed: camera cut to the front view of the new green-haired character after the transformation (music-only section); ends before the streamer speaks at 5.68 s
-00:00:09.600-10.520  Vine Boom sound effect meme.mp3              0.000-0.880     -21 dB  punchline/reveal: "oh, it's a | MAGE" with the MAGE class title on screen; boom hits ~9.7 s and rings out over the end of "Mage" (9.64-10.07); tail trimmed at clip end
+time (timeline)          | file                                         | src in-out    | gain   | sound LUFS after gain | reason
+00:00:00.000-00:00:00.920 | sfx/whoosh(zoominout).mp3                    | 0.000-0.920   | -11 dB | ~-27.7 | Hook: the whoosh peaks at ~0.3 s, right on the hard cut from the title card (~0.32 s)
+00:00:04.040-00:00:05.800 | Anime WOW - Sound Effect (HD).mp3            | 0.240-2.000   | -3 dB  | ~-27.2 | The new green-haired character turns to the camera after the transformation (~4.0-4.16 s). The 0.24 s of leading silence is trimmed so the WOW is heard on the turn, and the tail is cut before "how about" (5.84)
+00:00:09.960-00:00:10.480 | Vine Boom sound effect meme.mp3              | 0.080-0.600   | -18 dB | ~-27.2 | Punchline "mage!": the speech ends ~10.0 s and the boom hit lands at ~10.06-10.08 s, just after the word, over the MAGE card. Trimmed to end on the tractor out
 
-Duplicates: Anime WOW and Hell's Kitchen are different files (md5 differs); only Anime WOW used. No duplicate pairs used.
+Spacing: 0.0 / 4.04 / 9.96 s (gaps of 4 s and 6 s). No duplicate pairs used (no Hell's Kitchen with the WOW).
+Changes from the previous run: WOW -6 -> -3 dB and the lead-in is trimmed; the boom moved from 9.60 (on "mage") to 9.96 (after "mage"), -21 -> -18 dB; the whoosh is -13 -> -11 dB.
