@@ -20,7 +20,13 @@ Create a clip from this video: $ARGUMENTS
 ## 2. Set up the names
 - `<name>` = the video's file name without extension + `_clip` (e.g. `stream1.mp4` → `stream1_clip`).
 - **Output folder = the folder of the original video** (not `output/`).
-- If `<name>.mp4` or `<name>.mlt` already exists there, use `<name>_v2`, `_v3`, ... Never overwrite.
+- **Re-run = replace.** If `<name>.mp4` and/or `<name>.mlt` already exist in the output folder (from an earlier run of this
+  same original), **delete them** before starting the pipeline, and say which files you deleted. The new run writes fresh
+  ones with the same names (no `_v2`). Delete only those two exact files: never the original video or anything else.
+  (Old versions stay in git history.)
+- **Clean the work folder at the start of every run:** delete everything inside the project's `work/` folder (all
+  subfolders from any earlier clip) before step 1, so no leftover srt, sfx, wav or frames interfere with this edit.
+  Only touch `<project>/work/`: never `originalvideo/`, `reference/`, `templates/` or anything else.
 - Working files go in the project's `work/<name>/` as usual.
 
 ## 3. Run the pipeline, strictly in the order from CLAUDE.md, one agent at a time

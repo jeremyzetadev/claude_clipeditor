@@ -500,16 +500,16 @@ Oh!
     <filter id="filter4" out="00:00:29.400">
       <property name="geometry">173 -23 1493 224 1</property>
       <property name="family">Verdana</property>
-      <property name="size">186</property>
-      <property name="weight">400</property>
+      <property name="size">196</property>
+      <property name="weight">700</property>
       <property name="style">normal</property>
       <property name="fgcolour">#ffffc927</property>
       <property name="bgcolour">#00000000</property>
-      <property name="olcolour">#aaff0000</property>
+      <property name="olcolour">#ffe01000</property>
       <property name="pad">0</property>
       <property name="halign">center</property>
       <property name="valign">bottom</property>
-      <property name="outline">5</property>
+      <property name="outline">11</property>
       <property name="underline">0</property>
       <property name="strikethrough">0</property>
       <property name="opacity">1.0</property>

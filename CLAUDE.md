@@ -53,6 +53,7 @@ Rules:
 - Put originals in `originalvideo/` (`C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\originalvideo\`).
 - `/create-video [file name or path]` (`.claude/commands/create-video.md`) runs the whole pipeline above.
   With no argument it uses the video in `originalvideo/`. The output folder is **the original video's folder** (usually `originalvideo/`): `<video name>_clip.mp4` + `<video name>_clip.mlt` are saved next to it.
+  Every run **empties `work/` first** (leftovers from earlier clips are removed). Re-running on the same original also **deletes the old clip .mp4 + .mlt** first, then makes fresh ones with the same names.
 
 ## Output: exactly 2 files per clip (in `output/<name>/`, or next to the original when using /create-video)
 - `output/<name>/<name>.mp4`: the result clip (1080x1920, H.264 + AAC 48 kHz)
@@ -63,9 +64,10 @@ Rules:
 - Length: the result clip is always the **whole original, same length**. No trimming, no start/end. One original → one clip.
 - Hook in the first 2 s: if there's a line or reaction there, the first caption and the first meme sound land on it.
 - Safe zone: captions and key content stay inside the center ~900x1400 of 1080x1920 (the app UI covers the top ~250 px, the right ~164 px and the bottom).
-- Subtitles are the streamer's voice only (Taglish → English), never game or character voices. The avatar's lip-sync decides unclear cases.
+- Subtitles are the streamer's voice only (English/Taglish → English), never game or character voices. The avatar's lip-sync decides unclear cases.
+- `docs/streamer-voice-profile.md` is the learning file for his voice: clip-subtitler reads it first and updates it after every clip. A few missed mumbled words are OK.
 - Same layout every clip: avatar/facecam top, gameplay bottom, purple `twitch.tv/senpaiplaysph` watermark above the split,
-  yellow subs with a red outline as 1–3 word chunks.
+  thick yellow subs (Verdana 700, size 196) with a solid red-orange outline (11), as 1–3 word chunks.
 - Meme sounds: sparing (about 1 per 3–6 s), on punchlines, 3–6 dB under the voice, no duplicate sounds in one clip.
 - One render, at the end, from the final .mlt, giving exactly 2 output files.
 

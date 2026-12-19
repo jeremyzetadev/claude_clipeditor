@@ -27,10 +27,18 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
   (the result reference shows "what?", "we're a", "oh she's", "OMG"). A sentence is split into several of these chunks.
 - Times are relative to the **clip start** (0 = first frame of the clip), SRT format `HH:MM:SS,mmm`.
 - The last cue ends at the main tractor `out` (clip length minus 1 frame). A cue ending after `out` is never shown by melt.
-- Style (`subtitle` filter): family Verdana, size 186, weight 400, fgcolour `#ffffc927` (yellow),
-  bgcolour `#00000000`, olcolour `#aaff0000` (red), outline 5, geometry `173 -23 1493 224 1`,
+- Style (`subtitle` filter, **thick and easy to read**, set 2026-12-19): family Verdana, size 196, **weight 700**, fgcolour `#ffffc927` (yellow),
+  bgcolour `#00000000`, olcolour `#ffe01000` (solid red-orange), **outline 11**, geometry `173 -23 1493 224 1`,
   halign center, valign bottom, `shotcut:filter` subtitles, `shotcut:usePointSize` 1, `shotcut:pointSize` 140.
   This puts the subs in the top (facecam) half.
+
+## Streamer voice profile (read first, update last)
+`docs/streamer-voice-profile.md` holds what we've learned about this streamer: his language mix, mic fingerprint,
+the whisper settings that work, his vocabulary and names, common mis-hearings, and a learning log.
+- **Before transcribing:** read it and use its settings and vocabulary. The settings there override the defaults below.
+- **After the clip:** add what you learned: new words or names, new mis-hearings, which setting worked or failed, and a
+  one-line learning-log entry. If the user later corrects a line, record the correction there too.
+- Skipping a few mumbled or masked words is OK. Don't invent text to fill gaps.
 
 ## Whose voice: the STREAMER only
 Subtitle **only the streamer** (the VTuber shown in the top half, speaking Filipino/Taglish to chat).
@@ -54,10 +62,15 @@ The originals have **one mixed audio track** (game + mic), so separate the voice
    `resource` and the clip's `in`/`out`. Clip length = out - in + 1 frame.
 2. Pull the clip's audio only (not the meme-sound track) as 16 kHz mono WAV into `work/<name>/`:
    `ffmpeg.exe -y -ss <in> -to <out> -i "<original>" -vn -ac 1 -ar 16000 "C:/.../work/<name>/clip.wav"`
-3. Transcribe and translate:
-   `whisper-cli.exe -m "<model>" -f "C:/.../work/<name>/clip.wav" -l tl --translate -osrt -ml 32 -sow -of "C:/.../work/<name>/clip"`
-   Use `-l tl` first (Taglish). If the result is empty or garbled, re-run with `-l auto`, keep the better one, and say which one you kept.
-   (If the user wants the original language, leave out `--translate`.)
+3. Analyze, then transcribe (follow the voice profile):
+   - **Find speech windows:** the avatar's lip-sync (frames every ~0.25 s) plus loudness per 0.25 s. Mark the stretches where his
+     mouth moves, including under music.
+   - **Cut each window** (about 0.5 s of padding) from the plain 16 kHz mono audio and transcribe each one on its own with `-mc 0`,
+     languages in the profile's order (en → tl → auto). Compare the passes and keep the best. Shift the times back by the window start.
+   - Reference command (for one window):
+   `whisper-cli.exe -m "<model>" -f "C:/.../work/<name>/win1.wav" -l en -mc 0 -osrt -ojf -of "C:/.../work/<name>/win1_en"`
+   Add `--translate` only if the window comes out in Tagalog. Never use `--prompt` (it causes loops; see the profile).
+   Use `-ojf` on the kept pass to get word timings for the 1–3 word chunks.
 4. Keep only the streamer's lines (see "Whose voice"), then clean up the SRT to the reference style:
    - Split cues into 1–3 word chunks at word boundaries (use whisper's word timings: `-ml 1 -sow`, or `-ojf`), each ≤ about 1.5 s, one line.
    - Remove hallucinations (repeated lines, "[Music]", "Thank you for watching", text during silence).

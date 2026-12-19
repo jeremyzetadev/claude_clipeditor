@@ -40,7 +40,7 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
   text `twitch.tv/senpaiplaysph`, family `Verdana Bold`, size 139, weight 700, fgcolour `#ffa400fd` (violet, sampled from the
   reference), olcolour `#ff1a0026` (dark purple), outline 8, geometry `0 348 1920 130 1`, halign center, valign middle
   (just above the split). Matched to the reference text on 2026-12-19; don't change it. Set its `out` to the clip length minus 1 frame.
-- Subtitles: added by clip-subtitler (`subtitle_feed` + `subtitle` filters; style in that agent). Leave them for it.
+- Subtitles: added by clip-subtitler (`subtitle_feed` + `subtitle` filters; the bold style is already in the template). Leave them for it.
 - Keep the reference's transitions (mix for audio, qtblend for video) and track order.
 
 ## Workflow

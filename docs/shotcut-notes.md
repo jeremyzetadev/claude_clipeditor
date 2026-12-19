@@ -32,6 +32,8 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - 2026-12-19: Rendering with only `width=1080 height=1920` squeezes the picture horizontally (about 35 px black bars on each side).
   Add `sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16`. Calibrate only with these settings.
 - 2026-12-19: For dynamictext, `weight` 700/900 on family `Verdana` did not render bold in melt; family `Verdana Bold` does.
+- 2026-12-19: In the `subtitle` filter, `weight` 700 with family `Verdana` does render bold (unlike dynamictext, where you need the family
+  `Verdana Bold`). Subtitle style made thicker on the user's request: Verdana 700, size 196, outline 11, `#ffe01000`.
 - Remaining small difference: the result's subtitle font looks rounder, heavier and more orange-red than our Verdana subtitles.
 - 2026-12-19: The template's sound `resource` paths point to an old folder (`C:/Users/dime2/Documents/streaming/...`).
   Always repoint them to `reference/memesounds/`.
