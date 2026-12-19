@@ -12,7 +12,10 @@ separation problem: the better we pull his voice out of the mix, the more we cat
   The second samplevideo (2026-12-19, character-creator intro) was plain English too.
   The third samplevideo (2026-12-19, red/purple transformation scene) was mostly English with a little Tagalog: the `tl` pass heard
   "Ito yung transformation sound" ("this is the...") where `en` heard "The transformation sound".
-- He **laughs** on stream (0.7–3.2 s in the 3rd samplevideo: whisper gives `*laughter*` / "Hahaha"). His laugh gets a `*laughs*` cue (user rule 2026-12-19; before that, laughs were skipped).
+- He **laughs** on stream (3rd samplevideo: whisper gives `*laughs*` (en) / "Hahaha" (tl) on the 0.4–3.4 s window). His laugh gets a `*laughs*` cue (user rule 2026-12-19; before that, laughs were skipped).
+  Confirmed 2026-12-19: the audible laugh is **1.12–2.80 s** (50 ms bursts: a loud first "ha" at 1.15 s, then softer bursts to 2.75 s), mouth closed-smile until 1.0 s,
+  eyes squint shut from 1.25 s and mouth open from 1.75 s. Place the cue on the audio bursts, not the 0.7 s mouth/eye change. Cue used: 1.12–2.88.
+  A laugh has a small mid/side gap (5–9 dB, quieter than speech) except its first burst (18 dB): don't rely on the gap alone to find laughs.
 - He **addresses chat by name** (3rd samplevideo: "Wow, that's cool, Shinku/Shinko!" while chatter `Shinichi_Ichi` was on the chat list). Read the chat names in the frame.
 - Style: short, casual reactions to what's on screen ("is it a like magician? oh, it's a mage"); questions to himself or chat.
 - He often **reacts to on-screen text** (class names, title cards). If a word is unclear, check the frame: the game often shows it.
@@ -107,6 +110,9 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 - 2026-12-19 samplevideo #3 (new video, red/purple transformation): 14 cues (the / transformation / sound! / it's a / Sailor Moon / transformation / sound! /
   it's a / dragon / armor! / wow, / that's cool / Shinko! / woo!). Plain-mix `en` was kept everywhere; Demucs was worse on this clear, loud speech.
   Skipped: the 0.7–3.2 s laugh, the 9.65–10.1 s "Change!"/"Sheesh!" shout, the 11.6–12.45 s "black/knock/knight?" word. No game voice lines were heard. "Shinku" written as "Shinko" (unconfirmed).
+- 2026-12-19 samplevideo #3 re-run (laugh rule): 15 cues = `*laughs*` (1.12–2.88, now the hook cue) + the same 14. Re-ran `en` on all 6 windows: identical words
+  ("The transformation sound!", "It's a Sailor Moon transformation sound.", "Change!", "It's a knock, knock dragon armor.", "Wow, that's cool, Shinku!", "Woo!"),
+  so the earlier timing/cue choices were kept. "Change!" and "knock, knock" still left out (unresolved). Facecam crop for mouth checks on this 1920x1920 repost: x 1600–1800, y 1600–1760 (source pixels).
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler

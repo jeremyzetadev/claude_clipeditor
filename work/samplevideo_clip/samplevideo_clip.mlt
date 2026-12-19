@@ -24,7 +24,6 @@
     <property name="seekable">1</property>
     <property name="audio_index">1</property>
     <property name="video_index">0</property>
-    <property name="creation_time">2026-05-08T14:15:17</property>
     <property name="vstream">0</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
@@ -57,7 +56,6 @@
     <property name="seekable">1</property>
     <property name="audio_index">1</property>
     <property name="video_index">0</property>
-    <property name="creation_time">2026-05-08T14:15:17</property>
     <property name="vstream">0</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
@@ -208,6 +206,7 @@
     <property name="shotcut:processingMode">Native8Cpu</property>
     <property name="shotcut:trackHeaderWidth">150</property>
     <property name="shotcut:skipConvert">0</property>
+    <property name="meta.shotcut.vui">1</property>
     <track producer="background"/>
     <track producer="playlist0"/>
     <track producer="playlist1" hide="audio"/>
@@ -286,61 +285,64 @@
       <property name="mlt_service">subtitle_feed</property>
       <property name="shotcut:hidden">1</property>
       <property name="text">1
+00:00:01,120 --&gt; 00:00:02,880
+*laughs*
+
+2
 00:00:03,280 --&gt; 00:00:03,880
 the
 
-2
+3
 00:00:03,880 --&gt; 00:00:04,600
 transformation
 
-3
+4
 00:00:04,600 --&gt; 00:00:05,520
 sound!
 
-4
+5
 00:00:07,240 --&gt; 00:00:07,520
 it's a
 
-5
+6
 00:00:07,520 --&gt; 00:00:08,040
 Sailor Moon
 
-6
+7
 00:00:08,040 --&gt; 00:00:08,920
 transformation
 
-7
+8
 00:00:08,920 --&gt; 00:00:09,400
 sound!
 
-8
+9
 00:00:10,800 --&gt; 00:00:11,600
 it's a
 
-9
+10
 00:00:12,720 --&gt; 00:00:13,240
 dragon
 
-10
+11
 00:00:13,240 --&gt; 00:00:13,960
 armor!
 
-11
+12
 00:00:15,480 --&gt; 00:00:16,240
 wow,
 
-12
+13
 00:00:16,240 --&gt; 00:00:16,960
 that's cool
 
-13
+14
 00:00:16,960 --&gt; 00:00:17,600
 Shinko!
 
-14
+15
 00:00:19,440 --&gt; 00:00:20,440
 woo!
-
 </property>
     </filter>
     <filter id="filter4" out="00:00:21.280">

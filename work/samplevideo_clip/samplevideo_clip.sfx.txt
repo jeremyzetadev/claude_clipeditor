@@ -1,16 +1,17 @@
-samplevideo_clip - V3 meme sounds (clip-memer, 2026-12-19)
+samplevideo_clip - V3 meme sounds (clip-memer, 2026-12-19, re-run on the subs with the *laughs* cue)
 Clip: 533 frames @ 25 fps (21.320 s), tractor out 00:00:21.280. Last V3 entry ends at 21.280.
-Loudness: clip integrated -18.7 LUFS, speech section (3.6-9.6 s) -15.8 LUFS. Each sound measured in the render at about -22 LUFS
-(about 6 dB under the speech, about 3.5 dB under the whole clip). Gain = volume filter (audioGain) on each chain, dB.
+Loudness: clip integrated -18.7 LUFS, speech section (3.6-9.6 s) -15.8 LUFS. Each sound measured in the melt render
+(sound-only difference track) at -21.7 to -22.1 LUFS, about 6 dB under the speech. Gain = volume filter (audioGain) on each chain, dB.
 
 time    -> sound (file part used)                                   gain    reason
-00.000  -> Awkward Moment (Anime Sound) - Sound Effect for editing.mp3 (0.000-1.640)  +2.5 dB  signature intro (fixed, every clip); he laughs from 0.7 s
-10.200  -> Taco Bell Bong sound effect.mp3 (0.000-1.000)            -11 dB  hard-cut sting after the "Sailor Moon transformation sound!" joke and his shout "Change!" (9.65-10.1); lands on the cut to the green-haired girl (~10.25)
-14.520  -> sfx/hits(dropreveal).mp3 (0.000-0.960)                   -10 dB  drop on the dragon-armor burst right after "dragon armor!" (13.96); visual explosion at ~14.55
-17.880  -> Anime WOW - Sound Effect (HD).mp3 (0.280-1.800)          +2 dB   after "wow, that's cool... Shinko!" (17.60); carries over the full armored-body reveal at 18.25
-20.440  -> zz_roland-orchestra-hit.mp3 (0.000-0.840)                -4 dB   big emphasis on the "...GON KNIGHT" title card, right after "woo!" (20.44); ends exactly at clip end 21.280
+00.000  -> Awkward Moment (Anime Sound) - Sound Effect for editing.mp3 (0.000-1.640)  +2.5 dB  signature intro (fixed, every clip); runs under the start of the *laughs* hook cue (1.12)
+10.200  -> Taco Bell Bong sound effect.mp3 (0.000-1.000)            -11 dB  hard-cut sting after the "Sailor Moon transformation sound!" joke and his shout (spike at 9.75); lands on the cut at ~10.25
+14.520  -> sfx/hits(dropreveal).mp3 (0.000-0.960)                   -10 dB  drop on the dragon-armor burst right after "dragon armor!" (13.96), in the quiet 14.0-15.3
+17.880  -> Anime WOW - Sound Effect (HD).mp3 (0.280-1.800)          +2 dB   after "wow, that's cool Shinko!" (17.60); carries over the armored-body reveal
+20.440  -> zz_roland-orchestra-hit.mp3 (0.000-0.840)                -4 dB   big emphasis right after "woo!" (20.44) on the title card; ends at 21.280
 
 Not used / notes:
-- No sound between 1.64 and 10.2 s on purpose: the first "transformation sound!" line (5.52) is a setup for the Sailor Moon punchline; a sting there would steal it.
-- Duplicate pairs checked by md5: Anime WOW vs Hell's Kitchen and Bruh vs Nope have the same byte size but DIFFERENT content (different md5).
-  Awkward Moment vs I Got This (HD) and ui-sound(popup) vs mouse-clicks also differ by md5 (could still sound alike; not listened). I Got This (HD) is not used.
+- No extra hook sound after the intro: the hook is his laugh (1.12-2.88); a sound on top would cover it.
+- No sound between 1.64 and 10.2 s on purpose: the first "transformation sound!" (5.52) sets up the Sailor Moon punchline.
+- Duplicate pairs checked by md5 (earlier run): Anime WOW vs Hell's Kitchen and Bruh vs Nope have the same size but different content.
+  Awkward Moment and I Got This (HD) are not used after the intro.

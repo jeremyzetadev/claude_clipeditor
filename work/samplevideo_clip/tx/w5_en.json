@@ -1,0 +1,199 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,600"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2600
+			},
+			"text": " Wow, that's cool, Shinku!",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.405779,
+					"t_dtw": -1
+				},
+				{
+					"text": " Wow",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,330"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 330
+					},
+					"id": 3153,
+					"p": 0.366064,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:00,330",
+						"to": "00:00:00,550"
+					},
+					"offsets": {
+						"from": 330,
+						"to": 550
+					},
+					"id": 11,
+					"p": 0.509626,
+					"t_dtw": -1
+				},
+				{
+					"text": " that",
+					"timestamps": {
+						"from": "00:00:00,550",
+						"to": "00:00:01,000"
+					},
+					"offsets": {
+						"from": 550,
+						"to": 1000
+					},
+					"id": 300,
+					"p": 0.962095,
+					"t_dtw": -1
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:01,010",
+						"to": "00:00:01,220"
+					},
+					"offsets": {
+						"from": 1010,
+						"to": 1220
+					},
+					"id": 311,
+					"p": 0.974026,
+					"t_dtw": -1
+				},
+				{
+					"text": " cool",
+					"timestamps": {
+						"from": "00:00:01,220",
+						"to": "00:00:01,670"
+					},
+					"offsets": {
+						"from": 1220,
+						"to": 1670
+					},
+					"id": 1627,
+					"p": 0.980943,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:01,670",
+						"to": "00:00:01,880"
+					},
+					"offsets": {
+						"from": 1670,
+						"to": 1880
+					},
+					"id": 11,
+					"p": 0.669473,
+					"t_dtw": -1
+				},
+				{
+					"text": " Sh",
+					"timestamps": {
+						"from": "00:00:01,890",
+						"to": "00:00:02,110"
+					},
+					"offsets": {
+						"from": 1890,
+						"to": 2110
+					},
+					"id": 1160,
+					"p": 0.450529,
+					"t_dtw": -1
+				},
+				{
+					"text": "inku",
+					"timestamps": {
+						"from": "00:00:02,110",
+						"to": "00:00:02,580"
+					},
+					"offsets": {
+						"from": 2110,
+						"to": 2580
+					},
+					"id": 48669,
+					"p": 0.734575,
+					"t_dtw": -1
+				},
+				{
+					"text": "!",
+					"timestamps": {
+						"from": "00:00:02,580",
+						"to": "00:00:02,590"
+					},
+					"offsets": {
+						"from": 2580,
+						"to": 2590
+					},
+					"id": 0,
+					"p": 0.636663,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_130]",
+					"timestamps": {
+						"from": "00:00:02,600",
+						"to": "00:00:02,600"
+					},
+					"offsets": {
+						"from": 2600,
+						"to": 2600
+					},
+					"id": 50495,
+					"p": 0.980785,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}
