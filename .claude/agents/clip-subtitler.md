@@ -61,6 +61,13 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
    top half, readable, not cut off. Compare against a frame of `clip result reference.mp4`.
 7. Report: the SRT path, the cue count, any lines you weren't sure of (flag mumbled or guessed words), and the .mlt you updated.
 
+## Shotcut / MLT compatibility (all agents)
+- Before starting, read `docs/shotcut-notes.md` (known discrepancies between our hand-written .mlt, melt and Shotcut).
+- After your edit, run the checklist items there that apply to your step.
+- If you find a new difference (melt warning or error, a frame that doesn't match the reference, a Shotcut-only property),
+  add a dated entry under "Known discrepancies". Don't silently work around it.
+- Your items: 4 (`subtitles` / `subtitle_feed` filters as in the template), 7 (cue times on 40 ms frames).
+
 ## Rules
 - Never launch shotcut.exe. Edit the .mlt as text.
 - Never modify anything in `reference/`.

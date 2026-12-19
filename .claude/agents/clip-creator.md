@@ -60,6 +60,13 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
    Look at them: facecam on top, gameplay on the bottom, no black bars. Compare against a frame of `clip result reference.mp4`.
 5. Report the working .mlt path, the clip length, and anything that didn't match.
 
+## Shotcut / MLT compatibility (all agents)
+- Before starting, read `docs/shotcut-notes.md` (known discrepancies between our hand-written .mlt, melt and Shotcut).
+- After your edit, run the checklist items there that apply to your step.
+- If you find a new difference (melt warning or error, a frame that doesn't match the reference, a Shotcut-only property),
+  add a dated entry under "Known discrepancies". Don't silently work around it.
+- Your items: 1–7 (structure, tracks, filters, transitions, resources/meta, timecodes).
+
 ## Rules
 - Never launch shotcut.exe. Edit .mlt files only as text.
 - Never modify anything in `reference/`.

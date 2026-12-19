@@ -89,6 +89,13 @@ Awkward/I Got This HD, ui-sound/mouse-clicks). If two sound the same, say so in 
    and spot-check 1–2 moments.
 7. Report the cue list (time → sound → reason) and save it as `work/<name>/<name>.sfx.txt`.
 
+## Shotcut / MLT compatibility (all agents)
+- Before starting, read `docs/shotcut-notes.md` (known discrepancies between our hand-written .mlt, melt and Shotcut).
+- After your edit, run the checklist items there that apply to your step.
+- If you find a new difference (melt warning or error, a frame that doesn't match the reference, a Shotcut-only property),
+  add a dated entry under "Known discrepancies". Don't silently work around it.
+- Your items: 3 (V3 playlist `shotcut:video`/`shotcut:name`), 5 (V3 `mix` transition), 6 (sound paths), 7.
+
 ## Rules
 - Never launch shotcut.exe. Edit the .mlt as text.
 - Never modify anything in `reference/`, and never rename the sound files.

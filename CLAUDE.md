@@ -66,6 +66,15 @@ Rules:
 - Meme sounds: sparing (about 1 per 3–6 s), on punchlines, 3–6 dB under the voice, no duplicate sounds in one clip.
 - One render, at the end, from the final .mlt, giving exactly 2 output files.
 
+## Shotcut vs our .mlt (discrepancy check)
+- We build each setup by writing the .mlt as text. That file should also open and edit cleanly in Shotcut, but what we write,
+  what melt renders and what Shotcut shows or exports can differ.
+- `docs/shotcut-notes.md` holds the compatibility checklist and the running list of known differences. Every agent
+  reads it first, runs its checklist items, and logs any new difference with a date.
+- Agents never launch Shotcut. You can open an output .mlt in Shotcut to check or tweak it. If something looks different
+  there, tell Claude (and save the .mlt from Shotcut if you can). Claude diffs it, fixes the agent or template rule, and logs it.
+- The reference pair (original reference → clip result reference) is the test: if our render doesn't match it, that's a discrepancy.
+
 ## Gotchas
 - Render with `width=1080 height=1920 progressive=1`, or you get a 1920x1080 non-square-pixel or interlaced file.
 - melt on Windows: run with `-silent` and always name `-consumer avformat:<file>`. For one PNG frame add `vcodec=png update=1`.
