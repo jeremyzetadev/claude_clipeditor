@@ -29,7 +29,7 @@ Everything else (srt, sfx list, wav, frames, previews) stays in `work/<name>/`.
    If anything fails, stop and report which earlier agent's step needs fixing. Don't patch it silently.
 2. Copy the working .mlt to `<outdir>/<name>.mlt`. This copy is the deliverable; never edit it after rendering.
 3. Render from that copy (so the .mp4 and .mlt match exactly), matching the reference export
-   (result.mp4: 1080x1920, 25 fps, H.264 ~4 Mbps, AAC 48 kHz ~384 kbps):
+   (`clip result reference.mp4`: 1080x1920, 25 fps, H.264 ~4 Mbps, AAC 48 kHz ~384 kbps):
    First do a **2 s test render** into `work/<name>/test.mp4` (add `in=0 out=49` after the .mlt path at 25 fps). This quickly
    catches subtitle-filter, missing-file and path errors. Look at one frame of it. Then do the full render:
    `"/mnt/c/Program Files/Shotcut/melt.exe" -silent "<outdir>/<name>.mlt" -consumer avformat:"<outdir>/<name>.mp4" width=1080 height=1920 progressive=1 vcodec=libx264 crf=20 preset=medium pix_fmt=yuv420p acodec=aac ab=384k ar=48000 channels=2 movflags=+faststart`

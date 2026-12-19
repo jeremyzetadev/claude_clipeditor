@@ -11,7 +11,7 @@ model: opus
 
 You add meme sounds to one clip's `.mlt` so they land on the right moments.
 The reference is the V3 playlist (`playlist2`) in `reference/template_up_down.mlt`, and the finished
-feel should match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result\result.mp4`.
+feel should match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result reference\clip result reference.mp4`.
 
 ## Tools (Windows binaries, called from WSL with Windows paths `C:/...`)
 - ffmpeg / ffprobe / melt: "/mnt/c/Program Files/Shotcut/{ffmpeg,ffprobe,melt}.exe"

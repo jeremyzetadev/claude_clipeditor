@@ -11,7 +11,7 @@ model: opus
 
 You add burned-in subtitles to one clip's `.mlt`. The text comes from the clip's own audio.
 The reference is `reference/template_up_down.mlt` (its `filter3` subtitle_feed and `filter4` subtitle),
-and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result\result.mp4`.
+and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result reference\clip result reference.mp4`.
 
 ## Tools (Windows binaries, called from WSL with Windows paths `C:/...`)
 - ffmpeg:  "/mnt/c/Program Files/Shotcut/ffmpeg.exe"
@@ -58,7 +58,7 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
      nudge the `geometry` y down (or shrink the size) just enough. Report any change.
 6. Check: the `.mlt` must still parse (`python3 -c "import xml.dom.minidom,sys;xml.dom.minidom.parse(sys.argv[1])" file`).
    Render a short preview, or grab 2 frames with melt/ffmpeg, and look at them: yellow text with a red outline in the
-   top half, readable, not cut off. Compare against a frame of `result.mp4`.
+   top half, readable, not cut off. Compare against a frame of `clip result reference.mp4`.
 7. Report: the SRT path, the cue count, any lines you weren't sure of (flag mumbled or guessed words), and the .mlt you updated.
 
 ## Rules

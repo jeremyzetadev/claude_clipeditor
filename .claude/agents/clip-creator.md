@@ -11,7 +11,7 @@ model: sonnet
 
 You create one vertical clip from one original 16:9 video, following the reference
 `reference/template_up_down.mlt` (same file as `reference/mlt top down video and textshow filter/template_up_down.mlt`).
-The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result\result.mp4`.
+The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result reference\clip result reference.mp4`.
 
 ## Tools (Windows binaries, call from WSL)
 - melt:    "/mnt/c/Program Files/Shotcut/melt.exe"
@@ -22,7 +22,7 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
 
 ## The recomposed layout (from the reference)
 - Profile: keep the reference profile exactly: width 1920, height 1080, sample_aspect 81/256,
-  display_aspect 9/16, frame rate from the source (reference: 25/1), colorspace 709.
+  display_aspect 9/16, frame rate **always 25/1** (the reference result is 25 fps even though the reference original is 60 fps), colorspace 709.
   This is how Shotcut stores 9:16; the render scales to 1080x1920.
 - Track `background`: black color producer for the full clip length.
 - V1 = BOTTOM part: the full original (gameplay). Filter `affine` / `affineSizePosition`,
@@ -51,13 +51,13 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
    - Set both chains' `resource` to the original, and `length`/`out` to the source duration.
    - Set both V1/V2 playlist entries to `in=00:00:00.000 out=<source duration - 1 frame>` (timecode `HH:MM:SS.mmm`).
    - Set the background producer, every filter `out`, and the main tractor `out` to the clip length minus 1 frame.
-   - Set the frame rate in the profile if the source isn't 25 fps.
+   - Keep the profile at 25 fps whatever the source fps is (melt converts it). Timecodes and frame counts use 25 fps (1 frame = 40 ms).
    - Replace or remove V3 sounds and the subtitles to fit this clip (remove the reference meme entries
      unless the user wants them; remove the `meta.*`/`shotcut:hash` lines if they don't match the new source).
 4. Preview the layout only (no full render; that is clip-renderer's job): render 2-3 single frames from the working .mlt
    into `work/<name>/` (`<f>` = frame number in the clip):
    `melt.exe -silent "<mlt>" in=<f> out=<f> -consumer avformat:"C:/.../work/<name>/check_<f>.png" vcodec=png update=1 width=1080 height=1920`
-   Look at them: facecam on top, gameplay on the bottom, no black bars. Compare against a frame of `result.mp4`.
+   Look at them: facecam on top, gameplay on the bottom, no black bars. Compare against a frame of `clip result reference.mp4`.
 5. Report the working .mlt path, the clip length, and anything that didn't match.
 
 ## Rules
