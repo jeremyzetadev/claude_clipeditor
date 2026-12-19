@@ -3,6 +3,8 @@
 Every clip uses the same streamer, so `clip-subtitler` reads this file **before** transcribing and **adds to it after**
 every clip. Over time it should catch more of his words, and the right ones. Skipping a few mumbled or masked words is
 fine: the goal is steady improvement, not perfection.
+**Missed words are usually clear speech masked by game noise (music, effects, voices), not mumbling.** Treat it as a
+separation problem: the better we pull his voice out of the mix, the more we catch.
 
 ## Who and how he talks
 - A VTuber (white-haired anime avatar, top half of the clip) streaming games to chat. Channel: twitch.tv/senpaiplaysph.
@@ -46,4 +48,13 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 
 ## Learning log (one line per clip: what worked, what was missed, what the user corrected)
 - 2026-12-19 samplevideo: 4 cues kept. The first ~5 words were missed (under music, plus "Habochinko"). Fixes: window
-  transcription, English first, no prompt. The user is OK with skipping truly mumbled words.
+  transcription, English first, no prompt. The user clarified the missed words weren't mumbled:
+  they were hard to catch under game noise. Next upgrade: real voice separation (see below).
+
+## Upgrades to catch more of his voice (ranked)
+1. **Record the mic on its own audio track** (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler
+   transcribes the clean mic track and the game noise problem is gone. Best fix, and free.
+2. **AI voice separation** before whisper (e.g. Demucs or UVR "vocals" models) to pull speech out of the music. Not installed yet;
+   it needs Python + PyTorch (several GB). Only worth it if (1) isn't possible.
+3. Already in use: per-window transcription, English first, plain audio, `-mc 0`, lip-sync windows.
+
