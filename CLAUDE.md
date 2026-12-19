@@ -75,6 +75,13 @@ Rules:
   there, tell Claude (and save the .mlt from Shotcut if you can). Claude diffs it, fixes the agent or template rule, and logs it.
 - The reference pair (original reference → clip result reference) is the test: if our render doesn't match it, that's a discrepancy.
 
+## Git (milestone commits)
+- The remote `origin` (https://github.com/jeremyzetadev/claude_clipeditor, `master`) is a full copy of the project,
+  media included. There's no .gitignore on purpose, so the setup can be rebuilt if this PC is lost.
+- After every milestone or big update, use the `milestone-commit` skill (`.claude/skills/milestone-commit/SKILL.md`):
+  it reviews, commits and pushes. Milestones: agent/command/skill changes, CLAUDE.md rule changes, reference/template/notes
+  changes, a verified clip render, a verified fix.
+
 ## Gotchas
 - Render with `width=1080 height=1920 progressive=1`, or you get a 1920x1080 non-square-pixel or interlaced file.
 - melt on Windows: run with `-silent` and always name `-consumer avformat:<file>`. For one PNG frame add `vcodec=png update=1`.
