@@ -1,0 +1,213 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3900
+			},
+			"text": " It's a knock, knock, dragon armor.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.335739,
+					"t_dtw": -1
+				},
+				{
+					"text": " It",
+					"timestamps": {
+						"from": "00:00:00,040",
+						"to": "00:00:00,400"
+					},
+					"offsets": {
+						"from": 40,
+						"to": 400
+					},
+					"id": 467,
+					"p": 0.371511,
+					"t_dtw": -1
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:00,590",
+						"to": "00:00:00,790"
+					},
+					"offsets": {
+						"from": 590,
+						"to": 790
+					},
+					"id": 311,
+					"p": 0.975811,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:00,790",
+						"to": "00:00:00,930"
+					},
+					"offsets": {
+						"from": 790,
+						"to": 930
+					},
+					"id": 257,
+					"p": 0.937687,
+					"t_dtw": -1
+				},
+				{
+					"text": " knock",
+					"timestamps": {
+						"from": "00:00:00,930",
+						"to": "00:00:01,460"
+					},
+					"offsets": {
+						"from": 930,
+						"to": 1460
+					},
+					"id": 6728,
+					"p": 0.53849,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:02,020",
+						"to": "00:00:02,090"
+					},
+					"offsets": {
+						"from": 2020,
+						"to": 2090
+					},
+					"id": 11,
+					"p": 0.110118,
+					"t_dtw": -1
+				},
+				{
+					"text": " knock",
+					"timestamps": {
+						"from": "00:00:02,090",
+						"to": "00:00:02,180"
+					},
+					"offsets": {
+						"from": 2090,
+						"to": 2180
+					},
+					"id": 6728,
+					"p": 0.813883,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:02,330",
+						"to": "00:00:02,360"
+					},
+					"offsets": {
+						"from": 2330,
+						"to": 2360
+					},
+					"id": 11,
+					"p": 0.320784,
+					"t_dtw": -1
+				},
+				{
+					"text": " dragon",
+					"timestamps": {
+						"from": "00:00:02,450",
+						"to": "00:00:03,200"
+					},
+					"offsets": {
+						"from": 2450,
+						"to": 3200
+					},
+					"id": 12165,
+					"p": 0.794435,
+					"t_dtw": -1
+				},
+				{
+					"text": " armor",
+					"timestamps": {
+						"from": "00:00:03,200",
+						"to": "00:00:03,500"
+					},
+					"offsets": {
+						"from": 3200,
+						"to": 3500
+					},
+					"id": 13124,
+					"p": 0.905878,
+					"t_dtw": -1
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:03,840",
+						"to": "00:00:03,890"
+					},
+					"offsets": {
+						"from": 3840,
+						"to": 3890
+					},
+					"id": 13,
+					"p": 0.714678,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_195]",
+					"timestamps": {
+						"from": "00:00:03,900",
+						"to": "00:00:03,900"
+					},
+					"offsets": {
+						"from": 3900,
+						"to": 3900
+					},
+					"id": 50560,
+					"p": 0.782079,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

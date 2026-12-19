@@ -4,8 +4,8 @@
   <playlist id="main_bin">
     <property name="xml_retain">1</property>
   </playlist>
-  <producer id="black" in="00:00:00.000" out="00:00:12.040">
-    <property name="length">00:00:12.080</property>
+  <producer id="black" in="00:00:00.000" out="00:00:21.280">
+    <property name="length">00:00:21.320</property>
     <property name="eof">pause</property>
     <property name="resource">0</property>
     <property name="aspect_ratio">0.316406</property>
@@ -14,20 +14,22 @@
     <property name="set.test_audio">0</property>
   </producer>
   <playlist id="background">
-    <entry producer="black" in="00:00:00.000" out="00:00:12.040"/>
+    <entry producer="black" in="00:00:00.000" out="00:00:21.280"/>
   </playlist>
-  <chain id="chain0" out="00:00:12.040">
-    <property name="length">00:00:12.080</property>
+  <chain id="chain0" out="00:00:21.280">
+    <property name="length">00:00:21.320</property>
     <property name="eof">pause</property>
     <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/originalvideo/samplevideo.mp4</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">1</property>
     <property name="video_index">0</property>
+    <property name="creation_time">2026-05-08T14:15:17</property>
     <property name="vstream">0</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
-    <filter id="filter0" out="00:00:12.040">
+    <property name="xml">was here</property>
+    <filter id="filter0" out="00:00:21.280">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -45,20 +47,22 @@
   <playlist id="playlist0">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V1</property>
-    <entry producer="chain0" in="00:00:00.000" out="00:00:12.040"/>
+    <entry producer="chain0" in="00:00:00.000" out="00:00:21.280"/>
   </playlist>
-  <chain id="chain1" out="00:00:12.040">
-    <property name="length">00:00:12.080</property>
+  <chain id="chain1" out="00:00:21.280">
+    <property name="length">00:00:21.320</property>
     <property name="eof">pause</property>
     <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/originalvideo/samplevideo.mp4</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">1</property>
     <property name="video_index">0</property>
+    <property name="creation_time">2026-05-08T14:15:17</property>
     <property name="vstream">0</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
-    <filter id="filter1" out="00:00:12.040">
+    <property name="xml">was here</property>
+    <filter id="filter1" out="00:00:21.280">
       <property name="mlt_service">crop</property>
       <property name="use_profile">1</property>
       <property name="center">0</property>
@@ -68,7 +72,7 @@
       <property name="left">1455</property>
       <property name="right">0</property>
     </filter>
-    <filter id="filter2" out="00:00:12.040">
+    <filter id="filter2" out="00:00:21.280">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -86,9 +90,9 @@
   <playlist id="playlist1">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V2</property>
-    <entry producer="chain1" in="00:00:00.000" out="00:00:12.040"/>
+    <entry producer="chain1" in="00:00:00.000" out="00:00:21.280"/>
   </playlist>
-  <chain id="sfx_awkward" out="00:00:01.640">
+  <chain id="chain2" out="00:00:01.640">
     <property name="length">00:00:01.680</property>
     <property name="eof">pause</property>
     <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/Awkward Moment (Anime Sound) - Sound Effect for editing.mp3</property>
@@ -99,7 +103,64 @@
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
     <property name="shotcut:caption">Awkward Moment (Anime Sound) - Sound Effect for editing.mp3</property>
-    <filter id="sfx_awkward_gain">
+    <filter id="filter_sfx0" out="00:00:01.640">
+      <property name="window">75</property>
+      <property name="max_gain">20dB</property>
+      <property name="level">2.5</property>
+      <property name="mlt_service">volume</property>
+      <property name="shotcut:filter">audioGain</property>
+    </filter>
+  </chain>
+  <chain id="chain3" out="00:00:02.560">
+    <property name="length">00:00:02.600</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/Taco Bell Bong sound effect.mp3</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="seekable">1</property>
+    <property name="audio_index">0</property>
+    <property name="video_index">-1</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="shotcut:caption">Taco Bell Bong sound effect.mp3</property>
+    <filter id="filter_sfx1" out="00:00:02.560">
+      <property name="window">75</property>
+      <property name="max_gain">20dB</property>
+      <property name="level">-11</property>
+      <property name="mlt_service">volume</property>
+      <property name="shotcut:filter">audioGain</property>
+    </filter>
+  </chain>
+  <chain id="chain4" out="00:00:01.680">
+    <property name="length">00:00:01.720</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/sfx/hits(dropreveal).mp3</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="seekable">1</property>
+    <property name="audio_index">0</property>
+    <property name="video_index">-1</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="shotcut:caption">hits(dropreveal).mp3</property>
+    <filter id="filter_sfx2" out="00:00:01.680">
+      <property name="window">75</property>
+      <property name="max_gain">20dB</property>
+      <property name="level">-10</property>
+      <property name="mlt_service">volume</property>
+      <property name="shotcut:filter">audioGain</property>
+    </filter>
+  </chain>
+  <chain id="chain5" out="00:00:04.000">
+    <property name="length">00:00:04.040</property>
+    <property name="eof">pause</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/Anime WOW - Sound Effect (HD).mp3</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="seekable">1</property>
+    <property name="audio_index">0</property>
+    <property name="video_index">-1</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="shotcut:caption">Anime WOW - Sound Effect (HD).mp3</property>
+    <filter id="filter_sfx3" out="00:00:04.000">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
       <property name="level">2</property>
@@ -107,40 +168,21 @@
       <property name="shotcut:filter">audioGain</property>
     </filter>
   </chain>
-  <chain id="sfx_vineboom" out="00:00:01.560">
-    <property name="length">00:00:01.600</property>
+  <chain id="chain6" out="00:00:00.880">
+    <property name="length">00:00:00.920</property>
     <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/Vine Boom sound effect meme.mp3</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/zz_roland-orchestra-hit.mp3</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>
     <property name="video_index">-1</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
-    <property name="shotcut:caption">Vine Boom sound effect meme.mp3</property>
-    <filter id="sfx_vineboom_gain">
+    <property name="shotcut:caption">zz_roland-orchestra-hit.mp3</property>
+    <filter id="filter_sfx4" out="00:00:00.880">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
-      <property name="level">-13</property>
-      <property name="mlt_service">volume</property>
-      <property name="shotcut:filter">audioGain</property>
-    </filter>
-  </chain>
-  <chain id="sfx_whatdidhesay" out="00:00:02.960">
-    <property name="length">00:00:03.000</property>
-    <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/zz_what-did-he-sayyyy_3Rq8f7F.mp3</property>
-    <property name="mlt_service">avformat-novalidate</property>
-    <property name="seekable">1</property>
-    <property name="audio_index">0</property>
-    <property name="video_index">-1</property>
-    <property name="astream">0</property>
-    <property name="shotcut:skipConvert">1</property>
-    <property name="shotcut:caption">zz_what-did-he-sayyyy_3Rq8f7F.mp3</property>
-    <filter id="sfx_whatdidhesay_gain">
-      <property name="window">75</property>
-      <property name="max_gain">20dB</property>
-      <property name="level">-14.5</property>
+      <property name="level">-4</property>
       <property name="mlt_service">volume</property>
       <property name="shotcut:filter">audioGain</property>
     </filter>
@@ -148,13 +190,17 @@
   <playlist id="playlist2">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V3</property>
-    <entry producer="sfx_awkward" in="00:00:00.000" out="00:00:01.600"/>
-    <blank length="00:00:05.320"/>
-    <entry producer="sfx_vineboom" in="00:00:00.000" out="00:00:01.120"/>
-    <blank length="00:00:02.160"/>
-    <entry producer="sfx_whatdidhesay" in="00:00:00.000" out="00:00:01.760"/>
+    <entry producer="chain2" in="00:00:00.000" out="00:00:01.600"/>
+    <blank length="00:00:08.560"/>
+    <entry producer="chain3" in="00:00:00.000" out="00:00:00.960"/>
+    <blank length="00:00:03.320"/>
+    <entry producer="chain4" in="00:00:00.000" out="00:00:00.920"/>
+    <blank length="00:00:02.400"/>
+    <entry producer="chain5" in="00:00:00.280" out="00:00:01.760"/>
+    <blank length="00:00:01.040"/>
+    <entry producer="chain6" in="00:00:00.000" out="00:00:00.800"/>
   </playlist>
-  <tractor id="tractor1" title="Shotcut version 26.2.26" in="00:00:00.000" out="00:00:12.040">
+  <tractor id="tractor1" title="Shotcut version 26.2.26" in="00:00:00.000" out="00:00:21.280">
     <property name="shotcut">1</property>
     <property name="shotcut:scaleFactor">1.91662</property>
     <property name="shotcut:projectAudioChannels">2</property>
@@ -215,7 +261,7 @@
       <property name="always_active">1</property>
       <property name="sum">1</property>
     </transition>
-    <filter id="filter_twitch" out="00:00:12.040">
+    <filter id="filter_twitch" out="00:00:21.280">
       <property name="argument">twitch.tv/senpaiplaysph</property>
       <property name="geometry">0 348 1920 130 1</property>
       <property name="family">Verdana Bold</property>
@@ -240,43 +286,64 @@
       <property name="mlt_service">subtitle_feed</property>
       <property name="shotcut:hidden">1</property>
       <property name="text">1
-00:00:00,000 --&gt; 00:00:00,600
-fantasy
+00:00:03,280 --&gt; 00:00:03,880
+the
 
 2
-00:00:00,600 --&gt; 00:00:01,200
-world
+00:00:03,880 --&gt; 00:00:04,600
+transformation
 
 3
-00:00:05,080 --&gt; 00:00:05,520
-and they
+00:00:04,600 --&gt; 00:00:05,520
+sound!
 
 4
-00:00:05,520 --&gt; 00:00:06,120
-have other
+00:00:07,240 --&gt; 00:00:07,520
+it's a
 
 5
-00:00:06,120 --&gt; 00:00:06,920
-costumes?
+00:00:07,520 --&gt; 00:00:08,040
+Sailor Moon
 
 6
-00:00:08,160 --&gt; 00:00:08,680
-yeah, they
+00:00:08,040 --&gt; 00:00:08,920
+transformation
 
 7
-00:00:08,680 --&gt; 00:00:09,360
-have other
+00:00:08,920 --&gt; 00:00:09,400
+sound!
 
 8
-00:00:09,360 --&gt; 00:00:09,960
-costumes
+00:00:10,800 --&gt; 00:00:11,600
+it's a
 
 9
-00:00:09,960 --&gt; 00:00:10,240
-too!
+00:00:12,720 --&gt; 00:00:13,240
+dragon
+
+10
+00:00:13,240 --&gt; 00:00:13,960
+armor!
+
+11
+00:00:15,480 --&gt; 00:00:16,240
+wow,
+
+12
+00:00:16,240 --&gt; 00:00:16,960
+that's cool
+
+13
+00:00:16,960 --&gt; 00:00:17,600
+Shinko!
+
+14
+00:00:19,440 --&gt; 00:00:20,440
+woo!
+
 </property>
     </filter>
-    <filter id="filter4" out="00:00:12.040">
+    <filter id="filter4" out="00:00:21.280">
       <property name="geometry">173 -23 1493 224 1</property>
       <property name="family">Verdana</property>
       <property name="size">196</property>

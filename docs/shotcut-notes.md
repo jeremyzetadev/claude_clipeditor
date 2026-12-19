@@ -43,6 +43,9 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - 2026-12-19: melt prints `[mp3float] Could not update timestamps for skipped/discarded samples.` for each mp3 sound on V3.
   Harmless: the render completes and the sounds play at the right times and levels (checked with ebur128 per window in
   samplevideo_clip). Ignore this warning for mp3 chains. (Found by clip-memer.)
+- 2026-12-19: melt also prints `[mp3 @ ...] Estimating duration from bitrate, this may be inaccurate` for each mp3 chain on V3.
+  Harmless: in samplevideo_clip (5 mp3 sounds) the audio render was full length (21.320 s) and each sound started and ended
+  within 40 ms of its playlist position (checked on the sound-only difference track). Keep chain `length` from ffprobe, snapped down to 40 ms. (Found by clip-memer.)
 - Expected, not a problem: when Shotcut re-saves a file it adds or reorders properties (`meta.*`, `shotcut:hash`,
   `shotcut:projectAudioChannels`...). Only structural differences (tracks, filters, rects, in/out, text) matter.
 

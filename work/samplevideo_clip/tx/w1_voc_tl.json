@@ -1,0 +1,171 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "tl",
+		"translate": false
+	},
+	"result": {
+		"language": "tl"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,300"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5300
+			},
+			"text": " Ito yung confirmation sound.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.829555,
+					"t_dtw": -1
+				},
+				{
+					"text": " It",
+					"timestamps": {
+						"from": "00:00:00,630",
+						"to": "00:00:00,980"
+					},
+					"offsets": {
+						"from": 630,
+						"to": 980
+					},
+					"id": 467,
+					"p": 0.0916921,
+					"t_dtw": -1
+				},
+				{
+					"text": "o",
+					"timestamps": {
+						"from": "00:00:01,300",
+						"to": "00:00:01,550"
+					},
+					"offsets": {
+						"from": 1300,
+						"to": 1550
+					},
+					"id": 78,
+					"p": 0.898656,
+					"t_dtw": -1
+				},
+				{
+					"text": " y",
+					"timestamps": {
+						"from": "00:00:01,550",
+						"to": "00:00:02,020"
+					},
+					"offsets": {
+						"from": 1550,
+						"to": 2020
+					},
+					"id": 288,
+					"p": 0.550204,
+					"t_dtw": -1
+				},
+				{
+					"text": "ung",
+					"timestamps": {
+						"from": "00:00:02,190",
+						"to": "00:00:03,590"
+					},
+					"offsets": {
+						"from": 2190,
+						"to": 3590
+					},
+					"id": 1063,
+					"p": 0.999567,
+					"t_dtw": -1
+				},
+				{
+					"text": " confirmation",
+					"timestamps": {
+						"from": "00:00:03,680",
+						"to": "00:00:04,200"
+					},
+					"offsets": {
+						"from": 3680,
+						"to": 4200
+					},
+					"id": 21871,
+					"p": 0.475068,
+					"t_dtw": -1
+				},
+				{
+					"text": " sound",
+					"timestamps": {
+						"from": "00:00:04,200",
+						"to": "00:00:04,940"
+					},
+					"offsets": {
+						"from": 4200,
+						"to": 4940
+					},
+					"id": 1626,
+					"p": 0.975103,
+					"t_dtw": -1
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:05,290",
+						"to": "00:00:05,290"
+					},
+					"offsets": {
+						"from": 5290,
+						"to": 5290
+					},
+					"id": 13,
+					"p": 0.658941,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_265]",
+					"timestamps": {
+						"from": "00:00:05,300",
+						"to": "00:00:05,300"
+					},
+					"offsets": {
+						"from": 5300,
+						"to": 5300
+					},
+					"id": 50630,
+					"p": 0.519572,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

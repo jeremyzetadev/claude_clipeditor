@@ -10,6 +10,10 @@ separation problem: the better we pull his voice out of the mix, the more we cat
 - A VTuber (white-haired anime avatar, top half of the clip) streaming games to chat. Channel: twitch.tv/senpaiplaysph.
 - Language: **English mixed with Tagalog (Taglish)**. On 2026-12-19 (samplevideo) he spoke plain English.
   The second samplevideo (2026-12-19, character-creator intro) was plain English too.
+  The third samplevideo (2026-12-19, red/purple transformation scene) was mostly English with a little Tagalog: the `tl` pass heard
+  "Ito yung transformation sound" ("this is the...") where `en` heard "The transformation sound".
+- He **laughs** on stream (0.7–3.2 s in the 3rd samplevideo: whisper gives `*laughter*` / "Hahaha"). A laugh is not a line: don't subtitle it.
+- He **addresses chat by name** (3rd samplevideo: "Wow, that's cool, Shinku/Shinko!" while chatter `Shinichi_Ichi` was on the chat list). Read the chat names in the frame.
 - Style: short, casual reactions to what's on screen ("is it a like magician? oh, it's a mage"); questions to himself or chat.
 - He often **reacts to on-screen text** (class names, title cards). If a word is unclear, check the frame: the game often shows it.
 - He talks **over game music**. Speech under loud music is often missed: that's acceptable, but try the window trick below.
@@ -22,6 +26,8 @@ separation problem: the better we pull his voice out of the mix, the more we cat
   moved ~0.4–0.9 s *before* his voice at 5 s and 8 s (in sync at 0 s), and moved at 11.5–12.0 s with no audible speech. Match the
   *pattern* (talk / pause / talk) instead of exact times, and place cue times on the audio (loudness bursts), not on the mouth.
 - In that clip his clear speech had a mid/side gap of 12–21 dB (same fingerprint as before).
+- 3rd samplevideo (2026-12-19): same fingerprint, gap 12–24 dB on every speech burst; music-only stretches 2–6 dB. Lip-sync was roughly in sync
+  (mouth open on 7.75–8.5, 9.8–9.9, 13.25–13.5, 17.25, 19.75 s with speech there). The mid/side gap was the fastest way to find his windows.
 
 ## Whisper settings that work for him (update as you learn)
 - Model: `ggml-large-v3-q5_0.bin`.
@@ -44,8 +50,14 @@ separation problem: the better we pull his voice out of the mix, the more we cat
   "Kaya diya pa rata kasi yusto" (tl) and Indonesian garble (auto). The same window from `sep/vocals_16k.wav` gave "Yeah, they have other costumes too",
   which fits his question two seconds earlier. Demucs also gave the cleanest window 1 ("The fantasy world."). On noisy or music windows, run the `en` pass on the vocals stem by default.
   The vocals stem's 50 ms loudness is also a cleaner guide for chunk edges than the mix.
+- **Demucs, 3rd samplevideo (2026-12-19): mixed, not better.** The vocals stem turned clear words into other words: "transformation" → "confirmation" /
+  "Sustainable", "Sailor Moon" → "Sustainable", and the 9.65–10.1 s shout "Change!" (mix, 4 passes) → "Sheesh!" (stem, 4 passes). On *clear, loud*
+  speech, trust the plain mix; use the stem for music-masked windows and for its 50 ms loudness map (it was still the best guide for chunk edges).
+- **Speed:** each large-v3 run on a 1–5 s window takes about 25–35 s on this PC. 6 windows x 3 languages x 2 sources is about 18 min; for a first pass do `en` + `tl` only, then `auto` just where they disagree.
 - **Chunk width:** at the house style (Verdana 700, size 196) a chunk of about 13 characters ("fantasy world", "costumes too!") reaches x≈925 of 1080,
   past the 916 px right safe edge. Keep chunks to about 10–11 characters (split into single words) instead of changing the style. The top of the text sits at y≈245–254.
+  A single 14-character word ("transformation", 3rd samplevideo) can't be split: it rendered at x≈102–924 (8 px past 916), one line, not cut off.
+  It was kept and reported rather than changing the style.
 
 ## Whisper junk to throw away (never subtitles)
 Music or no-speech tags and stock phrases that whisper invents over music: `*Splash*`, `♪`, `♪ ♪`, `ㄴㄴ`,
@@ -53,6 +65,7 @@ counting ("1, 2, 3, 4, 5, 6, 7, 8, 9, 10"), `🎵 Intro Music 🎵`, `*Badass mu
 "Thank you for watching!", "This video is based on true events...", "I'm not sure what I'm saying", "I'm not sure if this is a good idea or not".
 If a window gives only these, treat it as no usable speech and skip it.
 Also seen on 2026-12-19 (2nd samplevideo, silent 10.8–12.08 s tail): "We'll see you next time."
+Laughter tags (`*laughter*`, "Hahaha", "Ha ha ha") are a real laugh, not speech: don't subtitle them. Korean filler (`으으으...`) on a long "woo" (auto pass) is junk.
 
 ## Words and names he uses (vocabulary)
 Add names, game terms and catchphrases here, with how whisper mishears them.
@@ -64,6 +77,11 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
   "the panther swirl" / "sa pansa si Ray" (tl). The lead word ("It's a" or "The") is unresolved, so the sub shows only "fantasy world".
 - "costumes" (2nd samplevideo, character select): "And they have other costumes?" (tl, auto, Demucs en; plain en said "Do they") and
   "Yeah, they have other costumes too!" (the plain tight window misheard it as "a lot of eclectic stuff").
+- "Shinku" (3rd samplevideo, 16.95–17.55 s, "Wow, that's cool, Shinku!"): every pass (en/tl/auto, mix and stem) said "Shinku" / "Shin-Ku" / "Shingku".
+  Written as the confirmed name **"Shinko"** (likely the same name; chatter `Shinichi_Ichi` was on screen). **Unconfirmed: ask the user which is right.**
+- "Sailor Moon" / "transformation sound": heard correctly on the plain mix ("It's a Sailor Moon transformation sound"). Demucs garbled both.
+- "dragon armor" (3rd samplevideo, 12.75–13.8 s): clear on every pass.
+- "woo!" (19.45–20.4 s): "Woo!" / "Woooooh!".
 
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
@@ -72,6 +90,10 @@ These sounds keep coming out as nonsense. When the user tells you what he really
   Re-tested 2026-12-19 (re-run): lip-sync shows mouth movement at ~1.5–4.4 s; windows 1.0–5.0 and 1.8–4.6 (en/tl/auto, plus voice filter
   with `-nth 0.2`) gave only "♪", "*Splash*", "Thank you for watching!", "ㄴㄴ", "1, 2, 3, ... 10". Still skipped. The mid/side gap there is
   only 3–8 dB (vs 12–27 dB when he's clearly talking at 5.8–9.8 s), so the music sits on top of him: a separation job (Demucs/UVR).
+- 3rd samplevideo 11.6–12.45 s: "It's a ___, ___? Dragon armor". The repeated word came out as "black, black" (whole-clip pass), "knock, knock" (window en, mix and stem),
+  "duck" / "nap" / "nak" (tight windows). Maybe "knight" (the end card at ~20 s reads "...GON KNIGHT"), but it wasn't on screen yet. Left out; the subs show "it's a" ... "dragon armor!".
+- 3rd samplevideo 9.65–10.1 s: a loud centred shout, mouth moving: "Change!" (plain mix, en/tl/auto + tight window) vs "Sheesh!" (Demucs stem, all passes).
+  Left out as uncertain. If the user says which it was, note which source was right.
 
 ## Learning log (one line per clip: what worked, what was missed, what the user corrected)
 - 2026-12-19 samplevideo: 4 cues kept. The first ~5 words were missed (under music, plus "Habochinko"). Fixes: window
@@ -82,6 +104,9 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 - 2026-12-19 samplevideo #2 (new video, character-creator intro): 9 cues (fantasy / world / and they / have other / costumes? / yeah, they / have other / costumes / too!).
   Demucs `en` on the vocals stem fixed the 8–10 s line that the plain mix garbled. Game VO/subtitles ("Who are you? What kind of person...",
   "Do you want to be this time?") were not subtitled. The 10.8–12.08 s mouth movement had no audible speech, so it was skipped. Lip-sync ran ~0.5 s ahead of the audio in this repost.
+- 2026-12-19 samplevideo #3 (new video, red/purple transformation): 14 cues (the / transformation / sound! / it's a / Sailor Moon / transformation / sound! /
+  it's a / dragon / armor! / wow, / that's cool / Shinko! / woo!). Plain-mix `en` was kept everywhere; Demucs was worse on this clear, loud speech.
+  Skipped: the 0.7–3.2 s laugh, the 9.65–10.1 s "Change!"/"Sheesh!" shout, the 11.6–12.45 s "black/knock/knight?" word. No game voice lines were heard. "Shinku" written as "Shinko" (unconfirmed).
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler
@@ -90,5 +115,6 @@ These sounds keep coming out as nonsense. When the user tells you what he really
    Test on samplevideo: it didn't recover the 1.5–4.4 s speech under music and wasn't better on clear speech. Use it as a second
    opinion on noisy windows, and log here whenever it helps or doesn't.
    2026-12-19 2nd samplevideo: **helped**: it turned a garbled window ("What the fuck are you doing?"/Indonesian) into the real line "Yeah, they have other costumes too".
+   2026-12-19 3rd samplevideo: **did not help**: on clear, loud speech it changed real words ("transformation" → "confirmation", "Change!" → "Sheesh!"). Plain mix kept.
 3. Already in use: per-window transcription, English first, plain audio, `-mc 0`, lip-sync windows.
 

@@ -1,0 +1,213 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "auto",
+		"translate": false
+	},
+	"result": {
+		"language": "ms"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2700
+			},
+			"text": " Wow, bagus sekali, Shin-Ku!",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.396238,
+					"t_dtw": -1
+				},
+				{
+					"text": " Wow",
+					"timestamps": {
+						"from": "00:00:00,330",
+						"to": "00:00:00,500"
+					},
+					"offsets": {
+						"from": 330,
+						"to": 500
+					},
+					"id": 3153,
+					"p": 0.397061,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:00,500",
+						"to": "00:00:00,810"
+					},
+					"offsets": {
+						"from": 500,
+						"to": 810
+					},
+					"id": 11,
+					"p": 0.524561,
+					"t_dtw": -1
+				},
+				{
+					"text": " bagus",
+					"timestamps": {
+						"from": "00:00:01,130",
+						"to": "00:00:01,600"
+					},
+					"offsets": {
+						"from": 1130,
+						"to": 1600
+					},
+					"id": 48348,
+					"p": 0.0911217,
+					"t_dtw": -1
+				},
+				{
+					"text": " sekali",
+					"timestamps": {
+						"from": "00:00:01,740",
+						"to": "00:00:02,350"
+					},
+					"offsets": {
+						"from": 1740,
+						"to": 2350
+					},
+					"id": 45016,
+					"p": 0.258999,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:02,600",
+						"to": "00:00:02,690"
+					},
+					"offsets": {
+						"from": 2600,
+						"to": 2690
+					},
+					"id": 11,
+					"p": 0.609438,
+					"t_dtw": -1
+				},
+				{
+					"text": " Shin",
+					"timestamps": {
+						"from": "00:00:02,690",
+						"to": "00:00:02,690"
+					},
+					"offsets": {
+						"from": 2690,
+						"to": 2690
+					},
+					"id": 17347,
+					"p": 0.145654,
+					"t_dtw": -1
+				},
+				{
+					"text": "-",
+					"timestamps": {
+						"from": "00:00:02,690",
+						"to": "00:00:02,690"
+					},
+					"offsets": {
+						"from": 2690,
+						"to": 2690
+					},
+					"id": 12,
+					"p": 0.617513,
+					"t_dtw": -1
+				},
+				{
+					"text": "K",
+					"timestamps": {
+						"from": "00:00:02,690",
+						"to": "00:00:02,690"
+					},
+					"offsets": {
+						"from": 2690,
+						"to": 2690
+					},
+					"id": 42,
+					"p": 0.500006,
+					"t_dtw": -1
+				},
+				{
+					"text": "u",
+					"timestamps": {
+						"from": "00:00:02,690",
+						"to": "00:00:02,690"
+					},
+					"offsets": {
+						"from": 2690,
+						"to": 2690
+					},
+					"id": 84,
+					"p": 0.79305,
+					"t_dtw": -1
+				},
+				{
+					"text": "!",
+					"timestamps": {
+						"from": "00:00:02,690",
+						"to": "00:00:02,690"
+					},
+					"offsets": {
+						"from": 2690,
+						"to": 2690
+					},
+					"id": 0,
+					"p": 0.523745,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_135]",
+					"timestamps": {
+						"from": "00:00:02,700",
+						"to": "00:00:02,700"
+					},
+					"offsets": {
+						"from": 2700,
+						"to": 2700
+					},
+					"id": 50500,
+					"p": 0.794977,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

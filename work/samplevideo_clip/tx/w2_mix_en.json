@@ -1,0 +1,199 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2700
+			},
+			"text": " It's a Sailor Moon transformation sound.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.18902,
+					"t_dtw": -1
+				},
+				{
+					"text": " It",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,150"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 150
+					},
+					"id": 467,
+					"p": 0.704488,
+					"t_dtw": -1
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:00,150",
+						"to": "00:00:00,300"
+					},
+					"offsets": {
+						"from": 150,
+						"to": 300
+					},
+					"id": 311,
+					"p": 0.919111,
+					"t_dtw": -1
+				},
+				{
+					"text": " a",
+					"timestamps": {
+						"from": "00:00:00,300",
+						"to": "00:00:00,370"
+					},
+					"offsets": {
+						"from": 300,
+						"to": 370
+					},
+					"id": 257,
+					"p": 0.958297,
+					"t_dtw": -1
+				},
+				{
+					"text": " Sail",
+					"timestamps": {
+						"from": "00:00:00,380",
+						"to": "00:00:00,680"
+					},
+					"offsets": {
+						"from": 380,
+						"to": 680
+					},
+					"id": 42014,
+					"p": 0.245426,
+					"t_dtw": -1
+				},
+				{
+					"text": "or",
+					"timestamps": {
+						"from": "00:00:00,750",
+						"to": "00:00:00,840"
+					},
+					"offsets": {
+						"from": 750,
+						"to": 840
+					},
+					"id": 284,
+					"p": 0.979595,
+					"t_dtw": -1
+				},
+				{
+					"text": " Moon",
+					"timestamps": {
+						"from": "00:00:00,840",
+						"to": "00:00:01,150"
+					},
+					"offsets": {
+						"from": 840,
+						"to": 1150
+					},
+					"id": 10714,
+					"p": 0.998141,
+					"t_dtw": -1
+				},
+				{
+					"text": " transformation",
+					"timestamps": {
+						"from": "00:00:01,150",
+						"to": "00:00:02,260"
+					},
+					"offsets": {
+						"from": 1150,
+						"to": 2260
+					},
+					"id": 9887,
+					"p": 0.826391,
+					"t_dtw": -1
+				},
+				{
+					"text": " sound",
+					"timestamps": {
+						"from": "00:00:02,260",
+						"to": "00:00:02,690"
+					},
+					"offsets": {
+						"from": 2260,
+						"to": 2690
+					},
+					"id": 1626,
+					"p": 0.942093,
+					"t_dtw": -1
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:02,690",
+						"to": "00:00:02,690"
+					},
+					"offsets": {
+						"from": 2690,
+						"to": 2690
+					},
+					"id": 13,
+					"p": 0.747479,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_135]",
+					"timestamps": {
+						"from": "00:00:02,700",
+						"to": "00:00:02,700"
+					},
+					"offsets": {
+						"from": 2700,
+						"to": 2700
+					},
+					"id": 50500,
+					"p": 0.980254,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}
