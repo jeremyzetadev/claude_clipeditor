@@ -5,7 +5,7 @@ description: Commit and push the claude_clipeditor project to GitHub when a mile
 
 # Milestone commit
 
-The user wants the GitHub remote (`origin` = https://github.com/jeremyzetadev/claude_clipeditor, branch `master`)
+The user wants the GitHub remote (`origin` = https://github.com/jeremyzetadev/claude_clipeditor, branch `main`)
 to always be a full copy of this project, media included (there's no .gitignore on purpose).
 At each milestone: commit **and** push.
 
@@ -29,9 +29,9 @@ Wait until the work is finished and checked (e.g. a render verified), so you don
    - First line: the milestone, ≤ 72 chars, imperative ("Add clip-memer agent", "Render samplevideo clip").
    - Body: 1–4 lines on what changed and why, and for a clip: its name, length and the agents run.
    - End with the attribution line from the session's git instructions (e.g. `Co-Authored-By: ...`), if there is one.
-5. `git fetch origin`. If `origin/master` has commits that aren't here, `git pull --rebase origin master` first.
+5. `git fetch origin`. If `origin/main` has commits that aren't here, `git pull --rebase origin main` first.
    If there's a conflict, stop and ask; don't force anything.
-6. `git push origin master`. Never `--force`.
+6. `git push origin main`. Never `--force`.
 7. Tell the user in one or two lines: the commit hash, the message, the number of files and that it was pushed.
 
 ## Rules

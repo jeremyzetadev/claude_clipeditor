@@ -76,7 +76,7 @@ Rules:
 - The reference pair (original reference → clip result reference) is the test: if our render doesn't match it, that's a discrepancy.
 
 ## Git (milestone commits)
-- The remote `origin` (https://github.com/jeremyzetadev/claude_clipeditor, `master`) is a full copy of the project,
+- The remote `origin` (https://github.com/jeremyzetadev/claude_clipeditor, `main`) is a full copy of the project,
   media included. There's no .gitignore on purpose, so the setup can be rebuilt if this PC is lost.
 - After every milestone or big update, use the `milestone-commit` skill (`.claude/skills/milestone-commit/SKILL.md`):
   it reviews, commits and pushes. Milestones: agent/command/skill changes, CLAUDE.md rule changes, reference/template/notes
