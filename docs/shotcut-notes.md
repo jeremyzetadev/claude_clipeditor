@@ -35,6 +35,9 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - Remaining small difference: the result's subtitle font looks rounder, heavier and more orange-red than our Verdana subtitles.
 - 2026-12-19: The template's sound `resource` paths point to an old folder (`C:/Users/dime2/Documents/streaming/...`).
   Always repoint them to `reference/memesounds/`.
+- 2026-12-19: melt's `subtitle` filter does not show a cue whose end time is past the tractor `out`. In samplevideo_clip the
+  last cue `00:00:09,560 --> 00:00:10,520` (tractor out 00:00:10.480, length 10.520) never rendered; changing the cue end to
+  `00:00:10,480` made it show. Keep the last cue's end at or before the tractor `out` (not the clip length). (Found by clip-memer.)
 - Expected, not a problem: when Shotcut re-saves a file it adds or reorders properties (`meta.*`, `shotcut:hash`,
   `shotcut:projectAudioChannels`...). Only structural differences (tracks, filters, rects, in/out, text) matter.
 

@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:02,000
+ *I'm not sure what I'm saying*
+
+2
+00:00:02,000 --> 00:00:07,840
+ *I'm not sure what I'm saying*
+
+3
+00:00:07,840 --> 00:00:09,840
+ *I'm not sure what I'm saying*
+
+4
+00:00:09,840 --> 00:00:10,500
+ *I'm not sure what I'm saying*
+

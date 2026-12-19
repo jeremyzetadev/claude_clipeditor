@@ -26,7 +26,7 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
 - Cues are **very short, punchy chunks: 1–3 words**, lowercase is fine, shown as the words are spoken
   (the result reference shows "what?", "we're a", "oh she's", "OMG"). A sentence is split into several of these chunks.
 - Times are relative to the **clip start** (0 = first frame of the clip), SRT format `HH:MM:SS,mmm`.
-- The last cue ends at the clip length.
+- The last cue ends at the main tractor `out` (clip length minus 1 frame). A cue ending after `out` is never shown by melt.
 - Style (`subtitle` filter): family Verdana, size 186, weight 400, fgcolour `#ffffc927` (yellow),
   bgcolour `#00000000`, olcolour `#aaff0000` (red), outline 5, geometry `173 -23 1493 224 1`,
   halign center, valign bottom, `shotcut:filter` subtitles, `shotcut:usePointSize` 1, `shotcut:pointSize` 140.
@@ -61,7 +61,7 @@ The originals have **one mixed audio track** (game + mic), so separate the voice
 4. Keep only the streamer's lines (see "Whose voice"), then clean up the SRT to the reference style:
    - Split cues into 1–3 word chunks at word boundaries (use whisper's word timings: `-ml 1 -sow`, or `-ojf`), each ≤ about 1.5 s, one line.
    - Remove hallucinations (repeated lines, "[Music]", "Thank you for watching", text during silence).
-   - Snap times to whole frames (25 fps → 40 ms steps), clamp to [0, clip length], and close gaps under 0.3 s.
+   - Snap times to whole frames (25 fps → 40 ms steps), clamp to [0, tractor out] (clip length minus 1 frame), and close gaps under 0.3 s.
    - Hook: make sure there's a cue in the first 2 s if anyone speaks there; it's the most important caption.
    - Renumber from 1. Save as `work/<name>/<name>.srt` so the user can check it.
 5. Write the subs into the `.mlt` (edit only the clip's copy):
