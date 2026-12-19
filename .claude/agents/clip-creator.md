@@ -9,8 +9,10 @@ model: sonnet
 > Before starting, check that the previous step's output exists; if it doesn't, stop and report it. Don't do another step's job.
 
 
-You create one vertical clip from one original 16:9 video, following the reference
-`reference/template_up_down.mlt` (same file as `reference/mlt top down video and textshow filter/template_up_down.mlt`).
+You create one vertical clip from one original 16:9 video, starting from the **calibrated template**
+`templates/up_down_calibrated.mlt`. It was tuned on 2026-12-19 so that melt reproduces the reference result from the
+reference original. The original Shotcut template `reference/template_up_down.mlt` is kept only for history; its V2 crop
+and position were wrong for this stream layout.
 The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result reference\clip result reference.mp4`.
 
 ## Tools (Windows binaries, call from WSL)
@@ -28,15 +30,16 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
 - V1 = BOTTOM part: the full original (gameplay). Filter `affine` / `affineSizePosition`,
   `transition.rect` = `-633.201 -77.4502 3151.55 1772.75 1`, fill 1, halign center, valign middle.
 - V2 = TOP part: the same original, a second chain. Filter `crop` (use_profile 1) with
-  top 517, bottom 372, left 1455, right 0 (facecam region), then `affineSizePosition` with
-  rect `-6.79947 -406.614 1920 1080 1`. In the main tractor this track has `hide="audio"`
+  top 696, bottom 39, left 1490, right 35 (the VTuber avatar region, bottom-right of the stream), then `affineSizePosition` with
+  rect `-20 -10 1960 548 1` (fills the top ~940 px of the 1080x1920 output). In the main tractor this track has `hide="audio"`
   so the audio is not doubled.
 - V3 (optional): meme sounds, in a playlist using `<entry>` and `<blank>`.
   Sound library: `C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/` (+ `sfx/` named by use:
   transition, dropreveal, popup, zoominout, exciting, typing, clicks).
-- Subtitles (optional): `subtitle_feed` filter holding SRT text with times relative to the clip start,
-  plus a `subtitle` filter: Verdana, size 186, fgcolour `#ffffc927`, olcolour `#aaff0000`,
-  outline 5, geometry `173 -57 1493 224 1`, halign center, valign bottom.
+- Channel watermark (always on, whole clip): `dynamictext` filter (`shotcut:filter` dynamicText) in the main tractor,
+  text `twitch.tv/senpaiplaysph`, Arial Black, size 150, weight 900, fgcolour `#ffa020ff` (purple), olcolour `#ff1a0033`,
+  outline 5, geometry `0 340 1920 130 1` (just above the split). Set its `out` to the clip length minus 1 frame.
+- Subtitles: added by clip-subtitler (`subtitle_feed` + `subtitle` filters; style in that agent). Leave them for it.
 - Keep the reference's transitions (mix for audio, qtblend for video) and track order.
 
 ## Workflow
@@ -45,15 +48,16 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
    If the facecam isn't at the reference position, say so and get new crop values; don't guess silently.
 2. Probe the source with ffprobe (resolution, fps, duration). Check that it's 16:9. The clip length = the source duration (the true length).
    - **Facecam check:** grab one frame of the source (`ffmpeg -ss 1 -frames:v 1`) and draw or look at the reference
-     crop box (x 1455–1920, y 517–708 on 1920x1080). If the face/avatar isn't inside it, stop and report the new position
+     crop box (x 1490–1885, y 696–1041 on 1920x1080). If the face/avatar isn't inside it, stop and report the new position
      (approximate x/y/w/h) so the crop can be updated. Never use a crop that cuts off the facecam.
-3. Copy `reference/template_up_down.mlt` to `work/<name>/<name>.mlt` and edit only the copy:
+3. Copy `templates/up_down_calibrated.mlt` to `work/<name>/<name>.mlt` and edit only the copy:
    - Set both chains' `resource` to the original, and `length`/`out` to the source duration.
    - Set both V1/V2 playlist entries to `in=00:00:00.000 out=<source duration - 1 frame>` (timecode `HH:MM:SS.mmm`).
    - Set the background producer, every filter `out`, and the main tractor `out` to the clip length minus 1 frame.
    - Keep the profile at 25 fps whatever the source fps is (melt converts it). Timecodes and frame counts use 25 fps (1 frame = 40 ms).
-   - Replace or remove V3 sounds and the subtitles to fit this clip (remove the reference meme entries
-     unless the user wants them; remove the `meta.*`/`shotcut:hash` lines if they don't match the new source).
+   - **Remove** the template's sample content: the V3 meme entries/chains/crossfade tractor (empty the V3 playlist, keep
+     the track) and the sample SRT text in `subtitle_feed` (leave the text empty). clip-subtitler and clip-memer fill them.
+   - Remove the `meta.*`, `shotcut:hash` and `shotcut:caption` lines of the two video chains (they describe the reference original).
 4. Preview the layout only (no full render; that is clip-renderer's job): render 2-3 single frames from the working .mlt
    into `work/<name>/` (`<f>` = frame number in the clip):
    `melt.exe -silent "<mlt>" in=<f> out=<f> -consumer avformat:"C:/.../work/<name>/check_<f>.png" vcodec=png update=1 width=1080 height=1920`

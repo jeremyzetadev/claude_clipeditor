@@ -7,7 +7,8 @@ The clip is made by writing a Shotcut `.mlt` file as text and rendering it with 
 **The Shotcut app is never opened.**
 
 ## Reference (source of truth)
-- `reference/template_up_down.mlt`: the layout to copy (never edit it; work on a copy in `work/<name>/`).
+- `templates/up_down_calibrated.mlt`: **the template to copy** (calibrated against the reference pair on 2026-12-19; work on a copy in `work/<name>/`).
+- `reference/template_up_down.mlt`: the original Shotcut template, kept for history (its facecam crop was wrong for this stream layout).
 - `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\`
   - `original short video reference/original short video reference.mp4`: the 16:9 sample original (input)
   - `clip result reference/clip result reference.mp4`: the expected result made from that original (1080x1920, 25 fps, H.264 + AAC 48 kHz)
@@ -62,7 +63,8 @@ Rules:
 - Length: the result clip is always the **whole original, same length**. No trimming, no start/end. One original → one clip.
 - Hook in the first 2 s: if there's a line or reaction there, the first caption and the first meme sound land on it.
 - Safe zone: captions and key content stay inside the center ~900x1400 of 1080x1920 (the app UI covers the top ~250 px, the right ~164 px and the bottom).
-- Same layout every clip: facecam top, gameplay bottom, yellow Verdana subs with a red outline.
+- Same layout every clip: avatar/facecam top, gameplay bottom, purple `twitch.tv/senpaiplaysph` watermark above the split,
+  yellow subs with a red outline as 1–3 word chunks.
 - Meme sounds: sparing (about 1 per 3–6 s), on punchlines, 3–6 dB under the voice, no duplicate sounds in one clip.
 - One render, at the end, from the final .mlt, giving exactly 2 output files.
 

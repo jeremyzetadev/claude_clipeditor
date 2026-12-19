@@ -10,7 +10,7 @@ model: opus
 
 
 You add burned-in subtitles to one clip's `.mlt`. The text comes from the clip's own audio.
-The reference is `reference/template_up_down.mlt` (its `filter3` subtitle_feed and `filter4` subtitle),
+The reference is `templates/up_down_calibrated.mlt` (its `filter3` subtitle_feed and `filter4` subtitle),
 and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result reference\clip result reference.mp4`.
 
 ## Tools (Windows binaries, called from WSL with Windows paths `C:/...`)
@@ -23,12 +23,12 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
 
 ## What the reference subtitles look like
 - The speech is Filipino/Taglish (feed `lang` = `fil`); the subs are **translated to English**.
-- Cues are short: about 2 s each, 1–5 words, one line. A long sentence is split across cues
-  ("Oh my, there's a" / "dog at the back.").
+- Cues are **very short, punchy chunks: 1–3 words**, lowercase is fine, shown as the words are spoken
+  (the result reference shows "what?", "we're a", "oh she's", "OMG"). A sentence is split into several of these chunks.
 - Times are relative to the **clip start** (0 = first frame of the clip), SRT format `HH:MM:SS,mmm`.
 - The last cue ends at the clip length.
 - Style (`subtitle` filter): family Verdana, size 186, weight 400, fgcolour `#ffffc927` (yellow),
-  bgcolour `#00000000`, olcolour `#aaff0000` (red), outline 5, geometry `173 -57 1493 224 1`,
+  bgcolour `#00000000`, olcolour `#aaff0000` (red), outline 5, geometry `173 -23 1493 224 1`,
   halign center, valign bottom, `shotcut:filter` subtitles, `shotcut:usePointSize` 1, `shotcut:pointSize` 140.
   This puts the subs in the top (facecam) half.
 
@@ -42,7 +42,7 @@ and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipedi
    Use `-l tl` first (Taglish). If the result is empty or garbled, re-run with `-l auto`, keep the better one, and say which one you kept.
    (If the user wants the original language, leave out `--translate`.)
 4. Clean up the SRT to the reference style:
-   - Split cues longer than about 2.5 s or 5 words at word boundaries; keep each one to one line.
+   - Split cues into 1–3 word chunks at word boundaries (use whisper's word timings: `-ml 1 -sow`, or `-ojf`), each ≤ about 1.5 s, one line.
    - Remove hallucinations (repeated lines, "[Music]", "Thank you for watching", text during silence).
    - Snap times to whole frames (25 fps → 40 ms steps), clamp to [0, clip length], and close gaps under 0.3 s.
    - Hook: make sure there's a cue in the first 2 s if anyone speaks there; it's the most important caption.

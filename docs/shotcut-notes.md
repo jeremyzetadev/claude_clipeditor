@@ -23,8 +23,12 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - 2026-12-19: Without `progressive=1`, melt + libx264 encodes interlaced.
 - 2026-12-19: In a melt test without `width/height`, the subtitles didn't show; with `width=1080 height=1920` they did.
   Always render with width/height.
-- 2026-12-19: Test with a synthetic 1920x1080 source: a black band appeared between the top (facecam) and bottom (gameplay)
-  parts. **Not confirmed with real footage.** Check it with the reference pair before trusting the template rects.
+- 2026-12-19: **Confirmed with the reference pair:** `reference/template_up_down.mlt` does NOT reproduce
+  `clip result reference.mp4` in melt. Its V2 crop (top 517, bottom 372, left 1455) shows the wrong area and leaves a black band.
+  The result also has a `twitch.tv/senpaiplaysph` text overlay that's not in the template, and 1–3 word subtitle chunks.
+  Fixed in `templates/up_down_calibrated.mlt`: crop top 696 / bottom 39 / left 1490 / right 35, V2 rect `-20 -10 1960 548 1`,
+  a dynamictext watermark, and subtitle geometry y -23. V1 (gameplay) values were already right.
+  Remaining small differences: the subtitle font in the result looks rounder and heavier than Verdana; the watermark font is close but not exact.
 - 2026-12-19: The template's sound `resource` paths point to an old folder (`C:/Users/dime2/Documents/streaming/...`).
   Always repoint them to `reference/memesounds/`.
 - Expected, not a problem: when Shotcut re-saves a file it adds or reorders properties (`meta.*`, `shotcut:hash`,
