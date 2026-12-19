@@ -24,11 +24,15 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - 2026-12-19: In a melt test without `width/height`, the subtitles didn't show; with `width=1080 height=1920` they did.
   Always render with width/height.
 - 2026-12-19: **Confirmed with the reference pair:** `reference/template_up_down.mlt` does NOT reproduce
-  `clip result reference.mp4` in melt. Its V2 crop (top 517, bottom 372, left 1455) shows the wrong area and leaves a black band.
-  The result also has a `twitch.tv/senpaiplaysph` text overlay that's not in the template, and 1–3 word subtitle chunks.
-  Fixed in `templates/up_down_calibrated.mlt`: crop top 696 / bottom 39 / left 1490 / right 35, V2 rect `-20 -10 1960 548 1`,
-  a dynamictext watermark, and subtitle geometry y -23. V1 (gameplay) values were already right.
-  Remaining small differences: the subtitle font in the result looks rounder and heavier than Verdana; the watermark font is close but not exact.
+  `clip result reference.mp4` in melt. Its V2 crop (top 517, bottom 372) shows the wrong area and leaves a black band.
+  The result also has a written `twitch.tv/senpaiplaysph` text that's not in the template, and 1–3 word subtitle chunks.
+  Fixed in `templates/up_down_calibrated.mlt`: crop top 675 / bottom 0 / left 1455 / right 0, V2 rect `-10 -6 1940 535 1`,
+  a dynamictext watermark (Verdana Bold 139, `#ffa400fd`, outline 8 `#ff1a0026`, geometry `0 348 1920 130 1`), and
+  subtitle geometry y -23. V1 (gameplay) values were already right.
+- 2026-12-19: Rendering with only `width=1080 height=1920` squeezes the picture horizontally (about 35 px black bars on each side).
+  Add `sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16`. Calibrate only with these settings.
+- 2026-12-19: For dynamictext, `weight` 700/900 on family `Verdana` did not render bold in melt; family `Verdana Bold` does.
+- Remaining small difference: the result's subtitle font looks rounder, heavier and more orange-red than our Verdana subtitles.
 - 2026-12-19: The template's sound `resource` paths point to an old folder (`C:/Users/dime2/Documents/streaming/...`).
   Always repoint them to `reference/memesounds/`.
 - Expected, not a problem: when Shotcut re-saves a file it adds or reorders properties (`meta.*`, `shotcut:hash`,

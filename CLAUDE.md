@@ -85,8 +85,9 @@ Rules:
   changes, a verified clip render, a verified fix.
 
 ## Gotchas
-- Render with `width=1080 height=1920 progressive=1`, or you get a 1920x1080 non-square-pixel or interlaced file.
-- melt on Windows: run with `-silent` and always name `-consumer avformat:<file>`. For one PNG frame add `vcodec=png update=1`.
+- Render with `width=1080 height=1920 sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16 progressive=1`.
+  Without these you get a 1920x1080 non-square-pixel file, an interlaced file, or a squeezed picture with black side bars.
+- melt on Windows: run with `-silent` and always name `-consumer avformat:<file>`. For one PNG frame add `vcodec=png update=1` (plus the same size and aspect settings).
 - Tested 2026-12-19: the template renders headless through the bundled melt, and the Shotcut subtitle filters do render.
 - The profile is 1920x1080 with SAR 81/256 (display 9:16). This is how Shotcut stores vertical; keep it.
 - The V2 (top) track has `hide="audio"` so the original's audio isn't doubled.

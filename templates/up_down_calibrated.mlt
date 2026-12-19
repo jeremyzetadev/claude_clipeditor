@@ -159,10 +159,10 @@
       <property name="use_profile">1</property>
       <property name="center">0</property>
       <property name="center_bias">0</property>
-      <property name="top">696</property>
-      <property name="bottom">39</property>
-      <property name="left">1490</property>
-      <property name="right">35</property>
+      <property name="top">675</property>
+      <property name="bottom">0</property>
+      <property name="left">1455</property>
+      <property name="right">0</property>
     </filter>
     <filter id="filter2" out="00:00:29.400">
       <property name="background">color:#00000000</property>
@@ -171,7 +171,7 @@
       <property name="transition.fix_rotate_x">0</property>
       <property name="transition.fill">1</property>
       <property name="transition.distort">0</property>
-      <property name="transition.rect">-20 -10 1960 548 1</property>
+      <property name="transition.rect">-10 -6 1940 535 1</property>
       <property name="transition.valign">middle</property>
       <property name="transition.halign">center</property>
       <property name="shotcut:animIn">00:00:00.000</property>
@@ -421,15 +421,15 @@
     </transition>
     <filter id="filter_twitch" out="00:00:29.400">
       <property name="argument">twitch.tv/senpaiplaysph</property>
-      <property name="geometry">0 340 1920 130 1</property>
-      <property name="family">Arial Black</property>
-      <property name="size">150</property>
-      <property name="weight">900</property>
+      <property name="geometry">0 348 1920 130 1</property>
+      <property name="family">Verdana Bold</property>
+      <property name="size">139</property>
+      <property name="weight">700</property>
       <property name="style">normal</property>
-      <property name="fgcolour">#ffa020ff</property>
+      <property name="fgcolour">#ffa400fd</property>
       <property name="bgcolour">#00000000</property>
-      <property name="olcolour">#ff1a0033</property>
-      <property name="outline">5</property>
+      <property name="olcolour">#ff1a0026</property>
+      <property name="outline">8</property>
       <property name="pad">0</property>
       <property name="halign">center</property>
       <property name="valign">middle</property>

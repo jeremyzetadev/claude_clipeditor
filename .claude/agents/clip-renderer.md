@@ -32,9 +32,10 @@ Everything else (srt, sfx list, wav, frames, previews) stays in `work/<name>/`.
    (`clip result reference.mp4`: 1080x1920, 25 fps, H.264 ~4 Mbps, AAC 48 kHz ~384 kbps):
    First do a **2 s test render** into `work/<name>/test.mp4` (add `in=0 out=49` after the .mlt path at 25 fps). This quickly
    catches subtitle-filter, missing-file and path errors. Look at one frame of it. Then do the full render:
-   `"/mnt/c/Program Files/Shotcut/melt.exe" -silent "<outdir>/<name>.mlt" -consumer avformat:"<outdir>/<name>.mp4" width=1080 height=1920 progressive=1 vcodec=libx264 crf=20 preset=medium pix_fmt=yuv420p acodec=aac ab=384k ar=48000 channels=2 movflags=+faststart`
-   Always pass `width=1080 height=1920 progressive=1` (without `progressive=1` x264 encodes it as interlaced; without
-   width/height the file comes out as 1920x1080 with non-square pixels). Show melt's error output if it fails.
+   `"/mnt/c/Program Files/Shotcut/melt.exe" -silent "<outdir>/<name>.mlt" -consumer avformat:"<outdir>/<name>.mp4" width=1080 height=1920 sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16 progressive=1 vcodec=libx264 crf=20 preset=medium pix_fmt=yuv420p acodec=aac ab=384k ar=48000 channels=2 movflags=+faststart`
+   Always pass `width=1080 height=1920 sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16 progressive=1` (without `progressive=1` x264 encodes it as interlaced; without
+   width/height the file comes out as 1920x1080 with non-square pixels; without the square-pixel aspect settings the
+   picture is squeezed with black bars on the left and right). Show melt's error output if it fails.
 4. Verify the .mp4 with ffprobe: 1080x1920, fps = profile fps, has audio, duration ≈ clip length (±1 frame).
    Grab 3 frames (start, middle, end) into `work/<name>/` and look at them: layout, subtitles and nothing broken.
 5. Make sure you added exactly `<name>.mp4` and `<name>.mlt` to `<outdir>`. Leave any other files already in that folder

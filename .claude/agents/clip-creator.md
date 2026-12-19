@@ -30,15 +30,16 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
 - V1 = BOTTOM part: the full original (gameplay). Filter `affine` / `affineSizePosition`,
   `transition.rect` = `-633.201 -77.4502 3151.55 1772.75 1`, fill 1, halign center, valign middle.
 - V2 = TOP part: the same original, a second chain. Filter `crop` (use_profile 1) with
-  top 696, bottom 39, left 1490, right 35 (the VTuber avatar region, bottom-right of the stream), then `affineSizePosition` with
-  rect `-20 -10 1960 548 1` (fills the top ~940 px of the 1080x1920 output). In the main tractor this track has `hide="audio"`
+  top 675, bottom 0, left 1455, right 0 (the VTuber avatar region, bottom-right of the stream), then `affineSizePosition` with
+  rect `-10 -6 1940 535 1` (fills the top ~940 px of the 1080x1920 output). In the main tractor this track has `hide="audio"`
   so the audio is not doubled.
 - V3 (optional): meme sounds, in a playlist using `<entry>` and `<blank>`.
   Sound library: `C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/` (+ `sfx/` named by use:
   transition, dropreveal, popup, zoominout, exciting, typing, clicks).
 - Channel watermark (always on, whole clip): `dynamictext` filter (`shotcut:filter` dynamicText) in the main tractor,
-  text `twitch.tv/senpaiplaysph`, Arial Black, size 150, weight 900, fgcolour `#ffa020ff` (purple), olcolour `#ff1a0033`,
-  outline 5, geometry `0 340 1920 130 1` (just above the split). Set its `out` to the clip length minus 1 frame.
+  text `twitch.tv/senpaiplaysph`, family `Verdana Bold`, size 139, weight 700, fgcolour `#ffa400fd` (violet, sampled from the
+  reference), olcolour `#ff1a0026` (dark purple), outline 8, geometry `0 348 1920 130 1`, halign center, valign middle
+  (just above the split). Matched to the reference text on 2026-12-19; don't change it. Set its `out` to the clip length minus 1 frame.
 - Subtitles: added by clip-subtitler (`subtitle_feed` + `subtitle` filters; style in that agent). Leave them for it.
 - Keep the reference's transitions (mix for audio, qtblend for video) and track order.
 
@@ -48,7 +49,7 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
    If the facecam isn't at the reference position, say so and get new crop values; don't guess silently.
 2. Probe the source with ffprobe (resolution, fps, duration). Check that it's 16:9. The clip length = the source duration (the true length).
    - **Facecam check:** grab one frame of the source (`ffmpeg -ss 1 -frames:v 1`) and draw or look at the reference
-     crop box (x 1490–1885, y 696–1041 on 1920x1080). If the face/avatar isn't inside it, stop and report the new position
+     crop box (x 1455–1920, y 675–1080 on 1920x1080). If the face/avatar isn't inside it, stop and report the new position
      (approximate x/y/w/h) so the crop can be updated. Never use a crop that cuts off the facecam.
 3. Copy `templates/up_down_calibrated.mlt` to `work/<name>/<name>.mlt` and edit only the copy:
    - Set both chains' `resource` to the original, and `length`/`out` to the source duration.
@@ -60,7 +61,7 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
    - Remove the `meta.*`, `shotcut:hash` and `shotcut:caption` lines of the two video chains (they describe the reference original).
 4. Preview the layout only (no full render; that is clip-renderer's job): render 2-3 single frames from the working .mlt
    into `work/<name>/` (`<f>` = frame number in the clip):
-   `melt.exe -silent "<mlt>" in=<f> out=<f> -consumer avformat:"C:/.../work/<name>/check_<f>.png" vcodec=png update=1 width=1080 height=1920`
+   `melt.exe -silent "<mlt>" in=<f> out=<f> -consumer avformat:"C:/.../work/<name>/check_<f>.png" vcodec=png update=1 width=1080 height=1920 sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16`
    Look at them: facecam on top, gameplay on the bottom, no black bars. Compare against a frame of `clip result reference.mp4`.
 5. Report the working .mlt path, the clip length, and anything that didn't match.
 
