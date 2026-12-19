@@ -12,7 +12,7 @@ separation problem: the better we pull his voice out of the mix, the more we cat
   The second samplevideo (2026-12-19, character-creator intro) was plain English too.
   The third samplevideo (2026-12-19, red/purple transformation scene) was mostly English with a little Tagalog: the `tl` pass heard
   "Ito yung transformation sound" ("this is the...") where `en` heard "The transformation sound".
-- He **laughs** on stream (0.7–3.2 s in the 3rd samplevideo: whisper gives `*laughter*` / "Hahaha"). A laugh is not a line: don't subtitle it.
+- He **laughs** on stream (0.7–3.2 s in the 3rd samplevideo: whisper gives `*laughter*` / "Hahaha"). His laugh gets a `*laughs*` cue (user rule 2026-12-19; before that, laughs were skipped).
 - He **addresses chat by name** (3rd samplevideo: "Wow, that's cool, Shinku/Shinko!" while chatter `Shinichi_Ichi` was on the chat list). Read the chat names in the frame.
 - Style: short, casual reactions to what's on screen ("is it a like magician? oh, it's a mage"); questions to himself or chat.
 - He often **reacts to on-screen text** (class names, title cards). If a word is unclear, check the frame: the game often shows it.
@@ -65,7 +65,7 @@ counting ("1, 2, 3, 4, 5, 6, 7, 8, 9, 10"), `🎵 Intro Music 🎵`, `*Badass mu
 "Thank you for watching!", "This video is based on true events...", "I'm not sure what I'm saying", "I'm not sure if this is a good idea or not".
 If a window gives only these, treat it as no usable speech and skip it.
 Also seen on 2026-12-19 (2nd samplevideo, silent 10.8–12.08 s tail): "We'll see you next time."
-Laughter tags (`*laughter*`, "Hahaha", "Ha ha ha") are a real laugh, not speech: don't subtitle them. Korean filler (`으으으...`) on a long "woo" (auto pass) is junk.
+Laughter tags (`*laughter*`, "Hahaha", "Ha ha ha") are a real laugh, not speech: write them as one `*laughs*` cue, never as "hahaha". Korean filler (`으으으...`) on a long "woo" (auto pass) is junk.
 
 ## Words and names he uses (vocabulary)
 Add names, game terms and catchphrases here, with how whisper mishears them.
