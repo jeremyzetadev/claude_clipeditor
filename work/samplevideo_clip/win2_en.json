@@ -1,0 +1,143 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:01,000",
+				"to": "00:00:02,500"
+			},
+			"offsets": {
+				"from": 1000,
+				"to": 2500
+			},
+			"text": " Do they have other costumes?",
+			"tokens": [
+				{
+					"text": " Do",
+					"timestamps": {
+						"from": "00:00:01,000",
+						"to": "00:00:00,210"
+					},
+					"offsets": {
+						"from": 1000,
+						"to": 210
+					},
+					"id": 1144,
+					"p": 0.163756,
+					"t_dtw": -1
+				},
+				{
+					"text": " they",
+					"timestamps": {
+						"from": "00:00:01,000",
+						"to": "00:00:00,640"
+					},
+					"offsets": {
+						"from": 1000,
+						"to": 640
+					},
+					"id": 436,
+					"p": 0.989376,
+					"t_dtw": -1
+				},
+				{
+					"text": " have",
+					"timestamps": {
+						"from": "00:00:01,000",
+						"to": "00:00:01,070"
+					},
+					"offsets": {
+						"from": 1000,
+						"to": 1070
+					},
+					"id": 362,
+					"p": 0.998281,
+					"t_dtw": -1
+				},
+				{
+					"text": " other",
+					"timestamps": {
+						"from": "00:00:01,070",
+						"to": "00:00:01,610"
+					},
+					"offsets": {
+						"from": 1070,
+						"to": 1610
+					},
+					"id": 661,
+					"p": 0.986807,
+					"t_dtw": -1
+				},
+				{
+					"text": " costumes",
+					"timestamps": {
+						"from": "00:00:01,710",
+						"to": "00:00:02,500"
+					},
+					"offsets": {
+						"from": 1710,
+						"to": 2500
+					},
+					"id": 22695,
+					"p": 0.959486,
+					"t_dtw": -1
+				},
+				{
+					"text": "?",
+					"timestamps": {
+						"from": "00:00:02,500",
+						"to": "00:00:02,500"
+					},
+					"offsets": {
+						"from": 2500,
+						"to": 2500
+					},
+					"id": 30,
+					"p": 0.957305,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_125]",
+					"timestamps": {
+						"from": "00:00:02,500",
+						"to": "00:00:02,500"
+					},
+					"offsets": {
+						"from": 2500,
+						"to": 2500
+					},
+					"id": 50490,
+					"p": 0.978552,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

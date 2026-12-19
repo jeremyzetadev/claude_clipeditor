@@ -1,0 +1,184 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "tl",
+		"translate": false
+	},
+	"result": {
+		"language": "tl"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 900
+			},
+			"text": " The fantasy world.",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.391676,
+					"t_dtw": -1
+				},
+				{
+					"text": " The",
+					"timestamps": {
+						"from": "00:00:00,080",
+						"to": "00:00:00,150"
+					},
+					"offsets": {
+						"from": 80,
+						"to": 150
+					},
+					"id": 440,
+					"p": 0.147934,
+					"t_dtw": -1
+				},
+				{
+					"text": " fantasy",
+					"timestamps": {
+						"from": "00:00:00,150",
+						"to": "00:00:00,490"
+					},
+					"offsets": {
+						"from": 150,
+						"to": 490
+					},
+					"id": 13861,
+					"p": 0.763277,
+					"t_dtw": -1
+				},
+				{
+					"text": " world",
+					"timestamps": {
+						"from": "00:00:00,490",
+						"to": "00:00:00,740"
+					},
+					"offsets": {
+						"from": 490,
+						"to": 740
+					},
+					"id": 1002,
+					"p": 0.992343,
+					"t_dtw": -1
+				},
+				{
+					"text": ".",
+					"timestamps": {
+						"from": "00:00:00,740",
+						"to": "00:00:00,900"
+					},
+					"offsets": {
+						"from": 740,
+						"to": 900
+					},
+					"id": 13,
+					"p": 0.767345,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_45]",
+					"timestamps": {
+						"from": "00:00:00,900",
+						"to": "00:00:00,900"
+					},
+					"offsets": {
+						"from": 900,
+						"to": 900
+					},
+					"id": 50410,
+					"p": 0.320424,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,900",
+				"to": "00:00:01,600"
+			},
+			"offsets": {
+				"from": 900,
+				"to": 1600
+			},
+			"text": " Wow!",
+			"tokens": [
+				{
+					"text": " Wow",
+					"timestamps": {
+						"from": "00:00:00,980",
+						"to": "00:00:01,250"
+					},
+					"offsets": {
+						"from": 980,
+						"to": 1250
+					},
+					"id": 3153,
+					"p": 0.390624,
+					"t_dtw": -1
+				},
+				{
+					"text": "!",
+					"timestamps": {
+						"from": "00:00:01,250",
+						"to": "00:00:01,600"
+					},
+					"offsets": {
+						"from": 1250,
+						"to": 1600
+					},
+					"id": 0,
+					"p": 0.734244,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_80]",
+					"timestamps": {
+						"from": "00:00:01,600",
+						"to": "00:00:01,600"
+					},
+					"offsets": {
+						"from": 1600,
+						"to": 1600
+					},
+					"id": 50445,
+					"p": 0.994279,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

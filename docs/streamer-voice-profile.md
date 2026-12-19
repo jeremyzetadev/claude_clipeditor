@@ -9,6 +9,7 @@ separation problem: the better we pull his voice out of the mix, the more we cat
 ## Who and how he talks
 - A VTuber (white-haired anime avatar, top half of the clip) streaming games to chat. Channel: twitch.tv/senpaiplaysph.
 - Language: **English mixed with Tagalog (Taglish)**. On 2026-12-19 (samplevideo) he spoke plain English.
+  The second samplevideo (2026-12-19, character-creator intro) was plain English too.
 - Style: short, casual reactions to what's on screen ("is it a like magician? oh, it's a mage"); questions to himself or chat.
 - He often **reacts to on-screen text** (class names, title cards). If a word is unclear, check the frame: the game often shows it.
 - He talks **over game music**. Speech under loud music is often missed: that's acceptable, but try the window trick below.
@@ -17,6 +18,10 @@ separation problem: the better we pull his voice out of the mix, the more we cat
 - One mixed stereo track (game + mic). The mic is **mono/centred**: the side channel (L−R) is about 10 dB lower than the mid (L+R).
 - In samplevideo his speech measured about −25 LUFS.
 - The avatar's lip-sync follows his mic: mouth moving means he's talking (the deciding check for "is this him?").
+- **Lip-sync can be offset in reposted videos.** In the 2026-12-19 second samplevideo (1920x1920 SAR 16:9 social-media repost) the mouth
+  moved ~0.4–0.9 s *before* his voice at 5 s and 8 s (in sync at 0 s), and moved at 11.5–12.0 s with no audible speech. Match the
+  *pattern* (talk / pause / talk) instead of exact times, and place cue times on the audio (loudness bursts), not on the mouth.
+- In that clip his clear speech had a mid/side gap of 12–21 dB (same fingerprint as before).
 
 ## Whisper settings that work for him (update as you learn)
 - Model: `ggml-large-v3-q5_0.bin`.
@@ -34,12 +39,20 @@ separation problem: the better we pull his voice out of the mix, the more we cat
 - **Word timings:** whisper-cli's token times are unreliable on these short windows (`-ojf` offsets bunch up, and `--dtw large.v3`
   with `-ml 1 -sow` gave the same crude, evenly spread times). What worked better (2026-12-19): cut 2 s sub-windows (e.g. 5.5–7.6, 7.5–9.5, 9.0–10.5),
   transcribe each to see which phrase lives where, then place chunk boundaries on the 50 ms loudness bursts (one burst ≈ one syllable).
+- **Whole-clip pass = orientation only.** It can copy an earlier line onto a later window (context echo). Confirm each line on its own window.
+- **Demucs per window (2026-12-19, 2nd samplevideo): helped.** Window 6.9–10.1 on the plain mix gave "What the fuck are you doing?" (en),
+  "Kaya diya pa rata kasi yusto" (tl) and Indonesian garble (auto). The same window from `sep/vocals_16k.wav` gave "Yeah, they have other costumes too",
+  which fits his question two seconds earlier. Demucs also gave the cleanest window 1 ("The fantasy world."). On noisy or music windows, run the `en` pass on the vocals stem by default.
+  The vocals stem's 50 ms loudness is also a cleaner guide for chunk edges than the mix.
+- **Chunk width:** at the house style (Verdana 700, size 196) a chunk of about 13 characters ("fantasy world", "costumes too!") reaches x≈925 of 1080,
+  past the 916 px right safe edge. Keep chunks to about 10–11 characters (split into single words) instead of changing the style. The top of the text sits at y≈245–254.
 
 ## Whisper junk to throw away (never subtitles)
 Music or no-speech tags and stock phrases that whisper invents over music: `*Splash*`, `♪`, `♪ ♪`, `ㄴㄴ`,
 counting ("1, 2, 3, 4, 5, 6, 7, 8, 9, 10"), `🎵 Intro Music 🎵`, `*Badass music*`,
 "Thank you for watching!", "This video is based on true events...", "I'm not sure what I'm saying", "I'm not sure if this is a good idea or not".
 If a window gives only these, treat it as no usable speech and skip it.
+Also seen on 2026-12-19 (2nd samplevideo, silent 10.8–12.08 s tail): "We'll see you next time."
 
 ## Words and names he uses (vocabulary)
 Add names, game terms and catchphrases here, with how whisper mishears them.
@@ -47,6 +60,10 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
   "Habochinko" / "How about Shinko?" / "how about chinko" / "ハボチンコ".
 - "mage": whisper hears "Midge" in every pass (en/tl/auto, both runs on 2026-12-19); confirmed by the on-screen MAGE card. Always write "mage".
 - "magician": heard correctly.
+- "fantasy world" (2nd samplevideo, 0.1–1.0 s, over the space intro): heard as "It's a fantasy world" / "The fantasy world" (Demucs) / "The panther's world" /
+  "the panther swirl" / "sa pansa si Ray" (tl). The lead word ("It's a" or "The") is unresolved, so the sub shows only "fantasy world".
+- "costumes" (2nd samplevideo, character select): "And they have other costumes?" (tl, auto, Demucs en; plain en said "Do they") and
+  "Yeah, they have other costumes too!" (the plain tight window misheard it as "a lot of eclectic stuff").
 
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
@@ -62,6 +79,9 @@ These sounds keep coming out as nonsense. When the user tells you what he really
   they were hard to catch under game noise. Next upgrade: real voice separation (see below).
 - 2026-12-19 samplevideo re-run: 6 cues (how about / Shinko? / is it a / like magician? / oh, it's a / mage!). "Shinko" confirmed by the user;
   the 1.5–4.4 s speech is still lost under music. Sub-window passes + loudness bursts placed the chunks better than whisper's word times.
+- 2026-12-19 samplevideo #2 (new video, character-creator intro): 9 cues (fantasy / world / and they / have other / costumes? / yeah, they / have other / costumes / too!).
+  Demucs `en` on the vocals stem fixed the 8–10 s line that the plain mix garbled. Game VO/subtitles ("Who are you? What kind of person...",
+  "Do you want to be this time?") were not subtitled. The 10.8–12.08 s mouth movement had no audible speech, so it was skipped. Lip-sync ran ~0.5 s ahead of the audio in this repost.
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler
@@ -69,5 +89,6 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 2. **AI voice separation (Demucs): installed 2026-12-19**, `tools/voice_separation/separate.sh` (venv in `~/voice_separation`).
    Test on samplevideo: it didn't recover the 1.5–4.4 s speech under music and wasn't better on clear speech. Use it as a second
    opinion on noisy windows, and log here whenever it helps or doesn't.
+   2026-12-19 2nd samplevideo: **helped**: it turned a garbled window ("What the fuck are you doing?"/Indonesian) into the real line "Yeah, they have other costumes too".
 3. Already in use: per-window transcription, English first, plain audio, `-mc 0`, lip-sync windows.
 

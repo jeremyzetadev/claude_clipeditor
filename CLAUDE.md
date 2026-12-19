@@ -68,7 +68,7 @@ Rules:
 - `docs/streamer-voice-profile.md` is the learning file for his voice: clip-subtitler reads it first and updates it after every clip. A few missed mumbled words are OK.
 - Same layout every clip: avatar/facecam top, gameplay bottom, purple `twitch.tv/senpaiplaysph` watermark above the split,
   thick yellow subs (Verdana 700, size 196) with a solid red-orange outline (11), as 1–3 word chunks.
-- **Signature intro:** every clip opens with `Awkward Moment (Anime Sound) - Sound Effect for editing.mp3` (file 0.400–1.640) at 0.000 on V3. It's the user's trademark.
+- **Signature intro:** every clip opens with `Awkward Moment (Anime Sound) - Sound Effect for editing.mp3` (file 0.000–1.640, the first 1.64 s) at 0.000 on V3. It's the user's trademark.
 - Meme sounds: sparing (about 1 per 3–6 s), on punchlines, 3–6 dB under the voice, no duplicate sounds in one clip.
 - One render, at the end, from the final .mlt, giving exactly 2 output files.
 

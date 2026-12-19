@@ -67,11 +67,11 @@ Awkward/I Got This HD, ui-sound/mouse-clicks). If two sound the same, say so in 
 
 ## Signature intro sound (ALWAYS, every clip)
 The user's trademark: **every clip starts with** `reference/memesounds/Awkward Moment (Anime Sound) - Sound Effect for editing.mp3`
-as the first V3 entry, at clip time 0.000, using the file from **0.400 to 1.640** (the same trim as the user's reference template,
-about 1.24 s). This is fixed, not a judgment call:
+as the first V3 entry, at clip time 0.000, using the file from **0.000 to 1.640** (set by the user on 2026-12-19,
+1.64 s long). This is fixed, not a judgment call:
 - Always place it, whatever the clip content. It doesn't count toward the "one sound every 3–6 s" density.
 - Set its gain with the same loudness rule as the other sounds (3–6 dB under the voice, or under the game audio if nobody talks yet).
-- A hook sound for the first 2 s (e.g. a whoosh) may follow it, starting after it ends (about 1.24 s), or be left out. Never stack it on top of the intro.
+- A hook sound for the first 2 s (e.g. a whoosh) may follow it, starting after it ends (1.64 s), or be left out. Never stack it on top of the intro.
 - The Awkward Moment / I Got This (HD) duplicate rule doesn't apply to the intro: just don't use Awkward Moment or I Got This (HD) again later in the same clip.
 
 ## Workflow

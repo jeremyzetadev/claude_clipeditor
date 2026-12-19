@@ -1,11 +1,9 @@
-samplevideo_clip - V3 meme sound cues (clip-memer, 2026-12-19, re-run)
-Clip: 263 frames @ 25 fps (length 00:00:10.520, tractor out 00:00:10.480)
-Speech loudness (5.84-10.48 s, with music under it): -21.9 LUFS. Target for sounds: about 3-6 dB under.
+samplevideo_clip - V3 meme sound cue list (clip 12.080 s, 25 fps, tractor out 00:00:12.040)
+Speech loudness (5.0-10.3 s): -17.1 LUFS integrated. Target per sound: about -21.6 LUFS (4.5 dB under the voice).
 
-time (timeline)          | file                                         | src in-out    | gain   | sound LUFS after gain | reason
-00:00:00.000-00:00:00.920 | sfx/whoosh(zoominout).mp3                    | 0.000-0.920   | -11 dB | ~-27.7 | Hook: the whoosh peaks at ~0.3 s, right on the hard cut from the title card (~0.32 s)
-00:00:04.040-00:00:05.800 | Anime WOW - Sound Effect (HD).mp3            | 0.240-2.000   | -3 dB  | ~-27.2 | The new green-haired character turns to the camera after the transformation (~4.0-4.16 s). The 0.24 s of leading silence is trimmed so the WOW is heard on the turn, and the tail is cut before "how about" (5.84)
-00:00:09.960-00:00:10.480 | Vine Boom sound effect meme.mp3              | 0.080-0.600   | -18 dB | ~-27.2 | Punchline "mage!": the speech ends ~10.0 s and the boom hit lands at ~10.06-10.08 s, just after the word, over the MAGE card. Trimmed to end on the tractor out
+time (clip)       file (reference/memesounds/)                                  part of file     gain      reason
+00:00:00.000-1.640  Awkward Moment (Anime Sound) - Sound Effect for editing.mp3   0.000-1.640      +2 dB     Signature intro (fixed trademark), under "fantasy world"
+00:00:06.960-8.120  Vine Boom sound effect meme.mp3                               0.000-1.160      -13 dB    Right after "costumes?": the purple crystal shatters and the character is revealed (~7.0-7.2 s); tail trimmed before "yeah, they" (8.16)
+00:00:10.280-12.080 zz_what-did-he-sayyyy_3Rq8f7F.mp3                             0.000-1.800      -14.5 dB  Right after the self-answer "too!" (ends 10.24) and over the weird upside-down close-up "Do you want to be this time?"; runs to clip end (quiet part)
 
-Spacing: 0.0 / 4.04 / 9.96 s (gaps of 4 s and 6 s). No duplicate pairs used (no Hell's Kitchen with the WOW).
-Changes from the previous run: WOW -6 -> -3 dB and the lead-in is trimmed; the boom moved from 9.60 (on "mage") to 9.96 (after "mage"), -21 -> -18 dB; the whoosh is -13 -> -11 dB.
+Not used: Awkward Moment / I Got This (HD) again (intro rule). No stacked sounds.

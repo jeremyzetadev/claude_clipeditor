@@ -1,0 +1,227 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "tl",
+		"translate": false
+	},
+	"result": {
+		"language": "tl"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,200"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3200
+			},
+			"text": " Kaya diya pa rata kasi yusto",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.921861,
+					"t_dtw": -1
+				},
+				{
+					"text": " K",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,140"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 140
+					},
+					"id": 591,
+					"p": 0.999573,
+					"t_dtw": -1
+				},
+				{
+					"text": "aya",
+					"timestamps": {
+						"from": "00:00:00,140",
+						"to": "00:00:00,550"
+					},
+					"offsets": {
+						"from": 140,
+						"to": 550
+					},
+					"id": 4427,
+					"p": 1,
+					"t_dtw": -1
+				},
+				{
+					"text": " di",
+					"timestamps": {
+						"from": "00:00:00,550",
+						"to": "00:00:00,820"
+					},
+					"offsets": {
+						"from": 550,
+						"to": 820
+					},
+					"id": 1026,
+					"p": 0.986839,
+					"t_dtw": -1
+				},
+				{
+					"text": "ya",
+					"timestamps": {
+						"from": "00:00:00,820",
+						"to": "00:00:01,090"
+					},
+					"offsets": {
+						"from": 820,
+						"to": 1090
+					},
+					"id": 3016,
+					"p": 0.449218,
+					"t_dtw": -1
+				},
+				{
+					"text": " pa",
+					"timestamps": {
+						"from": "00:00:01,090",
+						"to": "00:00:01,360"
+					},
+					"offsets": {
+						"from": 1090,
+						"to": 1360
+					},
+					"id": 2502,
+					"p": 0.963471,
+					"t_dtw": -1
+				},
+				{
+					"text": " r",
+					"timestamps": {
+						"from": "00:00:01,360",
+						"to": "00:00:01,420"
+					},
+					"offsets": {
+						"from": 1360,
+						"to": 1420
+					},
+					"id": 367,
+					"p": 0.945222,
+					"t_dtw": -1
+				},
+				{
+					"text": "ata",
+					"timestamps": {
+						"from": "00:00:01,540",
+						"to": "00:00:01,910"
+					},
+					"offsets": {
+						"from": 1540,
+						"to": 1910
+					},
+					"id": 3274,
+					"p": 0.541509,
+					"t_dtw": -1
+				},
+				{
+					"text": " k",
+					"timestamps": {
+						"from": "00:00:01,910",
+						"to": "00:00:02,050"
+					},
+					"offsets": {
+						"from": 1910,
+						"to": 2050
+					},
+					"id": 350,
+					"p": 0.971714,
+					"t_dtw": -1
+				},
+				{
+					"text": "asi",
+					"timestamps": {
+						"from": "00:00:02,050",
+						"to": "00:00:02,460"
+					},
+					"offsets": {
+						"from": 2050,
+						"to": 2460
+					},
+					"id": 8483,
+					"p": 0.999962,
+					"t_dtw": -1
+				},
+				{
+					"text": " y",
+					"timestamps": {
+						"from": "00:00:02,460",
+						"to": "00:00:02,590"
+					},
+					"offsets": {
+						"from": 2460,
+						"to": 2590
+					},
+					"id": 288,
+					"p": 0.99992,
+					"t_dtw": -1
+				},
+				{
+					"text": "usto",
+					"timestamps": {
+						"from": "00:00:02,590",
+						"to": "00:00:03,190"
+					},
+					"offsets": {
+						"from": 2590,
+						"to": 3190
+					},
+					"id": 48260,
+					"p": 0.83235,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_160]",
+					"timestamps": {
+						"from": "00:00:03,200",
+						"to": "00:00:03,200"
+					},
+					"offsets": {
+						"from": 3200,
+						"to": 3200
+					},
+					"id": 50525,
+					"p": 0.99992,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}
