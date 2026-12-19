@@ -39,19 +39,16 @@ The finished look must match `C:\Users\dime2\Videos\mlt_file reference\clip resu
 - Keep the reference's transitions (mix for audio, qtblend for video) and track order.
 
 ## Workflow
-1. Ask for or confirm: the original video path, clip start and end, and optional captions and sounds.
+1. Input: only the original video path (from `/create-video`). **The clip is the whole original: same length, no trimming,
+   no start/end, no window selection.** One original → exactly one result clip.
    If the facecam isn't at the reference position, say so and get new crop values; don't guess silently.
-2. Probe the source with ffprobe (resolution, fps, duration). Check that it's 16:9 and that end ≤ duration.
-   - **Clip length rule: 15–60 s** (sweet spot 15–30 s). If no start/end was given and the source is longer than 60 s,
-     don't use all of it: find the best 15–60 s window (loudest or most reactive part, from `ebur128`/`astats` loudness
-     per second) that **starts on the hook** (a strong line or reaction in the first 2 s). Propose it with a reason and
-     ask before continuing. If the source is ≤ 60 s, use it all, but trim dead air at the start so it opens on the hook.
-   - **Facecam check:** grab one frame of the source (`ffmpeg -ss <start+1> -frames:v 1`) and draw or look at the reference
+2. Probe the source with ffprobe (resolution, fps, duration). Check that it's 16:9. The clip length = the source duration (the true length).
+   - **Facecam check:** grab one frame of the source (`ffmpeg -ss 1 -frames:v 1`) and draw or look at the reference
      crop box (x 1455–1920, y 517–708 on 1920x1080). If the face/avatar isn't inside it, stop and report the new position
      (approximate x/y/w/h) so the crop can be updated. Never use a crop that cuts off the facecam.
 3. Copy `reference/template_up_down.mlt` to `work/<name>/<name>.mlt` and edit only the copy:
    - Set both chains' `resource` to the original, and `length`/`out` to the source duration.
-   - Set both V1/V2 playlist entries to `in=<start> out=<end - 1 frame>` (timecode `HH:MM:SS.mmm`).
+   - Set both V1/V2 playlist entries to `in=00:00:00.000 out=<source duration - 1 frame>` (timecode `HH:MM:SS.mmm`).
    - Set the background producer, every filter `out`, and the main tractor `out` to the clip length minus 1 frame.
    - Set the frame rate in the profile if the source isn't 25 fps.
    - Replace or remove V3 sounds and the subtitles to fit this clip (remove the reference meme entries

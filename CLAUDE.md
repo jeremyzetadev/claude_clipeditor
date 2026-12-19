@@ -23,7 +23,7 @@ Never reorder, skip, merge, or run them in parallel; never do an agent's job inl
 
 | # | Agent | Needs (from the step before) | Produces |
 |---|---|---|---|
-| 1 | `clip-creator` | original video path, start, end, name | `work/<name>/<name>.mlt` (V1 bottom gameplay + V2 top facecam) |
+| 1 | `clip-creator` | original video path, name | `work/<name>/<name>.mlt` (V1 bottom gameplay + V2 top facecam) |
 | 2 | `clip-subtitler` | `work/<name>/<name>.mlt` | subtitles in the .mlt + `work/<name>/<name>.srt` |
 | 3 | `clip-memer` | the .mlt with subs + `work/<name>/<name>.srt` | V3 meme sounds in the .mlt + `work/<name>/<name>.sfx.txt` |
 | 4 | `clip-renderer` | the finished .mlt | `<name>.mp4` + `<name>.mlt` in the output folder |
@@ -40,7 +40,7 @@ Rules:
 - Only `clip-renderer` writes to the output folder; steps 1–3 write only to `work/<name>/`.
 
 ## Command
-- `/create-video <path to original> [start] [end]` (`.claude/commands/create-video.md`) runs the whole pipeline above.
+- `/create-video <path to original>` (`.claude/commands/create-video.md`) runs the whole pipeline above.
   The output folder is **the original video's folder**: `<video name>_clip.mp4` + `<video name>_clip.mlt` are saved next to it.
 
 ## Output: exactly 2 files per clip (in `output/<name>/`, or next to the original when using /create-video)
@@ -49,8 +49,8 @@ Rules:
 - Everything else (srt, sfx list, wav, preview frames) stays in `work/<name>/`.
 
 ## Quality rules (every clip)
-- Length 15–60 s (best 15–30 s). Longer sources: pick the best window, starting on the hook, and confirm with the user.
-- Hook in the first 2 s: open on a strong line or reaction; the first caption and the first meme sound land there if possible.
+- Length: the result clip is always the **whole original, same length**. No trimming, no start/end. One original → one clip.
+- Hook in the first 2 s: if there's a line or reaction there, the first caption and the first meme sound land on it.
 - Safe zone: captions and key content stay inside the center ~900x1400 of 1080x1920 (the app UI covers the top ~250 px, the right ~164 px and the bottom).
 - Same layout every clip: facecam top, gameplay bottom, yellow Verdana subs with a red outline.
 - Meme sounds: sparing (about 1 per 3–6 s), on punchlines, 3–6 dB under the voice, no duplicate sounds in one clip.
@@ -62,4 +62,4 @@ Rules:
 - Tested 2026-12-19: the template renders headless through the bundled melt, and the Shotcut subtitle filters do render.
 - The profile is 1920x1080 with SAR 81/256 (display 9:16). This is how Shotcut stores vertical; keep it.
 - The V2 (top) track has `hide="audio"` so the original's audio isn't doubled.
-- Playlist `out` is inclusive: out = end - 1 frame.
+- Playlist `out` is inclusive: out = source duration - 1 frame.
