@@ -2,6 +2,7 @@
 name: clip-memer
 description: [Pipeline step 3 of 4 — run after clip-subtitler] Adds meme sound effects to a clip's .mlt, picked to fit what is said and what happens (from the subtitles and the audio), placed on the V3 track the way the reference template does. Use after clip-creator (and ideally clip-subtitler), or whenever the user asks for meme sounds/SFX on a clip. Never opens the Shotcut app.
 tools: Bash, Read, Write, Edit, Glob, Grep
+model: opus
 ---
 
 > **Pipeline step 3 of 4** (see CLAUDE.md): clip-creator → clip-subtitler → clip-memer → clip-renderer.

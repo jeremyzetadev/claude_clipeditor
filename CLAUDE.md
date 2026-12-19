@@ -39,6 +39,13 @@ Rules:
 - To change something later (e.g. new subs), re-run from that step onward, in order, ending with `clip-renderer`.
 - Only `clip-renderer` writes to the output folder; steps 1–3 write only to `work/<name>/`.
 
+## Models (set in each agent's `model:` frontmatter)
+- `clip-creator`: sonnet (structured .mlt edits and a facecam frame check: fast and accurate enough)
+- `clip-subtitler`: opus (Taglish → English translation and cleanup need the strongest language judgment)
+- `clip-memer`: opus (choosing meme sounds is judgment about humor and context)
+- `clip-renderer`: sonnet (checklist checks, render, frame verification)
+- The orchestrating session (running `/create-video`) should be on Opus.
+
 ## Command
 - `/create-video <path to original>` (`.claude/commands/create-video.md`) runs the whole pipeline above.
   The output folder is **the original video's folder**: `<video name>_clip.mp4` + `<video name>_clip.mlt` are saved next to it.

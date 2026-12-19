@@ -2,6 +2,7 @@
 name: clip-creator
 description: [Pipeline step 1 of 4 — run first] Turns one 16:9 original video into one 9:16 short clip by writing the working Shotcut .mlt (top/bottom recomposed layout) in work/<name>/; the final render is done by clip-renderer. Use whenever the user asks to make a clip/short from an original video. Never opens the Shotcut app.
 tools: Bash, Read, Write, Edit, Glob, Grep
+model: sonnet
 ---
 
 > **Pipeline step 1 of 4** (see CLAUDE.md): clip-creator → clip-subtitler → clip-memer → clip-renderer.

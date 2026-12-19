@@ -2,6 +2,7 @@
 name: clip-subtitler
 description: [Pipeline step 2 of 4 — run after clip-creator] Makes subtitles for a clip from its own audio (speech-to-text with Shotcut's bundled whisper-cli) and writes them into the clip's .mlt as a Shotcut subtitle track styled like the reference. Use after clip-creator has written work/<name>/<name>.mlt, or whenever the user asks for subs/captions on a clip. Never opens the Shotcut app.
 tools: Bash, Read, Write, Edit, Glob, Grep
+model: opus
 ---
 
 > **Pipeline step 2 of 4** (see CLAUDE.md): clip-creator → clip-subtitler → clip-memer → clip-renderer.
