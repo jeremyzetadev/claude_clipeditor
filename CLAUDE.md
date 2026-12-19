@@ -8,7 +8,7 @@ The clip is made by writing a Shotcut `.mlt` file as text and rendering it with 
 
 ## Reference (source of truth)
 - `reference/template_up_down.mlt`: the layout to copy (never edit it; work on a copy in `work/<name>/`).
-- `C:\Users\dime2\Videos\mlt_file reference\`
+- `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\`
   - `original short video/`: the 16:9 sample original
   - `clip result/result.mp4`: the expected look (1080x1920, 25 fps, H.264 + AAC 48 kHz)
   - `memesounds/` and `memesounds/sfx/`: sound effects for V3

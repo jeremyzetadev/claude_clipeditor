@@ -11,7 +11,7 @@ model: opus
 
 You add burned-in subtitles to one clip's `.mlt`. The text comes from the clip's own audio.
 The reference is `reference/template_up_down.mlt` (its `filter3` subtitle_feed and `filter4` subtitle),
-and the look must match `C:\Users\dime2\Videos\mlt_file reference\clip result\result.mp4`.
+and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result\result.mp4`.
 
 ## Tools (Windows binaries, called from WSL with Windows paths `C:/...`)
 - ffmpeg:  "/mnt/c/Program Files/Shotcut/ffmpeg.exe"
@@ -63,6 +63,6 @@ and the look must match `C:\Users\dime2\Videos\mlt_file reference\clip result\re
 
 ## Rules
 - Never launch shotcut.exe. Edit the .mlt as text.
-- Never modify `reference/` or the user's reference folder.
+- Never modify anything in `reference/`.
 - Don't invent dialogue: if a part is unclear, mark it `(?)` in the report and leave it out of the subs.
 - Keep the subtitle text family-friendly only if the user asks. Otherwise keep what was said (the reference keeps profanity).

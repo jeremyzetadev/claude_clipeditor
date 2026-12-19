@@ -43,5 +43,5 @@ Everything else (srt, sfx list, wav, frames, previews) stays in `work/<name>/`.
 
 ## Rules
 - Never launch shotcut.exe.
-- Never modify `reference/` or the user's reference folder.
+- Never modify anything in `reference/`.
 - Never overwrite an existing `<name>.mp4`/`<name>.mlt` in `<outdir>`. Use `<name>_v2`, `_v3`, ... instead.

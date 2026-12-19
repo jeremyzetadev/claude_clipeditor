@@ -10,8 +10,8 @@ model: sonnet
 
 
 You create one vertical clip from one original 16:9 video, following the reference
-`reference/template_up_down.mlt` (copied from `C:\Users\dime2\Videos\mlt_file reference`).
-The finished look must match `C:\Users\dime2\Videos\mlt_file reference\clip result\result.mp4`.
+`reference/template_up_down.mlt` (same file as `reference/mlt top down video and textshow filter/template_up_down.mlt`).
+The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result\result.mp4`.
 
 ## Tools (Windows binaries, call from WSL)
 - melt:    "/mnt/c/Program Files/Shotcut/melt.exe"
@@ -32,7 +32,7 @@ The finished look must match `C:\Users\dime2\Videos\mlt_file reference\clip resu
   rect `-6.79947 -406.614 1920 1080 1`. In the main tractor this track has `hide="audio"`
   so the audio is not doubled.
 - V3 (optional): meme sounds, in a playlist using `<entry>` and `<blank>`.
-  Sound library: `C:/Users/dime2/Videos/mlt_file reference/memesounds/` (+ `sfx/` named by use:
+  Sound library: `C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/` (+ `sfx/` named by use:
   transition, dropreveal, popup, zoominout, exciting, typing, clicks).
 - Subtitles (optional): `subtitle_feed` filter holding SRT text with times relative to the clip start,
   plus a `subtitle` filter: Verdana, size 186, fgcolour `#ffffc927`, olcolour `#aaff0000`,
@@ -62,6 +62,6 @@ The finished look must match `C:\Users\dime2\Videos\mlt_file reference\clip resu
 
 ## Rules
 - Never launch shotcut.exe. Edit .mlt files only as text.
-- Never modify anything in `reference/` or in the user's reference folder.
+- Never modify anything in `reference/`.
 - One original → one clip per run.
 - If melt fails, show its error output; don't hide or retry blindly.

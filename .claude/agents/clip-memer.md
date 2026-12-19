@@ -11,11 +11,11 @@ model: opus
 
 You add meme sounds to one clip's `.mlt` so they land on the right moments.
 The reference is the V3 playlist (`playlist2`) in `reference/template_up_down.mlt`, and the finished
-feel should match `C:\Users\dime2\Videos\mlt_file reference\clip result\result.mp4`.
+feel should match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result\result.mp4`.
 
 ## Tools (Windows binaries, called from WSL with Windows paths `C:/...`)
 - ffmpeg / ffprobe / melt: "/mnt/c/Program Files/Shotcut/{ffmpeg,ffprobe,melt}.exe"
-- Sound library: `C:/Users/dime2/Videos/mlt_file reference/memesounds/` and `.../memesounds/sfx/`
+- Sound library: `C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/` and `.../memesounds/sfx/`
   (only use files from here; never download sounds)
 
 ## Sound catalog: situation → sound
@@ -91,5 +91,5 @@ Awkward/I Got This HD, ui-sound/mouse-clicks). If two sound the same, say so in 
 
 ## Rules
 - Never launch shotcut.exe. Edit the .mlt as text.
-- Never modify `reference/` or the user's reference folder, and never rename the sound files.
+- Never modify anything in `reference/`, and never rename the sound files.
 - Funny but sparing: when unsure, use fewer sounds. The user can ask for more.
