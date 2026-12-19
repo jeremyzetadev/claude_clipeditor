@@ -47,7 +47,9 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
 1. Input: only the original video path (from `/create-video`). **The clip is the whole original: same length, no trimming,
    no start/end, no window selection.** One original → exactly one result clip.
    If the facecam isn't at the reference position, say so and get new crop values; don't guess silently.
-2. Probe the source with ffprobe (resolution, fps, duration). Check that it's 16:9. The clip length = the source duration (the true length).
+2. Probe the source with ffprobe (resolution, fps, duration). Check that it's 16:9 by **display aspect ratio** (`display_aspect_ratio`), not pixel size: social media downloads can be stored
+   as e.g. 1920x1920 with SAR 16:9, which displays as 16:9. melt applies the SAR, so these work unchanged (tested 2026-12-19).
+   Do the facecam check on a frame scaled to 1920x1080 (`-vf scale=1920:1080`). The clip length = the source duration (the true length).
    - **Facecam check:** grab one frame of the source (`ffmpeg -ss 1 -frames:v 1`) and draw or look at the reference
      crop box (x 1455–1920, y 675–1080 on 1920x1080). If the face/avatar isn't inside it, stop and report the new position
      (approximate x/y/w/h) so the crop can be updated. Never use a crop that cuts off the facecam.
