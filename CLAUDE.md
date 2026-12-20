@@ -55,7 +55,7 @@ Rules:
   With no argument it uses the video in `originalvideo/`. The output folder is **the original video's folder** (usually `originalvideo/`): `<video name>_clip.mp4` + `<video name>_clip.mlt` are saved next to it.
   Every run **empties `work/` first** (leftovers from earlier clips are removed). Re-running on the same original also **deletes the old clip .mp4 + .mlt** first, then makes fresh ones with the same names.
 - `/create-videos [A-B] [--redo]` (`.claude/commands/create-videos.md`) is the **batch** version: it processes
-  `originalvideo/samplevideo1.mp4` … `samplevideo100.mp4` (limit 100) in numeric order, **one video at a time**, each through
+  `originalvideo/samplevideo1.mp4` … `samplevideo100.mp4` (limit 100; exact names only, no leading zeros, N read by regex so 1/10/100 never mix) in numeric order, **one video at a time**, each through
   the same 4-agent pipeline, giving `samplevideo<N>_clip.mp4` + `samplevideo<N>_clip.mlt` next to each original.
   It skips videos that already have both output files (so a stopped batch resumes), unless `--redo`. A failed video is
   marked in `work/_batch/progress.md` and the batch continues with the next one.
