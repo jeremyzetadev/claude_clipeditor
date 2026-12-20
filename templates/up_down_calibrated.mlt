@@ -89,6 +89,11 @@
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
+    <filter id="filter_gain" out="00:00:29.400">
+      <property name="level">0</property>
+      <property name="mlt_service">volume</property>
+      <property name="shotcut:filter">audioGain</property>
+    </filter>
   </chain>
   <playlist id="playlist0">
     <property name="shotcut:video">1</property>
@@ -518,6 +523,13 @@ Oh!
       <property name="shotcut:usePointSize">1</property>
       <property name="feed">Subtitle Track 1</property>
       <property name="shotcut:pointSize">140</property>
+    </filter>
+    <filter id="filter_limiter" out="00:00:29.400">
+      <property name="0">0</property>
+      <property name="1">-9</property>
+      <property name="2">0.5075</property>
+      <property name="mlt_service">ladspa.1913</property>
+      <property name="shotcut:filter">audioLimiter</property>
     </filter>
   </tractor>
 </mlt>

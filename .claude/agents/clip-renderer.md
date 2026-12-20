@@ -37,6 +37,9 @@ Everything else (srt, sfx list, wav, frames, previews) stays in `work/<name>/`.
    width/height the file comes out as 1920x1080 with non-square pixels; without the square-pixel aspect settings the
    picture is squeezed with black bars on the left and right). Show melt's error output if it fails.
 4. Verify the .mp4 with ffprobe: 1080x1920, fps = profile fps, has audio, duration ≈ clip length (±1 frame).
+   Check the audio level (target -20 to -9 dB, set by the user on 2026-12-21): peak per 0.1 s window
+   (`-af "asetnsamples=4800,astats=metadata=1:reset=1:measure_perchannel=none,ametadata=print:key=lavfi.astats.Overall.Peak_level:file=-"`):
+   median about -20 to -14 dBFS, max ≤ -8.5 dBFS (AAC can add a few tenths over the -9 limiter). If not, report it as a clip-creator/clip-memer problem.
    Grab 3 frames (start, middle, end) into `work/<name>/` and look at them: layout, subtitles and nothing broken.
 5. Make sure you added exactly `<name>.mp4` and `<name>.mlt` to `<outdir>`. Leave any other files already in that folder
    (such as the original video) untouched. Only in the default `output/<name>/` should stray files be moved into `work/<name>/`.
@@ -47,7 +50,7 @@ Everything else (srt, sfx list, wav, frames, previews) stays in `work/<name>/`.
 - After your edit, run the checklist items there that apply to your step.
 - If you find a new difference (melt warning or error, a frame that doesn't match the reference, a Shotcut-only property),
   add a dated entry under "Known discrepancies". Don't silently work around it.
-- Your items: **all of 1–8** on the final .mlt before rendering. List any that fail in your report.
+- Your items: **all of 1–9** on the final .mlt before rendering. List any that fail in your report.
 
 ## Rules
 - Never launch shotcut.exe.

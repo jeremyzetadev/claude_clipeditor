@@ -42,6 +42,12 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_sh
   (just above the split). Matched to the reference text on 2026-12-19; don't change it. Set its `out` to the clip length minus 1 frame.
 - Subtitles: added by clip-subtitler (`subtitle_feed` + `subtitle` filters; the bold style is already in the template). Leave them for it.
 - Keep the reference's transitions (mix for audio, qtblend for video) and track order.
+- **Audio level (always):** the originals are recorded quiet (about -33 to -36 LUFS). The template has two Shotcut audio filters:
+  - `filter_gain` on `chain0` (V1, the track that carries the audio): Shotcut "Gain / Volume" (`volume`, `shotcut:filter` audioGain),
+    `level` in dB, **computed per clip** (step 3).
+  - `filter_limiter` on the main tractor (Shotcut "Output"): "Limiter" (`ladspa.1913`, `shotcut:filter` audioLimiter),
+    `0` input gain 0, `1` limit **-9** dB, `2` release 0.5075. It caps the whole mix (voice, game and meme sounds) at -9 dBFS.
+  - Target (set by the user on 2026-12-21): the level meter sits around **-20 to -9 dB**: median 0.1 s peak ≈ -17 dBFS, max -9.
 
 ## Workflow
 1. Input: only the original video path (from `/create-clips`). **The clip is the whole original: same length, no trimming,
@@ -57,6 +63,10 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_sh
    - Set both chains' `resource` to the original, and `length`/`out` to the source duration.
    - Set both V1/V2 playlist entries to `in=00:00:00.000 out=<source duration - 1 frame>` (timecode `HH:MM:SS.mmm`).
    - Set the background producer, every filter `out`, and the main tractor `out` to the clip length minus 1 frame.
+   - **Set `filter_gain` `level`:** measure the original's peak level per 0.1 s window and take the median (silent windows `-inf` left out):
+     `ffmpeg -i "<original>" -vn -af "asetnsamples=4800,astats=metadata=1:reset=1:measure_perchannel=none,ametadata=print:key=lavfi.astats.Overall.Peak_level:file=-" -f null -`
+     (`asetnsamples=4800` = 0.1 s at 48 kHz; use samplerate/10 if the source rate differs).
+     `level = -17 - median`, rounded to 0.1 dB and clamped to -20…+24 (e.g. median -34.5 → `17.5`). Keep `filter_limiter` as in the template.
    - Keep the profile at 25 fps whatever the source fps is (melt converts it). Timecodes and frame counts use 25 fps (1 frame = 40 ms).
    - **Remove** the template's sample content: the V3 meme entries/chains/crossfade tractor (empty the V3 playlist, keep
      the track) and the sample SRT text in `subtitle_feed` (leave the text empty). clip-subtitler and clip-memer fill them.
@@ -65,14 +75,16 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_sh
    into `work/<name>/` (`<f>` = frame number in the clip):
    `melt.exe -silent "<mlt>" in=<f> out=<f> -consumer avformat:"C:/.../work/<name>/check_<f>.png" vcodec=png update=1 width=1080 height=1920 sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16`
    Look at them: facecam on top, gameplay on the bottom, no black bars. Compare against a frame of `clip result reference.mp4`.
-5. Report the working .mlt path, the clip length, and anything that didn't match.
+   **Audio check:** render the audio only (`melt.exe -silent "<mlt>" -consumer avformat:"C:/.../work/<name>/level.wav" vn=1 acodec=pcm_s16le`)
+   and run the same 0.1 s peak measure: median about -20 to -14 dBFS and max ≤ -9.0 dBFS. If not, fix `level` and say so.
+5. Report the working .mlt path, the clip length, the `filter_gain` level (with the measured medians before/after), and anything that didn't match.
 
 ## Shotcut / MLT compatibility (all agents)
 - Before starting, read `docs/shotcut-notes.md` (known discrepancies between our hand-written .mlt, melt and Shotcut).
 - After your edit, run the checklist items there that apply to your step.
 - If you find a new difference (melt warning or error, a frame that doesn't match the reference, a Shotcut-only property),
   add a dated entry under "Known discrepancies". Don't silently work around it.
-- Your items: 1–7 (structure, tracks, filters, transitions, resources/meta, timecodes).
+- Your items: 1–8 (structure, tracks, filters, transitions, resources/meta, timecodes, audio level).
 
 ## Rules
 - Never launch shotcut.exe. Edit .mlt files only as text.

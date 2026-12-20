@@ -70,7 +70,7 @@ The user's trademark: **every clip starts with** `reference/memesounds/Awkward M
 as the first V3 entry, at clip time 0.000, using the file from **0.000 to 1.640** (set by the user on 2026-12-19,
 1.64 s long). This is fixed, not a judgment call:
 - Always place it, whatever the clip content. It doesn't count toward the "one sound every 3–6 s" density.
-- Set its gain with the same loudness rule as the other sounds (3–6 dB under the voice, or under the game audio if nobody talks yet).
+- Set its gain with the same loudness rule as the other sounds (a little louder than the voice, or than the game audio if nobody talks yet).
 - A hook sound for the first 2 s (e.g. a whoosh) may follow it, starting after it ends (1.64 s), or be left out. Never stack it on top of the intro.
 - The Awkward Moment / I Got This (HD) duplicate rule doesn't apply to the intro: just don't use Awkward Moment or I Got This (HD) again later in the same clip.
 
@@ -91,11 +91,17 @@ as the first V3 entry, at clip time 0.000, using the file from **0.000 to 1.640*
 4. Probe each chosen file's duration (ffprobe). Trim the tail so a sound doesn't run past the next one or the clip end.
 5. Write V3 into the clip's `.mlt` (edit only the working copy in `work/<name>/`): add a `<chain>` per sound file, then rebuild the
    V3 playlist with entries and blanks (timecodes `HH:MM:SS.mmm`, snapped to the frame rate: 25 fps = 40 ms).
-   **Loudness:** measure the clip's speech (ffmpeg `ebur128`, integrated LUFS) and each sound file. Set each sound's gain so it
-   sits about 3–6 dB under the speech loudness (not louder than the voice), using a filter on its chain:
-   `<filter><property name="mlt_service">volume</property><property name="level">-6</property></filter>` (dB; compute per sound). Keep the track order and the main tractor transitions as in the reference.
+   **Loudness (user rule, 2026-12-21):** meme sounds are **a little louder than the clip's own audio, so they're pronounced**:
+   about **+1 to +3 dB** above the speech loudness (aim +2), never quieter than the voice and never more than +4 dB.
+   The speech is boosted by clip-creator's `filter_gain` on V1, so measure the **leveled** clip audio, not the raw original:
+   render V1's audio only from the .mlt (or take the original's ebur128 integrated LUFS and add the `filter_gain` level).
+   Measure each sound file the same way (ebur128 integrated LUFS) and set its gain with a filter on its chain:
+   `<filter><property name="mlt_service">volume</property><property name="shotcut:filter">audioGain</property><property name="level">-6</property></filter>`
+   (dB; compute per sound: `level = speech LUFS + 2 - sound LUFS`). The main tractor's `filter_limiter` (-9 dB) caps the peaks; leave it alone.
+   Keep the track order and the main tractor transitions as in the reference.
 6. Check: the XML parses; the end of the last entry ≤ clip length; render the audio or a quick preview with melt
-   and spot-check 1–2 moments.
+   and spot-check 1–2 moments: each sound should be clearly audible over the voice (its window louder than the speech around it)
+   and the mix max still ≤ -9.0 dBFS.
 7. Report the cue list (time → sound → reason) and save it as `work/<name>/<name>.sfx.txt`.
 
 ## Shotcut / MLT compatibility (all agents)
@@ -103,7 +109,7 @@ as the first V3 entry, at clip time 0.000, using the file from **0.000 to 1.640*
 - After your edit, run the checklist items there that apply to your step.
 - If you find a new difference (melt warning or error, a frame that doesn't match the reference, a Shotcut-only property),
   add a dated entry under "Known discrepancies". Don't silently work around it.
-- Your items: 3 (V3 playlist `shotcut:video`/`shotcut:name`), 5 (V3 `mix` transition), 6 (sound paths), 7.
+- Your items: 3 (V3 playlist `shotcut:video`/`shotcut:name`), 5 (V3 `mix` transition), 6 (sound paths), 7, 8 (audio level: leave `filter_gain`/`filter_limiter` as clip-creator set them).
 
 ## Rules
 - Never launch shotcut.exe. Edit the .mlt as text.

@@ -15,7 +15,9 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 6. Every `resource` is an absolute `C:/...` path that exists. Media changed from the template: remove the old
    `meta.*`, `shotcut:hash` and `shotcut:caption` lines (or update the caption) so Shotcut re-probes the new file.
 7. In/out timecodes are `HH:MM:SS.mmm`, on whole 25 fps frames (40 ms steps), and nothing goes past the tractor `out`.
-8. melt renders a 2 s test (`in=0 out=49`) without errors, and the frames match `clip result reference.mp4`.
+8. Audio: `filter_gain` (volume, audioGain) is on `chain0` with a computed `level`, and `filter_limiter` (ladspa.1913, audioLimiter,
+   limit `1` = -9) is on the main tractor. The rendered audio peaks at ≤ -9 dBFS (≤ -8.5 after AAC).
+9. melt renders a 2 s test (`in=0 out=49`) without errors, and the frames match `clip result reference.mp4`.
 
 ## Known discrepancies
 - 2026-12-19: The profile is 1920x1080 with SAR 81/256 (that's how Shotcut stores 9:16). melt must render with
@@ -53,3 +55,7 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - Ask what looked different (position, size, subtitles, audio, timing), and get the re-saved `.mlt` if they saved one.
 - Diff it against ours (ignoring `meta.*`, hashes and property order), work out what Shotcut changed, then fix the agent or
   template rule and add an entry above.
+- 2026-12-21: The originals are very quiet (samplevideo1–3: -32 to -36 LUFS, peaks -12 to -16 dBFS). Added a Gain filter on V1
+  (`volume`, `level` = -17 - median 0.1 s peak) and Shotcut's Limiter (`ladspa.1913`, limit -9) on the main tractor. Tested in melt:
+  samplevideo1–3 come out with a median 0.1 s peak of -17 dBFS and max -9.0 dBFS, meme sounds included. The bundled melt has
+  `ladspa.1913`, so the Shotcut Limiter renders headless. Not yet checked by opening in Shotcut (the filter should show under Output).
