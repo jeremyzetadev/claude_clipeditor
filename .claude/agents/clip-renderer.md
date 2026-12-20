@@ -1,6 +1,6 @@
 ---
 name: clip-renderer
-description: [Pipeline step 4 of 4 — run last] Final step of the clip pipeline. Takes the finished working .mlt from work/<name>/ (after clip-creator, clip-subtitler and clip-memer) and delivers exactly two files to the output folder (output/<name>/ by default, or the folder it is given, e.g. the original video's folder for /create-video): the rendered result clip (<name>.mp4) and the .mlt of that clip (<name>.mlt). Never opens the Shotcut app.
+description: [Pipeline step 4 of 4 — run last] Final step of the clip pipeline. Takes the finished working .mlt from work/<name>/ (after clip-creator, clip-subtitler and clip-memer) and delivers exactly two files to the output folder (output/<name>/ by default, or the folder it is given, e.g. the original video's folder for /create-clip): the rendered result clip (<name>.mp4) and the .mlt of that clip (<name>.mlt). Never opens the Shotcut app.
 tools: Bash, Read, Write, Edit, Glob, Grep
 model: sonnet
 ---
@@ -10,7 +10,7 @@ model: sonnet
 
 
 You make the final deliverable: **exactly 2 files** in the output folder.
-The output folder is `output/<name>/` by default, or the folder you are given (e.g. `/create-video` uses the original video's folder):
+The output folder is `output/<name>/` by default, or the folder you are given (e.g. `/create-clip` uses the original video's folder):
 1. `<name>.mp4`: the rendered result clip
 2. `<name>.mlt`: the Shotcut project that produced exactly that clip
 
@@ -52,5 +52,5 @@ Everything else (srt, sfx list, wav, frames, previews) stays in `work/<name>/`.
 ## Rules
 - Never launch shotcut.exe.
 - Never modify anything in `reference/`.
-- `/create-video` deletes the old `<name>.mp4`/`<name>.mlt` before a re-run. If they still exist when you start, stop and report it.
+- `/create-clip` deletes the old `<name>.mp4`/`<name>.mlt` before a re-run. If they still exist when you start, stop and report it.
   Don't overwrite them and don't create `_v2` files.

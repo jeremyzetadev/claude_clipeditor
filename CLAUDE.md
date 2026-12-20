@@ -47,20 +47,20 @@ Rules:
 - `clip-subtitler`: opus (Taglish → English translation and cleanup need the strongest language judgment)
 - `clip-memer`: opus (choosing meme sounds is judgment about humor and context)
 - `clip-renderer`: sonnet (checklist checks, render, frame verification)
-- The orchestrating session (running `/create-video`) should be on Opus.
+- The orchestrating session (running `/create-clip`) should be on Opus.
 
 ## Command
 - Put originals in `originalvideo/` (`C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipeditor\originalvideo\`).
-- `/create-video [file name or path]` (`.claude/commands/create-video.md`) runs the whole pipeline above.
+- `/create-clip [file name or path]` (`.claude/commands/create-clip.md`) runs the whole pipeline above.
   With no argument it uses the video in `originalvideo/`. The output folder is **the original video's folder** (usually `originalvideo/`): `<video name>_clip.mp4` + `<video name>_clip.mlt` are saved next to it.
   Every run **empties `work/` first** (leftovers from earlier clips are removed). Re-running on the same original also **deletes the old clip .mp4 + .mlt** first, then makes fresh ones with the same names.
-- `/create-videos [A-B] [--redo]` (`.claude/commands/create-videos.md`) is the **batch** version: it processes
+- `/create-clips [A-B] [--redo]` (`.claude/commands/create-clips.md`) is the **batch** version: it processes
   `originalvideo/samplevideo1.mp4` … `samplevideo100.mp4` (limit 100; exact names only, no leading zeros, N read by regex so 1/10/100 never mix) in numeric order, **one video at a time**, each through
   the same 4-agent pipeline, giving `samplevideo<N>_clip.mp4` + `samplevideo<N>_clip.mlt` next to each original.
   It skips videos that already have both output files (so a stopped batch resumes), unless `--redo`. A failed video is
   marked in `work/_batch/progress.md` and the batch continues with the next one.
 
-## Output: exactly 2 files per clip (in `output/<name>/`, or next to the original when using /create-video)
+## Output: exactly 2 files per clip (in `output/<name>/`, or next to the original when using /create-clip)
 - `output/<name>/<name>.mp4`: the result clip (1080x1920, H.264 + AAC 48 kHz)
 - `output/<name>/<name>.mlt`: the .mlt of that exact clip (absolute `C:/...` paths, so it opens in Shotcut)
 - Everything else (srt, sfx list, wav, preview frames) stays in `work/<name>/`.
