@@ -1,6 +1,6 @@
 ---
 name: milestone-commit
-description: Commit and push the claude_shotcut_clipeditor project to GitHub when a milestone or big update is finished. Use it right after you add, rename or rework an agent, command or skill; change CLAUDE.md rules, the pipeline order or docs/shotcut-notes.md; add or replace reference media or templates; finish a successful /create-clip run (new clip .mp4 + .mlt); fix a confirmed Shotcut/MLT discrepancy; or when the user says "commit", "save progress" or "milestone". Not for small typo fixes in the middle of a task: batch those into the next milestone.
+description: Commit and push the claude_shotcut_clipeditor project to GitHub when a milestone or big update is finished. Use it right after you add, rename or rework an agent, command or skill; change CLAUDE.md rules, the pipeline order or docs/shotcut-notes.md; add or replace reference media or templates; finish a successful /create-clips run (new clip .mp4 + .mlt); fix a confirmed Shotcut/MLT discrepancy; or when the user says "commit", "save progress" or "milestone". Not for small typo fixes in the middle of a task: batch those into the next milestone.
 ---
 
 # Milestone commit

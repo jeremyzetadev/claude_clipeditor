@@ -44,7 +44,7 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_sh
 - Keep the reference's transitions (mix for audio, qtblend for video) and track order.
 
 ## Workflow
-1. Input: only the original video path (from `/create-clip`). **The clip is the whole original: same length, no trimming,
+1. Input: only the original video path (from `/create-clips`). **The clip is the whole original: same length, no trimming,
    no start/end, no window selection.** One original → exactly one result clip.
    If the facecam isn't at the reference position, say so and get new crop values; don't guess silently.
 2. Probe the source with ffprobe (resolution, fps, duration). Check that it's 16:9 by **display aspect ratio** (`display_aspect_ratio`), not pixel size: social media downloads can be stored
