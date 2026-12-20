@@ -19,7 +19,7 @@
   <chain id="chain0" out="00:00:21.280">
     <property name="length">00:00:21.320</property>
     <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/originalvideo/samplevideo.mp4</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_shotcut_clipeditor/originalvideo/samplevideo.mp4</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">1</property>
@@ -51,7 +51,7 @@
   <chain id="chain1" out="00:00:21.280">
     <property name="length">00:00:21.320</property>
     <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/originalvideo/samplevideo.mp4</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_shotcut_clipeditor/originalvideo/samplevideo.mp4</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">1</property>
@@ -93,7 +93,7 @@
   <chain id="chain2" out="00:00:01.640">
     <property name="length">00:00:01.680</property>
     <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/Awkward Moment (Anime Sound) - Sound Effect for editing.mp3</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_shotcut_clipeditor/reference/memesounds/Awkward Moment (Anime Sound) - Sound Effect for editing.mp3</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>
@@ -112,7 +112,7 @@
   <chain id="chain3" out="00:00:02.560">
     <property name="length">00:00:02.600</property>
     <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/Taco Bell Bong sound effect.mp3</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_shotcut_clipeditor/reference/memesounds/Taco Bell Bong sound effect.mp3</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>
@@ -131,7 +131,7 @@
   <chain id="chain4" out="00:00:01.680">
     <property name="length">00:00:01.720</property>
     <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/sfx/hits(dropreveal).mp3</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_shotcut_clipeditor/reference/memesounds/sfx/hits(dropreveal).mp3</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>
@@ -150,7 +150,7 @@
   <chain id="chain5" out="00:00:04.000">
     <property name="length">00:00:04.040</property>
     <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/Anime WOW - Sound Effect (HD).mp3</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_shotcut_clipeditor/reference/memesounds/Anime WOW - Sound Effect (HD).mp3</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>
@@ -169,7 +169,7 @@
   <chain id="chain6" out="00:00:00.880">
     <property name="length">00:00:00.920</property>
     <property name="eof">pause</property>
-    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/zz_roland-orchestra-hit.mp3</property>
+    <property name="resource">C:/Users/dime2/Documents/Claude_Projects/claude_shotcut_clipeditor/reference/memesounds/zz_roland-orchestra-hit.mp3</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>

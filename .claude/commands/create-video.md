@@ -6,7 +6,7 @@ argument-hint: [video file in originalvideo/ or full path]
 Create a clip from this video: $ARGUMENTS
 
 ## 1. Parse the arguments
-- **Default input folder:** `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\originalvideo\` (`originalvideo/` in the project).
+- **Default input folder:** `C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipeditor\originalvideo\` (`originalvideo/` in the project).
   - No argument: use the original video in `originalvideo/`. Ignore `*_clip*.mp4` files (earlier results). If there is
     exactly one original without a matching `_clip`, use it. If there are several, list them and ask which one.
   - Just a file name (e.g. `samplevideo.mp4`): look for it in `originalvideo/`.

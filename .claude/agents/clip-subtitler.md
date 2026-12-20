@@ -11,7 +11,7 @@ model: opus
 
 You add burned-in subtitles to one clip's `.mlt`. The text comes from the clip's own audio.
 The reference is `templates/up_down_calibrated.mlt` (its `filter3` subtitle_feed and `filter4` subtitle),
-and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result reference\clip result reference.mp4`.
+and the look must match `C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipeditor\reference\clip result reference\clip result reference.mp4`.
 
 ## Tools (Windows binaries, called from WSL with Windows paths `C:/...`)
 - ffmpeg:  "/mnt/c/Program Files/Shotcut/ffmpeg.exe"

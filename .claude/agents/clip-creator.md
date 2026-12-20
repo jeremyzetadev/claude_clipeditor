@@ -13,7 +13,7 @@ You create one vertical clip from one original 16:9 video, starting from the **c
 `templates/up_down_calibrated.mlt`. It was tuned on 2026-12-19 so that melt reproduces the reference result from the
 reference original. The original Shotcut template `reference/template_up_down.mlt` is kept only for history; its V2 crop
 and position were wrong for this stream layout.
-The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\clip result reference\clip result reference.mp4`.
+The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipeditor\reference\clip result reference\clip result reference.mp4`.
 
 ## Tools (Windows binaries, call from WSL)
 - melt:    "/mnt/c/Program Files/Shotcut/melt.exe"
@@ -34,7 +34,7 @@ The finished look must match `C:\Users\dime2\Documents\Claude_Projects\claude_cl
   rect `-10 -6 1940 535 1` (fills the top ~940 px of the 1080x1920 output). In the main tractor this track has `hide="audio"`
   so the audio is not doubled.
 - V3 (optional): meme sounds, in a playlist using `<entry>` and `<blank>`.
-  Sound library: `C:/Users/dime2/Documents/Claude_Projects/claude_clipeditor/reference/memesounds/` (+ `sfx/` named by use:
+  Sound library: `C:/Users/dime2/Documents/Claude_Projects/claude_shotcut_clipeditor/reference/memesounds/` (+ `sfx/` named by use:
   transition, dropreveal, popup, zoominout, exciting, typing, clicks).
 - Channel watermark (always on, whole clip): `dynamictext` filter (`shotcut:filter` dynamicText) in the main tractor,
   text `twitch.tv/senpaiplaysph`, family `Verdana Bold`, size 139, weight 700, fgcolour `#ffa400fd` (violet, sampled from the

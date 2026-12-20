@@ -1,4 +1,4 @@
-# claude_clipeditor
+# claude_shotcut_clipeditor
 
 ## Core idea
 One 16:9 original video → one 9:16 clip (1080x1920), recomposed top/bottom:
@@ -9,7 +9,7 @@ The clip is made by writing a Shotcut `.mlt` file as text and rendering it with 
 ## Reference (source of truth)
 - `templates/up_down_calibrated.mlt`: **the template to copy** (calibrated against the reference pair on 2026-12-19; work on a copy in `work/<name>/`).
 - `reference/template_up_down.mlt`: the original Shotcut template, kept for history (its facecam crop was wrong for this stream layout).
-- `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\reference\`
+- `C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipeditor\reference\`
   - `original short video reference/original short video reference.mp4`: the 16:9 sample original (input)
   - `clip result reference/clip result reference.mp4`: the expected result made from that original (1080x1920, 25 fps, H.264 + AAC 48 kHz)
   - The original is 1920x1080 at 60 fps, 14.06 s; the result is the same length at 25 fps. Output is always 25 fps.
@@ -50,7 +50,7 @@ Rules:
 - The orchestrating session (running `/create-video`) should be on Opus.
 
 ## Command
-- Put originals in `originalvideo/` (`C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\originalvideo\`).
+- Put originals in `originalvideo/` (`C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipeditor\originalvideo\`).
 - `/create-video [file name or path]` (`.claude/commands/create-video.md`) runs the whole pipeline above.
   With no argument it uses the video in `originalvideo/`. The output folder is **the original video's folder** (usually `originalvideo/`): `<video name>_clip.mp4` + `<video name>_clip.mlt` are saved next to it.
   Every run **empties `work/` first** (leftovers from earlier clips are removed). Re-running on the same original also **deletes the old clip .mp4 + .mlt** first, then makes fresh ones with the same names.
@@ -88,7 +88,7 @@ Rules:
 - The reference pair (original reference → clip result reference) is the test: if our render doesn't match it, that's a discrepancy.
 
 ## Git (milestone commits)
-- The remote `origin` (https://github.com/jeremyzetadev/claude_clipeditor, `main`) is a full copy of the project,
+- The remote `origin` (https://github.com/jeremyzetadev/claude_shotcut_clipeditor, `main`) is a full copy of the project,
   media included (reference videos, sounds, templates), so the setup can be rebuilt if this PC is lost.
   **Exception:** `.gitignore` excludes `originalvideo/` (originals and their rendered clips change every run, so they're not versioned).
 - After every milestone or big update, use the `milestone-commit` skill (`.claude/skills/milestone-commit/SKILL.md`):

@@ -1,11 +1,11 @@
 ---
 name: milestone-commit
-description: Commit and push the claude_clipeditor project to GitHub when a milestone or big update is finished. Use it right after you add, rename or rework an agent, command or skill; change CLAUDE.md rules, the pipeline order or docs/shotcut-notes.md; add or replace reference media or templates; finish a successful /create-video run (new clip .mp4 + .mlt); fix a confirmed Shotcut/MLT discrepancy; or when the user says "commit", "save progress" or "milestone". Not for small typo fixes in the middle of a task: batch those into the next milestone.
+description: Commit and push the claude_shotcut_clipeditor project to GitHub when a milestone or big update is finished. Use it right after you add, rename or rework an agent, command or skill; change CLAUDE.md rules, the pipeline order or docs/shotcut-notes.md; add or replace reference media or templates; finish a successful /create-video run (new clip .mp4 + .mlt); fix a confirmed Shotcut/MLT discrepancy; or when the user says "commit", "save progress" or "milestone". Not for small typo fixes in the middle of a task: batch those into the next milestone.
 ---
 
 # Milestone commit
 
-The user wants the GitHub remote (`origin` = https://github.com/jeremyzetadev/claude_clipeditor, branch `main`)
+The user wants the GitHub remote (`origin` = https://github.com/jeremyzetadev/claude_shotcut_clipeditor, branch `main`)
 to always be a full copy of this project, media included, **except `originalvideo/`** (listed in `.gitignore`: originals and
 their rendered clips change every run). Never force-add anything from `originalvideo/`.
 At each milestone: commit **and** push.

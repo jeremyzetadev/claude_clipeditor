@@ -10,7 +10,7 @@ This runs the single-video pipeline from `/create-video` (`.claude/commands/crea
 Never run two videos (or two agents) in parallel: the agents share `work/` and `docs/streamer-voice-profile.md`.
 
 ## 1. Find the batch
-- Folder: `C:\Users\dime2\Documents\Claude_Projects\claude_clipeditor\originalvideo\` (`originalvideo/`).
+- Folder: `C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipeditor\originalvideo\` (`originalvideo/`).
 - **Exact name match, never by eye or by prefix.** A file is an input only if its *whole* name matches
   `^samplevideo([1-9][0-9]?|100)\.mp4$`, which means N = 1 … 100 written without leading zeros, lowercase `samplevideo`, lowercase `.mp4`,
   nothing before or after. N is the captured number, so `samplevideo1.mp4` is N=1 and `samplevideo10.mp4` is N=10,
