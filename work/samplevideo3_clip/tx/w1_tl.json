@@ -1,0 +1,325 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "tl",
+		"translate": false
+	},
+	"result": {
+		"language": "tl"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,320"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3320
+			},
+			"text": " Hmm, it's like in the Jujutsu Kaisen, the courses...",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.396946,
+					"t_dtw": -1
+				},
+				{
+					"text": " Hmm",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,720"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 720
+					},
+					"id": 8239,
+					"p": 0.337386,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:00,720",
+						"to": "00:00:00,730"
+					},
+					"offsets": {
+						"from": 720,
+						"to": 730
+					},
+					"id": 11,
+					"p": 0.767134,
+					"t_dtw": -1
+				},
+				{
+					"text": " it",
+					"timestamps": {
+						"from": "00:00:00,830",
+						"to": "00:00:00,860"
+					},
+					"offsets": {
+						"from": 830,
+						"to": 860
+					},
+					"id": 309,
+					"p": 0.883997,
+					"t_dtw": -1
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:00,860",
+						"to": "00:00:00,930"
+					},
+					"offsets": {
+						"from": 860,
+						"to": 930
+					},
+					"id": 311,
+					"p": 0.992992,
+					"t_dtw": -1
+				},
+				{
+					"text": " like",
+					"timestamps": {
+						"from": "00:00:00,990",
+						"to": "00:00:01,030"
+					},
+					"offsets": {
+						"from": 990,
+						"to": 1030
+					},
+					"id": 411,
+					"p": 0.987002,
+					"t_dtw": -1
+				},
+				{
+					"text": " in",
+					"timestamps": {
+						"from": "00:00:01,100",
+						"to": "00:00:01,230"
+					},
+					"offsets": {
+						"from": 1100,
+						"to": 1230
+					},
+					"id": 294,
+					"p": 0.893375,
+					"t_dtw": -1
+				},
+				{
+					"text": " the",
+					"timestamps": {
+						"from": "00:00:01,230",
+						"to": "00:00:01,420"
+					},
+					"offsets": {
+						"from": 1230,
+						"to": 1420
+					},
+					"id": 264,
+					"p": 0.935092,
+					"t_dtw": -1
+				},
+				{
+					"text": " J",
+					"timestamps": {
+						"from": "00:00:01,420",
+						"to": "00:00:01,480"
+					},
+					"offsets": {
+						"from": 1420,
+						"to": 1480
+					},
+					"id": 508,
+					"p": 0.566156,
+					"t_dtw": -1
+				},
+				{
+					"text": "uj",
+					"timestamps": {
+						"from": "00:00:01,480",
+						"to": "00:00:01,610"
+					},
+					"offsets": {
+						"from": 1480,
+						"to": 1610
+					},
+					"id": 4579,
+					"p": 0.882679,
+					"t_dtw": -1
+				},
+				{
+					"text": "uts",
+					"timestamps": {
+						"from": "00:00:01,610",
+						"to": "00:00:01,790"
+					},
+					"offsets": {
+						"from": 1610,
+						"to": 1790
+					},
+					"id": 3648,
+					"p": 0.988944,
+					"t_dtw": -1
+				},
+				{
+					"text": "u",
+					"timestamps": {
+						"from": "00:00:01,790",
+						"to": "00:00:01,830"
+					},
+					"offsets": {
+						"from": 1790,
+						"to": 1830
+					},
+					"id": 84,
+					"p": 0.998197,
+					"t_dtw": -1
+				},
+				{
+					"text": " K",
+					"timestamps": {
+						"from": "00:00:01,890",
+						"to": "00:00:01,900"
+					},
+					"offsets": {
+						"from": 1890,
+						"to": 1900
+					},
+					"id": 591,
+					"p": 0.795099,
+					"t_dtw": -1
+				},
+				{
+					"text": "ais",
+					"timestamps": {
+						"from": "00:00:01,940",
+						"to": "00:00:02,080"
+					},
+					"offsets": {
+						"from": 1940,
+						"to": 2080
+					},
+					"id": 1527,
+					"p": 0.999291,
+					"t_dtw": -1
+				},
+				{
+					"text": "en",
+					"timestamps": {
+						"from": "00:00:02,130",
+						"to": "00:00:02,270"
+					},
+					"offsets": {
+						"from": 2130,
+						"to": 2270
+					},
+					"id": 268,
+					"p": 0.947992,
+					"t_dtw": -1
+				},
+				{
+					"text": ",",
+					"timestamps": {
+						"from": "00:00:02,270",
+						"to": "00:00:02,440"
+					},
+					"offsets": {
+						"from": 2270,
+						"to": 2440
+					},
+					"id": 11,
+					"p": 0.720064,
+					"t_dtw": -1
+				},
+				{
+					"text": " the",
+					"timestamps": {
+						"from": "00:00:02,450",
+						"to": "00:00:02,710"
+					},
+					"offsets": {
+						"from": 2450,
+						"to": 2710
+					},
+					"id": 264,
+					"p": 0.532403,
+					"t_dtw": -1
+				},
+				{
+					"text": " courses",
+					"timestamps": {
+						"from": "00:00:02,710",
+						"to": "00:00:03,280"
+					},
+					"offsets": {
+						"from": 2710,
+						"to": 3280
+					},
+					"id": 7712,
+					"p": 0.603107,
+					"t_dtw": -1
+				},
+				{
+					"text": "...",
+					"timestamps": {
+						"from": "00:00:03,310",
+						"to": "00:00:03,310"
+					},
+					"offsets": {
+						"from": 3310,
+						"to": 3310
+					},
+					"id": 485,
+					"p": 0.354453,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_166]",
+					"timestamps": {
+						"from": "00:00:03,320",
+						"to": "00:00:03,320"
+					},
+					"offsets": {
+						"from": 3320,
+						"to": 3320
+					},
+					"id": 50531,
+					"p": 0.985823,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

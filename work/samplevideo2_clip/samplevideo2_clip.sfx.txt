@@ -1,0 +1,24 @@
+samplevideo2_clip - V3 meme sounds (clip-memer, 2026-12-21, loudness rule: sounds about +2 dB over the leveled audio)
+Clip: 291 frames @ 25 fps (11.640 s), tractor out 00:00:11.600. Last V3 entry ends at 10.000.
+Leveled audio (melt render of V1 with filter_gain +16.1 dB, V3 empty): whole clip -22.9 LUFS;
+game voice "That's suspicious" 0-1.6 s -18.2 LUFS, Lavinia's line 1.6-7.1 s -25.0 LUFS (4.92-7.12 s: -25.5),
+streamer "it's a trap!" 7.1-8.4 s -19.1 LUFS, game audio 8.4-10.0 s -24.1 LUFS.
+Gain = volume/audioGain filter on each chain: level = reference loudness + 2 - sound LUFS (file part used), then adjusted after measuring.
+
+time    -> sound (file part used)                                                     gain      reason
+00.000  -> Awkward Moment (Anime Sound) - Sound Effect for editing.mp3 (0.000-1.640)  +9.6 dB   signature intro (fixed, every clip); ref = game voice -18.2 (file part is quiet, -24.6 LUFS)
+04.920  -> Hell's Kitchen Dramatic Sound (Waterphone) - Sound Effect (HD).mp3 (0.000-2.200)  -11.4 dB  tension: the waterphone swells while Lavinia explains the mysterious letter/boat, peaks just before and stops at 7.12 when he says "it's a trap!" (never over his line)
+08.400  -> Vine Boom sound effect meme.mp3 (0.000-1.600)                              -11.9 dB  dramatic reveal right on the end of the punchline "trap!" (cue ends 8.40)
+
+Measured in the melt render (sound-only = mix - V1-only render, ebur128):
+- intro: 0-0.6 s -20.4 LUFS vs game -21.6 (+1.2 dB). Over the full 1.64 s the loud game line "That's suspicious" (-18.2) is louder than
+  the decaying intro; raising the gain further barely helps because the -9 dB limiter is already catching that line (8.4 -> 9.6 dB gave only +0.4).
+- Hell's Kitchen: 4.92-7.12 s -23.5 LUFS vs game -25.5 (+2.0 dB); momentary peak at its swell ~+4-5 dB around 6.9 s.
+- Vine Boom: 8.4-10.0 s -22.2 LUFS vs game -24.1 (+1.9 dB). (First try at -12.3 measured +1.6, raised to -11.9.)
+- Mix max peak -9.0 dBFS (filter_limiter); whole mix -21.8 LUFS; render length 11.640 s.
+
+Not used / notes:
+- No streamer line in the first 2 s (game voice only), so no hook sound after the intro.
+- 3 sounds in 11.6 s (intro + 2), sparing; nothing after 10.0 s so the clip ends on the game line.
+- Duplicates: Hell's Kitchen and Anime WOW have the same byte size (99193) and same duration (4.063 s) but different bytes/md5,
+  and their loudness envelopes differ (WOW peaks at 0.5 s, the waterphone swells to 2 s), so they are different sounds; only Hell's Kitchen is used. Awkward Moment / I Got This (HD) not used after the intro.

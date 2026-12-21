@@ -1,0 +1,881 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "C:/Users/dime2/AppData/Local/Meltytech/Shotcut/extensions/whispermodel/ggml-large-v3-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,320"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4320
+			},
+			"text": " oracle stones are born of specific human activities",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.962676,
+					"t_dtw": -1
+				},
+				{
+					"text": " or",
+					"timestamps": {
+						"from": "00:00:00,070",
+						"to": "00:00:00,130"
+					},
+					"offsets": {
+						"from": 70,
+						"to": 130
+					},
+					"id": 420,
+					"p": 0.194638,
+					"t_dtw": -1
+				},
+				{
+					"text": "acle",
+					"timestamps": {
+						"from": "00:00:00,130",
+						"to": "00:00:00,390"
+					},
+					"offsets": {
+						"from": 130,
+						"to": 390
+					},
+					"id": 7041,
+					"p": 0.999384,
+					"t_dtw": -1
+				},
+				{
+					"text": " stones",
+					"timestamps": {
+						"from": "00:00:00,390",
+						"to": "00:00:00,780"
+					},
+					"offsets": {
+						"from": 390,
+						"to": 780
+					},
+					"id": 14083,
+					"p": 0.989517,
+					"t_dtw": -1
+				},
+				{
+					"text": " are",
+					"timestamps": {
+						"from": "00:00:00,780",
+						"to": "00:00:00,960"
+					},
+					"offsets": {
+						"from": 780,
+						"to": 960
+					},
+					"id": 366,
+					"p": 0.995147,
+					"t_dtw": -1
+				},
+				{
+					"text": " born",
+					"timestamps": {
+						"from": "00:00:01,020",
+						"to": "00:00:01,230"
+					},
+					"offsets": {
+						"from": 1020,
+						"to": 1230
+					},
+					"id": 4232,
+					"p": 0.994766,
+					"t_dtw": -1
+				},
+				{
+					"text": " of",
+					"timestamps": {
+						"from": "00:00:01,230",
+						"to": "00:00:01,360"
+					},
+					"offsets": {
+						"from": 1230,
+						"to": 1360
+					},
+					"id": 295,
+					"p": 0.99501,
+					"t_dtw": -1
+				},
+				{
+					"text": " specific",
+					"timestamps": {
+						"from": "00:00:01,360",
+						"to": "00:00:01,860"
+					},
+					"offsets": {
+						"from": 1360,
+						"to": 1860
+					},
+					"id": 2685,
+					"p": 0.993205,
+					"t_dtw": -1
+				},
+				{
+					"text": " human",
+					"timestamps": {
+						"from": "00:00:01,900",
+						"to": "00:00:02,240"
+					},
+					"offsets": {
+						"from": 1900,
+						"to": 2240
+					},
+					"id": 1952,
+					"p": 0.995947,
+					"t_dtw": -1
+				},
+				{
+					"text": " activities",
+					"timestamps": {
+						"from": "00:00:02,240",
+						"to": "00:00:04,320"
+					},
+					"offsets": {
+						"from": 2240,
+						"to": 4320
+					},
+					"id": 5354,
+					"p": 0.98627,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_216]",
+					"timestamps": {
+						"from": "00:00:04,320",
+						"to": "00:00:04,320"
+					},
+					"offsets": {
+						"from": 4320,
+						"to": 4320
+					},
+					"id": 50581,
+					"p": 0.0742961,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,320",
+				"to": "00:00:08,000"
+			},
+			"offsets": {
+				"from": 4320,
+				"to": 8000
+			},
+			"text": " simply put when negative emotions towards others",
+			"tokens": [
+				{
+					"text": " simply",
+					"timestamps": {
+						"from": "00:00:04,390",
+						"to": "00:00:05,110"
+					},
+					"offsets": {
+						"from": 4390,
+						"to": 5110
+					},
+					"id": 2935,
+					"p": 0.980546,
+					"t_dtw": -1
+				},
+				{
+					"text": " put",
+					"timestamps": {
+						"from": "00:00:05,110",
+						"to": "00:00:05,520"
+					},
+					"offsets": {
+						"from": 5110,
+						"to": 5520
+					},
+					"id": 829,
+					"p": 0.998622,
+					"t_dtw": -1
+				},
+				{
+					"text": " when",
+					"timestamps": {
+						"from": "00:00:05,520",
+						"to": "00:00:05,820"
+					},
+					"offsets": {
+						"from": 5520,
+						"to": 5820
+					},
+					"id": 562,
+					"p": 0.844452,
+					"t_dtw": -1
+				},
+				{
+					"text": " negative",
+					"timestamps": {
+						"from": "00:00:05,820",
+						"to": "00:00:06,420"
+					},
+					"offsets": {
+						"from": 5820,
+						"to": 6420
+					},
+					"id": 3671,
+					"p": 0.999462,
+					"t_dtw": -1
+				},
+				{
+					"text": " emotions",
+					"timestamps": {
+						"from": "00:00:06,420",
+						"to": "00:00:07,020"
+					},
+					"offsets": {
+						"from": 6420,
+						"to": 7020
+					},
+					"id": 8462,
+					"p": 0.999293,
+					"t_dtw": -1
+				},
+				{
+					"text": " towards",
+					"timestamps": {
+						"from": "00:00:07,020",
+						"to": "00:00:07,530"
+					},
+					"offsets": {
+						"from": 7020,
+						"to": 7530
+					},
+					"id": 3030,
+					"p": 0.997409,
+					"t_dtw": -1
+				},
+				{
+					"text": " others",
+					"timestamps": {
+						"from": "00:00:07,540",
+						"to": "00:00:08,000"
+					},
+					"offsets": {
+						"from": 7540,
+						"to": 8000
+					},
+					"id": 2357,
+					"p": 0.997016,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_400]",
+					"timestamps": {
+						"from": "00:00:08,000",
+						"to": "00:00:08,000"
+					},
+					"offsets": {
+						"from": 8000,
+						"to": 8000
+					},
+					"id": 50765,
+					"p": 0.728753,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,000",
+				"to": "00:00:14,080"
+			},
+			"offsets": {
+				"from": 8000,
+				"to": 14080
+			},
+			"text": " fear anger jealousy and resentment reach their extreme they crystallize",
+			"tokens": [
+				{
+					"text": " fear",
+					"timestamps": {
+						"from": "00:00:08,070",
+						"to": "00:00:08,370"
+					},
+					"offsets": {
+						"from": 8070,
+						"to": 8370
+					},
+					"id": 4240,
+					"p": 0.998797,
+					"t_dtw": -1
+				},
+				{
+					"text": " anger",
+					"timestamps": {
+						"from": "00:00:08,370",
+						"to": "00:00:08,840"
+					},
+					"offsets": {
+						"from": 8370,
+						"to": 8840
+					},
+					"id": 10240,
+					"p": 0.918611,
+					"t_dtw": -1
+				},
+				{
+					"text": " jealousy",
+					"timestamps": {
+						"from": "00:00:08,840",
+						"to": "00:00:09,530"
+					},
+					"offsets": {
+						"from": 8840,
+						"to": 9530
+					},
+					"id": 36103,
+					"p": 0.995108,
+					"t_dtw": -1
+				},
+				{
+					"text": " and",
+					"timestamps": {
+						"from": "00:00:09,610",
+						"to": "00:00:09,860"
+					},
+					"offsets": {
+						"from": 9610,
+						"to": 9860
+					},
+					"id": 293,
+					"p": 0.999792,
+					"t_dtw": -1
+				},
+				{
+					"text": " resentment",
+					"timestamps": {
+						"from": "00:00:09,890",
+						"to": "00:00:10,800"
+					},
+					"offsets": {
+						"from": 9890,
+						"to": 10800
+					},
+					"id": 43131,
+					"p": 0.998439,
+					"t_dtw": -1
+				},
+				{
+					"text": " reach",
+					"timestamps": {
+						"from": "00:00:10,800",
+						"to": "00:00:11,230"
+					},
+					"offsets": {
+						"from": 10800,
+						"to": 11230
+					},
+					"id": 2524,
+					"p": 0.984113,
+					"t_dtw": -1
+				},
+				{
+					"text": " their",
+					"timestamps": {
+						"from": "00:00:11,270",
+						"to": "00:00:11,750"
+					},
+					"offsets": {
+						"from": 11270,
+						"to": 11750
+					},
+					"id": 641,
+					"p": 0.997075,
+					"t_dtw": -1
+				},
+				{
+					"text": " extreme",
+					"timestamps": {
+						"from": "00:00:11,780",
+						"to": "00:00:12,960"
+					},
+					"offsets": {
+						"from": 11780,
+						"to": 12960
+					},
+					"id": 8084,
+					"p": 0.981517,
+					"t_dtw": -1
+				},
+				{
+					"text": " they",
+					"timestamps": {
+						"from": "00:00:12,960",
+						"to": "00:00:13,250"
+					},
+					"offsets": {
+						"from": 12960,
+						"to": 13250
+					},
+					"id": 436,
+					"p": 0.946225,
+					"t_dtw": -1
+				},
+				{
+					"text": " crystall",
+					"timestamps": {
+						"from": "00:00:13,250",
+						"to": "00:00:13,840"
+					},
+					"offsets": {
+						"from": 13250,
+						"to": 13840
+					},
+					"id": 31924,
+					"p": 0.977747,
+					"t_dtw": -1
+				},
+				{
+					"text": "ize",
+					"timestamps": {
+						"from": "00:00:13,840",
+						"to": "00:00:14,080"
+					},
+					"offsets": {
+						"from": 13840,
+						"to": 14080
+					},
+					"id": 1125,
+					"p": 0.998157,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_704]",
+					"timestamps": {
+						"from": "00:00:14,080",
+						"to": "00:00:14,080"
+					},
+					"offsets": {
+						"from": 14080,
+						"to": 14080
+					},
+					"id": 51069,
+					"p": 0.77903,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,080",
+				"to": "00:00:18,560"
+			},
+			"offsets": {
+				"from": 14080,
+				"to": 18560
+			},
+			"text": " into what's known as an oracle stone it's like in the jujutsu kaisen the",
+			"tokens": [
+				{
+					"text": " into",
+					"timestamps": {
+						"from": "00:00:14,150",
+						"to": "00:00:14,360"
+					},
+					"offsets": {
+						"from": 14150,
+						"to": 14360
+					},
+					"id": 666,
+					"p": 0.999441,
+					"t_dtw": -1
+				},
+				{
+					"text": " what",
+					"timestamps": {
+						"from": "00:00:14,380",
+						"to": "00:00:14,680"
+					},
+					"offsets": {
+						"from": 14380,
+						"to": 14680
+					},
+					"id": 437,
+					"p": 0.999865,
+					"t_dtw": -1
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:14,680",
+						"to": "00:00:14,830"
+					},
+					"offsets": {
+						"from": 14680,
+						"to": 14830
+					},
+					"id": 311,
+					"p": 0.999758,
+					"t_dtw": -1
+				},
+				{
+					"text": " known",
+					"timestamps": {
+						"from": "00:00:14,830",
+						"to": "00:00:15,210"
+					},
+					"offsets": {
+						"from": 14830,
+						"to": 15210
+					},
+					"id": 2570,
+					"p": 0.99988,
+					"t_dtw": -1
+				},
+				{
+					"text": " as",
+					"timestamps": {
+						"from": "00:00:15,210",
+						"to": "00:00:15,360"
+					},
+					"offsets": {
+						"from": 15210,
+						"to": 15360
+					},
+					"id": 382,
+					"p": 0.999886,
+					"t_dtw": -1
+				},
+				{
+					"text": " an",
+					"timestamps": {
+						"from": "00:00:15,360",
+						"to": "00:00:15,490"
+					},
+					"offsets": {
+						"from": 15360,
+						"to": 15490
+					},
+					"id": 364,
+					"p": 0.999369,
+					"t_dtw": -1
+				},
+				{
+					"text": " or",
+					"timestamps": {
+						"from": "00:00:15,520",
+						"to": "00:00:15,660"
+					},
+					"offsets": {
+						"from": 15520,
+						"to": 15660
+					},
+					"id": 420,
+					"p": 0.982712,
+					"t_dtw": -1
+				},
+				{
+					"text": "acle",
+					"timestamps": {
+						"from": "00:00:15,690",
+						"to": "00:00:15,940"
+					},
+					"offsets": {
+						"from": 15690,
+						"to": 15940
+					},
+					"id": 7041,
+					"p": 0.999819,
+					"t_dtw": -1
+				},
+				{
+					"text": " stone",
+					"timestamps": {
+						"from": "00:00:15,980",
+						"to": "00:00:16,340"
+					},
+					"offsets": {
+						"from": 15980,
+						"to": 16340
+					},
+					"id": 7581,
+					"p": 0.996795,
+					"t_dtw": -1
+				},
+				{
+					"text": " it",
+					"timestamps": {
+						"from": "00:00:16,340",
+						"to": "00:00:16,490"
+					},
+					"offsets": {
+						"from": 16340,
+						"to": 16490
+					},
+					"id": 309,
+					"p": 0.592909,
+					"t_dtw": -1
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:16,490",
+						"to": "00:00:16,640"
+					},
+					"offsets": {
+						"from": 16490,
+						"to": 16640
+					},
+					"id": 311,
+					"p": 0.999079,
+					"t_dtw": -1
+				},
+				{
+					"text": " like",
+					"timestamps": {
+						"from": "00:00:16,640",
+						"to": "00:00:16,910"
+					},
+					"offsets": {
+						"from": 16640,
+						"to": 16910
+					},
+					"id": 411,
+					"p": 0.988097,
+					"t_dtw": -1
+				},
+				{
+					"text": " in",
+					"timestamps": {
+						"from": "00:00:16,910",
+						"to": "00:00:17,080"
+					},
+					"offsets": {
+						"from": 16910,
+						"to": 17080
+					},
+					"id": 294,
+					"p": 0.898025,
+					"t_dtw": -1
+				},
+				{
+					"text": " the",
+					"timestamps": {
+						"from": "00:00:17,080",
+						"to": "00:00:17,320"
+					},
+					"offsets": {
+						"from": 17080,
+						"to": 17320
+					},
+					"id": 264,
+					"p": 0.918536,
+					"t_dtw": -1
+				},
+				{
+					"text": " ju",
+					"timestamps": {
+						"from": "00:00:17,320",
+						"to": "00:00:17,470"
+					},
+					"offsets": {
+						"from": 17320,
+						"to": 17470
+					},
+					"id": 3649,
+					"p": 0.507755,
+					"t_dtw": -1
+				},
+				{
+					"text": "j",
+					"timestamps": {
+						"from": "00:00:17,470",
+						"to": "00:00:17,530"
+					},
+					"offsets": {
+						"from": 17470,
+						"to": 17530
+					},
+					"id": 73,
+					"p": 0.936017,
+					"t_dtw": -1
+				},
+				{
+					"text": "uts",
+					"timestamps": {
+						"from": "00:00:17,550",
+						"to": "00:00:17,770"
+					},
+					"offsets": {
+						"from": 17550,
+						"to": 17770
+					},
+					"id": 3648,
+					"p": 0.843546,
+					"t_dtw": -1
+				},
+				{
+					"text": "u",
+					"timestamps": {
+						"from": "00:00:17,770",
+						"to": "00:00:17,830"
+					},
+					"offsets": {
+						"from": 17770,
+						"to": 17830
+					},
+					"id": 84,
+					"p": 0.988433,
+					"t_dtw": -1
+				},
+				{
+					"text": " k",
+					"timestamps": {
+						"from": "00:00:17,840",
+						"to": "00:00:17,900"
+					},
+					"offsets": {
+						"from": 17840,
+						"to": 17900
+					},
+					"id": 350,
+					"p": 0.846579,
+					"t_dtw": -1
+				},
+				{
+					"text": "ais",
+					"timestamps": {
+						"from": "00:00:17,900",
+						"to": "00:00:18,140"
+					},
+					"offsets": {
+						"from": 17900,
+						"to": 18140
+					},
+					"id": 1527,
+					"p": 0.770258,
+					"t_dtw": -1
+				},
+				{
+					"text": "en",
+					"timestamps": {
+						"from": "00:00:18,140",
+						"to": "00:00:18,400"
+					},
+					"offsets": {
+						"from": 18140,
+						"to": 18400
+					},
+					"id": 268,
+					"p": 0.983509,
+					"t_dtw": -1
+				},
+				{
+					"text": " the",
+					"timestamps": {
+						"from": "00:00:18,400",
+						"to": "00:00:18,550"
+					},
+					"offsets": {
+						"from": 18400,
+						"to": 18550
+					},
+					"id": 264,
+					"p": 0.949816,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_928]",
+					"timestamps": {
+						"from": "00:00:18,560",
+						"to": "00:00:18,560"
+					},
+					"offsets": {
+						"from": 18560,
+						"to": 18560
+					},
+					"id": 51293,
+					"p": 0.466814,
+					"t_dtw": -1
+				}
+			]
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,560",
+				"to": "00:00:19,520"
+			},
+			"offsets": {
+				"from": 18560,
+				"to": 19520
+			},
+			"text": " courses",
+			"tokens": [
+				{
+					"text": " courses",
+					"timestamps": {
+						"from": "00:00:18,630",
+						"to": "00:00:19,520"
+					},
+					"offsets": {
+						"from": 18630,
+						"to": 19520
+					},
+					"id": 7712,
+					"p": 0.82062,
+					"t_dtw": -1
+				},
+				{
+					"text": "[_TT_976]",
+					"timestamps": {
+						"from": "00:00:19,520",
+						"to": "00:00:19,520"
+					},
+					"offsets": {
+						"from": 19520,
+						"to": 19520
+					},
+					"id": 51341,
+					"p": 0.899473,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

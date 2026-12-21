@@ -19,6 +19,13 @@ separation problem: the better we pull his voice out of the mix, the more we cat
 - He **addresses chat by name** (3rd samplevideo: "Wow, that's cool, Shinku/Shinko!" while chatter `Shinichi_Ichi` was on the chat list). Read the chat names in the frame.
 - Style: short, casual reactions to what's on screen ("is it a like magician? oh, it's a mage"); questions to himself or chat.
 - He often **reacts to on-screen text** (class names, title cards). If a word is unclear, check the frame: the game often shows it.
+- **Game VO can be as centred as his mic** (samplevideo1, 2026-12-21, a voiced story game with a dialogue box): the game's English VO
+  (Blackbird: "That's why we should bring more lucky charms for safety."; the player character, named **"Senpai"** in the game: "We...? Am I going to
+  travel with Blackbird for this commission?") had a 15–20 dB mid/side gap, so the gap alone did NOT separate it. What did: (1) the line matched the
+  on-screen dialogue box word for word, (2) the avatar's mouth stayed closed 0–8.5 s, (3) his own speech was 10–15 dB louder (mid -24 to -30 dB vs
+  -42 to -48 for the VO) with a 30–45 dB gap. A dialogue-box speaker named "Senpai" is the game protagonist, not him.
+  **Loudness is not proof either** (samplevideo2, 2026-12-21): a male game line "That's suspicious." came in as loud as his mic (-23 to -30 dB, 40 dB gap).
+  The dialogue-box match + closed mouth decided it. In this game, check every line against the dialogue box first.
 - He talks **over game music**. Speech under loud music is often missed: that's acceptable, but try the window trick below.
 
 ## Mic and audio fingerprint
@@ -86,6 +93,13 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
 - "dragon armor" (3rd samplevideo, 12.75–13.8 s): clear on every pass.
 - "woo!" (19.45–20.4 s): "Woo!" / "Woooooh!".
 
+- "a guard?" / "personal bodyguard?" (samplevideo1, 11.7–13.6 s): the full window (en, tl, whole clip) heard "a guard?"; a tight 11.5–12.4 cut heard
+  "Anchor?" (en) / "Ang card?" (tl). Kept "a guard?" (real words, fits "personal bodyguard?"). Tight cuts can garble a 2-syllable word: confirm on the wider window.
+
+- "it's a trap!" (samplevideo2, 7.15–7.65 s, reacting to a suspicious letter in the story game): plain-mix `en` on the tight 6.8–7.9 window and `tl` on
+  6.5–8.3 both gave "It's a trap."; `en` on the wider window mixed in the game VO ("They much beyond that. - Sit drop."), `auto` gave Turkish "Sıfır at.".
+  Lesson: when a window starts inside game VO, cut it tight to his bursts.
+
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
 - samplevideo 0–5.7 s: the avatar's mouth moves under the game music, but whisper hears no speech. Possibly about 5 words, per the user. Tested on 2026-12-19
@@ -113,6 +127,17 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 - 2026-12-19 samplevideo #3 re-run (laugh rule): 15 cues = `*laughs*` (1.12–2.88, now the hook cue) + the same 14. Re-ran `en` on all 6 windows: identical words
   ("The transformation sound!", "It's a Sailor Moon transformation sound.", "Change!", "It's a knock, knock dragon armor.", "Wow, that's cool, Shinku!", "Woo!"),
   so the earlier timing/cue choices were kept. "Change!" and "knock, knock" still left out (unresolved). Facecam crop for mouth checks on this 1920x1920 repost: x 1600–1800, y 1600–1760 (source pixels).
+- 2026-12-21 samplevideo1 (story game, dialogue box): 5 cues (so what / am I / a guard? / personal / bodyguard?), 9.36–14.20 s. Dropped as game VO: 0–2.75 s
+  Blackbird line and 4.0–8.5 s protagonist "Senpai" line (on-screen text + closed mouth). No speech or laugh in the first 2 s, so no hook cue. Plain-mix `en` on one
+  8.8–14.24 window was enough; no Demucs. Loudness: original is quiet (~-34 dBFS peaks); boosting the WAV +17 dB before whisper worked fine.
+- 2026-12-21 samplevideo2 (same story game, Lavinia/Blackbird dialogue): 2 cues (it's a / trap!), 7.12–8.40 s. Dropped as game VO: 0.5–1.05 s "That's suspicious."
+  (loud, 40 dB mid/side gap like his mic, but word for word the dialogue box and mouth closed) and Lavinia's line 1.5–11.5 s (-43 dB, gap 15–20 dB). No hook in the
+  first 2 s. Lip-sync lagged his audio by ~0.25 s (mouth open 7.4–8.1 s). Facecam mouth crop on this 1920x1080 layout: x 1610–1770, y 880–990. +16 dB WAV boost, no Demucs.
+- 2026-12-21 samplevideo3 (same story game, Lavinia explaining Oracle Stones): 5 cues (it's like / in the / Jujutsu / Kaisen, / the curses), 16.80–19.48 s.
+  Dropped as game VO: Lavinia 0–16.5 s ("Oracle Stones are born of specific human activities. Simply put, when negative emotions ... crystallize into
+  what's known as an Oracle Stone."): dialogue box word for word, mouth closed, mid -41 to -47 dB, gap 15–28 dB. His line was -28 to -32 dB mid with a 30–35 dB gap,
+  so in this game loudness + gap did separate them. The whole-clip `en` pass alone gave both lines correctly; one window (16.2–19.52) en + tl confirmed. tl added
+  a leading "Hmm" (mouth still closed at 16.8): left out. No hook in the first 2 s. +16 dB WAV boost, no Demucs.
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler
