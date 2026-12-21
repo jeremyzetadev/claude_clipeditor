@@ -22,25 +22,27 @@ Examples: `/create-clips` (every samplevideo not done yet), `/create-clips 7` (o
   `samplevideo.mp4` (no number: rename to `samplevideo<N>.mp4`), `samplevideo.mp4100`, `samplevideo0.mp4`,
   `samplevideo07.mp4` (leading zero: rename to `samplevideo7.mp4`), `samplevideo101.mp4` (over the limit of **100**),
   `samplevideo2.MP4` / `Samplevideo3.mp4` (wrong case), `samplevideo5.mp4.mp4`, `samplevideo 4.mp4`, `.mov` files,
-  any other name, and all `*_clip.*` files.
+  any other name, and loose `*_clip.*` files. The output subfolders `samplevideo<N>/` are not inputs and are skipped silently.
   For an ignored file that looks like an original or a typo, tell the user the name to rename it to.
 - Build the list with this exact script (don't hand-pick files):
   ```bash
   cd "<project>/originalvideo"
   for f in *; do
     if [[ "$f" =~ ^samplevideo([1-9][0-9]?|100)\.mp4$ ]]; then echo "IN ${BASH_REMATCH[1]} $f"
-    elif [[ ! "$f" =~ ^samplevideo([1-9][0-9]?|100)?_clip\.(mp4|mlt)$ ]]; then echo "IGNORED - $f"; fi
+    elif [[ -d "$f" && "$f" =~ ^samplevideo([1-9][0-9]?|100)$ ]]; then :   # output subfolder
+    else echo "IGNORED - $f"; fi
   done | sort -k2,2n
   ```
 - Gaps are fine (e.g. 1, 2, 5): process what exists.
 - Order: **numeric**, starting from 1 (1, 2, 3 … 9, 10, 11 … 100), not alphabetical (never 1, 10, 100, 2).
 - Optional argument: a single `N` or a range `A-B`: only process numbers in that range.
 - **Names come from N only:** input `samplevideo<N>.mp4` → `<name>` = `samplevideo<N>_clip` → outputs
-  `samplevideo<N>_clip.mp4` + `samplevideo<N>_clip.mlt`, saved next to the original in `originalvideo/`
-  (e.g. `samplevideo100.mp4` → `samplevideo100_clip.mp4`).
+  `samplevideo<N>_clip.mp4` + `samplevideo<N>_clip.mlt`, saved in **the clip's own subfolder `originalvideo/samplevideo<N>/`**
+  (e.g. `samplevideo100.mp4` → `originalvideo/samplevideo100/samplevideo100_clip.mp4`). The original stays in `originalvideo/`
+  itself. Create the subfolder if it doesn't exist; it holds only that clip's 2 output files.
   Before each video, print `N=<N>: <input> → <name>.mp4 + <name>.mlt` and check that the input file name is exactly
   `samplevideo<N>.mp4` for that same N.
-- **Resume / skip:** by default, skip a video whose `samplevideo<N>_clip.mp4` **and** `samplevideo<N>_clip.mlt` both already
+- **Resume / skip:** by default, skip a video whose `samplevideo<N>/samplevideo<N>_clip.mp4` **and** `samplevideo<N>/samplevideo<N>_clip.mlt` both already
   exist (so an interrupted run can be started again and continues where it stopped). With `--redo`, re-make them
   (delete the old pair first, see step 3). A half-finished pair (only one of the two files) is always re-made.
 - No start/end: the whole original is used. Each clip has **the same length** as its original.
@@ -55,15 +57,15 @@ Examples: `/create-clips` (every samplevideo not done yet), `/create-clips 7` (o
   (`wslpath -u` / `wslpath -m`).
 
 ## 3. For each video, in numeric order
-1. `<name>` = `samplevideo<N>_clip`. If `--redo` (or a half-finished pair), delete only `originalvideo/<name>.mp4` / `.mlt`
+1. `<name>` = `samplevideo<N>_clip`. If `--redo` (or a half-finished pair), delete only `originalvideo/samplevideo<N>/<name>.mp4` / `.mlt`
    (never the original video or anything else) and say which files you deleted. Fresh ones get the same names (no `_v2`).
    Delete `work/<name>/` if it exists. (Keep other clips' `work/` folders.)
 2. Run the pipeline in the CLAUDE.md order, one agent at a time, checking each step's "Produces" files before the next:
    1. `clip-creator`: original path (Windows form), `<name>`
    2. `clip-subtitler`: `work/<name>/<name>.mlt`
    3. `clip-memer`: `work/<name>/<name>.mlt` + `work/<name>/<name>.srt`
-   4. `clip-renderer`: `work/<name>/<name>.mlt`, **output folder = `originalvideo/`**
-3. Check the result: both `<name>.mp4` and `<name>.mlt` exist in `originalvideo/` with **exactly** that name (same N as the input),
+   4. `clip-renderer`: `work/<name>/<name>.mlt`, **output folder = `originalvideo/samplevideo<N>/`** (create it first)
+3. Check the result: both `<name>.mp4` and `<name>.mlt` exist in `originalvideo/samplevideo<N>/` with **exactly** that name (same N as the input),
    the .mp4 is 1080x1920 (quick `ffprobe`), and its length matches `samplevideo<N>.mp4` (same video, not a neighbour's).
    Also check that the .mlt's source `resource` path ends in `/samplevideo<N>.mp4`.
 4. Update the row in `work/_batch/progress.md` (`done`, or `FAILED at step X: reason`) and print one short progress

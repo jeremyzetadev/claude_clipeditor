@@ -54,13 +54,14 @@ Rules:
 - `/create-clips [N or A-B] [--redo]` (`.claude/commands/create-clips.md`) is **the only clip command**. It finds the
   originals in `originalvideo/` by exact name, starting from `samplevideo1.mp4` (`samplevideo1.mp4` … `samplevideo100.mp4`;
   limit 100, no leading zeros, N read by regex so 1/10/100 never mix), and processes them in numeric order, **one video at a time**,
-  each through the 4-agent pipeline above, giving `samplevideo<N>_clip.mp4` + `samplevideo<N>_clip.mlt` next to each original.
+  each through the 4-agent pipeline above, giving `samplevideo<N>_clip.mp4` + `samplevideo<N>_clip.mlt` in a subfolder per clip, `originalvideo/samplevideo<N>/`
+  (the original itself stays in `originalvideo/`).
   Other file names are ignored (rename them to `samplevideo<N>.mp4`). `/create-clips 7` makes just one; `/create-clips 5-20` a range.
   It **empties `work/` first**. It skips videos that already have both output files (so a stopped run resumes), unless `--redo`,
   which **deletes the old clip .mp4 + .mlt** first and makes fresh ones with the same names. A failed video is
   marked in `work/_batch/progress.md` and the run continues with the next one.
 
-## Output: exactly 2 files per clip (in `output/<name>/`, or next to the original when using /create-clips)
+## Output: exactly 2 files per clip (in `output/<name>/`, or in `originalvideo/samplevideo<N>/` when using /create-clips)
 - `output/<name>/<name>.mp4`: the result clip (1080x1920, H.264 + AAC 48 kHz)
 - `output/<name>/<name>.mlt`: the .mlt of that exact clip (absolute `C:/...` paths, so it opens in Shotcut)
 - Everything else (srt, sfx list, wav, preview frames) stays in `work/<name>/`.
