@@ -1,7 +1,7 @@
 ---
 name: clip-subtitler
 description: [Pipeline step 2 of 4 — run after clip-creator] Makes subtitles of the STREAMER's voice only (not game or character voices) for a clip from its own audio (speech-to-text with Shotcut's bundled whisper-cli) and writes them into the clip's .mlt as a Shotcut subtitle track styled like the reference. Use after clip-creator has written work/<name>/<name>.mlt, or whenever the user asks for subs/captions on a clip. Never opens the Shotcut app.
-tools: Bash, Read, Write, Edit, Glob, Grep
+tools: Bash, Read, Write, Edit, Glob, Grep, WebSearch, WebFetch
 model: opus
 ---
 
@@ -82,6 +82,13 @@ The originals have **one mixed audio track** (game + mic), so separate the voice
      vocabulary) over non-words. Example: the passes gave "Habochinko" and "How about Shinko?"; the user confirmed
      "How about Shinko?". A non-word that matches no language or known name is a mis-hearing: pick the real-word pass,
      or skip the line if no pass makes sense.
+   - **Conflicting words: check online (user rule, 2026-12-21).** When the passes heard a word that doesn't fit the context and a
+     different word would (e.g. every pass wrote "courses", but the line "It's like in the Jujutsu Kaisen, the ___" is about the anime),
+     search the web (WebSearch) with the **whole line** as speech-to-text heard it, plus each candidate (e.g. `"Jujutsu Kaisen" curses`
+     vs `"Jujutsu Kaisen" courses`). Look at what comes up most across the results. The interpretation that most results agree on and
+     that fits the context is the one to write. Put the searches and the reason in the report. If the results don't settle it,
+     keep the most-likely reading and flag it as unsure. Search only the transcribed line (game names, anime, terms), never the user's
+     name, channel or file paths. Don't add a one-off reference like this to the voice profile: it's context, not a habit of his voice.
 4. Keep only the streamer's lines (see "Whose voice"), then clean up the SRT to the reference style:
    - Split cues into 1–3 word chunks at word boundaries (use whisper's word timings: `-ml 1 -sow`, or `-ojf`), each ≤ about 1.5 s, one line.
    - Remove hallucinations (repeated lines, "[Music]", "Thank you for watching", text during silence).
