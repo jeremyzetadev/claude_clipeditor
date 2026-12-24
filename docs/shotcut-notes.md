@@ -48,6 +48,9 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
 - 2026-12-19: melt also prints `[mp3 @ ...] Estimating duration from bitrate, this may be inaccurate` for each mp3 chain on V3.
   Harmless: in samplevideo_clip (5 mp3 sounds) the audio render was full length (21.320 s) and each sound started and ended
   within 40 ms of its playlist position (checked on the sound-only difference track). Keep chain `length` from ffprobe, snapped down to 40 ms. (Found by clip-memer.)
+- 2026-12-24: The Output limiter (-9 dBFS) lowers the loudness of peaky meme sounds, so they come out below the computed `level`
+  (samplevideo1_clip: aimed at about -14.7 LUFS, rendered at -17.7 to -23.3). About 4 dB more gain only added 0.4 to 1.8 dB.
+  Set the gain by comparing the rendered mix with the same render without V3; quiet, fast-decaying sounds need more gain than the formula. (Found by clip-memer.)
 - Expected, not a problem: when Shotcut re-saves a file it adds or reorders properties (`meta.*`, `shotcut:hash`,
   `shotcut:projectAudioChannels`...). Only structural differences (tracks, filters, rects, in/out, text) matter.
 

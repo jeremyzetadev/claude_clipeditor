@@ -141,6 +141,23 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
 - "Inquisitor" again (same clip, 14.7-15.4 s): whisper also wrote "infestor" (whole clip, mix) and "his own riches" (stem window).
 - "game!" (new samplevideo18, 2026-12-24, 5.24-5.46 s, right after the boss's last hit, black screen): **likely, unconfirmed.** One 0.2 s syllable. The plain mix gave "Game." on 4 of 6 en/tl passes, the others "Sting!" / "Okay.";
   the stem gave "Dang" / "Gah!" / "Kaya..." / "Okay." / "I can't."; `auto` gave Vietnamese and Portuguese junk. Chosen because it fits the win ("game!" = game over).
+- "school uniform?" (samplevideo1 of the second batch, 2026-12-24, 3.08-4.04 s, pitch rising like a question): identical on all 9 passes that heard speech (whole clip and window, mix and stem, en/tl/auto).
+- "yes, the student one" (samplevideo3 of the second batch, 2026-12-24, 1.46-2.78 s, about a student outfit): identical on all 10 passes (whole clip and window, mix and stem).
+- "can he... can he spin?" (samplevideo4 of the second batch, 2026-12-24, 8.64-9.05 s and 10.80-11.46 s, posing a male character in photo mode): **"he" is well supported** (9 of 12 passes that covered the full question;
+  3 `tl` passes wrote "we"). The first "can he" alone in a 1.5 s cut came out as "You can..." (en) / "Ikinig." (tl): include the full question in the window.
+
+- "shot!" (samplevideo5 of the second batch, 2026-12-24, 5.24-5.54 s, as he presses the photo-mode shutter after "alright!"): **likely, unconfirmed.** Two quick syllables; "shot" on the 7 passes that heard it with "alright", but the
+  lead word differed ("that's a" / "let's get the" / "get the" / "the"), so only "shot!" is shown. Cut on its own it became "That's that." / "Ta-shot" / "Bye, chat."; the spectrogram shows a clear "sh".
+- "oh, you could have the other pose" (same clip, 10.24-12.72 s, just after the photo-mode character changed pose): "the other" is solid, "could have" well supported. **"pose" is likely** (whisper: "pose" 2, "post" 7, "foes" 4+); chosen from the scene.
+  "you" had the most passes ("you" 3, "we" 2, "he" 1).
+
+- "hey, who's this girl?" (samplevideo6 of the second batch, 2026-12-24, 1.76-3.0 s, first look at a new character): **"who's this girl" is likely, unconfirmed** (both `en` passes of the 1.6-3.1 window, mix and stem; `tl` / `auto` garbled it as
+  "Eh, mas nisigal" / "nasagaling", which has the same sounds). The lead word was "Hey" (1), "Okay" (2) or "Eh" (3); "hey" was chosen because there is no "k" gap in the sound.
+- "she's a cool design" (same clip, 4.96-6.25 s): "cool design" on every pass; "she's a" on 3 `en` passes ("Ito, cool design" in `tl`). There is a loud syllable before "cool", so it could be "she's got a cool design" (no pass wrote it).
+- "like a little princess" (same clip, 9.6-10.85 s): identical on all 6 window passes.
+
+- "oh, it's a comic style!" (samplevideo7 of the second batch, 2026-12-24, 7.20-8.40 s, a drawn 2D band cutscene): "oh, it's a ... style" is solid. **"comic" is likely, unconfirmed**: 3 of 4 whole-clip passes wrote it (the other "god");
+  every shorter cut gave "gun style" (5) or "gum style" (7), which don't fit the scene. The spectrogram supports "comic": a breathy "k" release at 7.65 s, a closed "m", then a click (final "k") just before the "s".
 
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
@@ -160,6 +177,9 @@ These sounds keep coming out as nonsense. When the user tells you what he really
   "Sintano, Magdalena" / "Sintano, Magdal" (stem), "Fintano, magiging talagang" (mix, tl), "Sinti Anong, my good friend" / "Cindano Magital" (whole clip). Two web searches found no match. Left out; ask the user.
 - New samplevideo18 (2026-12-24) 6.60-7.20 s: a faint centred sound (-28 to -40 dB, gap up to 40 dB), mouth closed until about 7.2 s, then parted to 7.5 s. "I don't know." on the `en` window (mix and stem), "Thank you for watching!" (tl),
   nothing on the whole-clip passes. Could be a mumble or a game sound. Left out; ask the user.
+
+- Samplevideo5 of the second batch (2026-12-24) 13.90-14.28 s and 16.24-16.44 s: two soft low "huh" / "hm" sounds (-28 to -32 dB, gap 22-27 dB; "Huh." on every window pass), mouth almost closed. Could be him or the
+  photo-mode character's voice. Left out; ask the user.
 
 ## Learning log (one line per clip: what worked, what was missed, what the user corrected)
 - 2026-12-19 samplevideo: 4 cues kept. The first ~5 words were missed (under music, plus "Habochinko"). Fixes: window
@@ -247,6 +267,35 @@ These sounds keep coming out as nonsense. When the user tells you what he really
 - 2026-12-24 samplevideo18 (new video under the same file name: Fallen Inquisitor fight, then the sunrise cutscene, 23.68 s): 2 cues (game! / oh!), 5.24-23.64 s. No hook cue: mouth closed and only a combat voice in the first 2 s.
   "oh!" (23.42 s to the end) is cut off by the end of the video; the stem's whole-clip "Oh, please." was invented. Dropped as game VO: "Rest. I'll take over." (0-1.4 s, mouth closed) and "The sunrise in Hethereau, what a sight to behold!"
   (19.8-21.8 s, matches the on-screen subtitle; whisper heard "is beautiful"). His -10 to -17 dB at the peaks, VO -27 to -42 dB; the VO's gap (up to 45 dB) was as wide as his, so gap alone did not separate them here.
+- 2026-12-24 samplevideo1, **second batch** (new video under the same file name: clothes-shop cutscene, school uniform, then buried in clothes, 19.28 s): 3 cues (school / uniform? / *laughs*), 3.08-18.88 s. No hook cue: only faint character
+  sounds in the first 2 s. The laugh (a "pfft" snort at 16.88-17.14, breathy bursts at 18.34-18.50 and 18.66-18.76) is **likely, unconfirmed**: the mix window gave "Pfft! Heh heh!" (en + tl), the stem only junk
+  ("PLEASE SUBSCRIBE..."), whole-clip `en` tagged coughs and laughs all over the clip. The snort's mid/side gap **above 1.5 kHz** was 60-88 dB, like his "s" in "school", though the full-band gap was only 17-22 dB under loud music:
+  check the gap per frequency band when music hides a breathy sound. Dropped as game voice: "Ta-da!" (4.3-5.0 s, pitch about 390 Hz, -30 dB, mouth closing to a smile) and wordless character sounds (0.2-0.4, 1.2, 6-11.7, 19.0-19.24 s).
+  His mouth was open at 1.7-2.1 s with no audible speech. His speech: -10 to -26 dB, gap 36-56 dB.
+- 2026-12-24 samplevideo2, **second batch** (new video under the same file name: clothes-shop outfit cutscene, three girls in school-style outfits, 14.16 s): 14 cues (oh okay / that's the / that's the / outfit / you get / now /
+  they have / like school / outfit / okay / I think it's / always / the same / outfit), 3.24-14.12 s. Plain English, clear and loud; mix and stem agreed, except the final "same outfit" (6 passes), which the stem window alone heard as "same all of it" (en) / "same old thing" (tl). No hook cue: he is silent until 3.24 s, though his mouth hangs open
+  0-3 s (open mouth alone is not proof of speech). He **restarts phrases** ("that's the... that's the outfit"): most passes collapse the repeat into one, so check the loudness bursts for it. "now" (8.04-8.65 s, soft) is
+  **likely, unconfirmed** (5 passes wrote it, 4 of them on the stem; the others skipped it). Tight cuts garbled clear words again ("It's there, it's there", "Yeah, that would be nice"). Dropped as game voice: a character's "mm" (0.1-0.5 s, pitch about 480 Hz,
+  -36 dB, gap 8-16 dB; whisper "Mmm." / "Eek!"). His speech: -8 to -30 dB, gap 17-49 dB.
+- 2026-12-24 samplevideo3, **second batch** (new video under the same file name: male character walks out in a student uniform, 10.2 s): 3 cues (yes, / the student / one), 1.40-3.00 s; "yes," is the hook. Mix and stem agreed.
+  Dropped as game voice: wordless throat-clearing at 6.5-8.1 s ("Uh, ahem." / "Uh, uh, uh"), just as the character raises his fist to his mouth; -26 to -43 dB vs his -18 to -28 dB. One burst had a 31 dB gap, so gap alone
+  did not separate it. His mouth hung open and still from about 5.3 s to the end with no speech of his.
+- 2026-12-24 samplevideo4, **second batch** (new video under the same file name: photo mode with a boy in a blue school blazer, 17.48 s): 6 cues (where's the / camera? / can he... / can he spin? / alright! / okay), 2.40-17.44 s. No hook cue:
+  no voice before 2.4 s, though his mouth moves from about 0.25 s. No game voice lines or laughs found. He **restarts phrases** again ("can he... can he spin?"); 4 passes collapsed the repeat. Plain English; Demucs gave the same
+  words and was near silent between his lines, so it was the quickest way to find the windows. His speech: -13 to -31 dB, gap 20-50 dB. "can he spin?" (12 characters) fits the safe zone (right edge about x 903).
+
+- 2026-12-24 samplevideo5, **second batch** (new video under the same file name: group photo mode, 18.64 s): 7 cues (alright! / shot! / oh, / you could / have the / other / pose!), 3.68-13.00 s. No hook cue: no voice before 3.7 s, though his
+  mouth hangs open 1.5-2.3 s. No clear laugh or voiced game dialogue. The loud peak (-8 dB) is the stretched "oh". Whole-clip `tl` / `auto` on the mix gave only "Thank you for watching!", so one junk whole-clip pass doesn't mean silence.
+  Demucs was near silent between lines (good for windows and edges); its `tl` / `auto` passes garbled "you could have" into "hindi daw". His speech: -10 to -26 dB, gap 17-44 dB.
+
+- 2026-12-24 samplevideo6, **second batch** (new video under the same file name: Klingsna's chocolate dialogue, 13.36 s): 8 cues (hey, / who's this / girl? / she's a / cool design / like a / little / princess), 1.76-11.20 s; "hey," is the hook.
+  Dropped as game VO, matching the dialogue box: Klingsna 0.7-6.8 s and 7.4 s to the end, running under his voice; -32 to -45 dB, gap 10-33 dB, vs his -12 to -30 dB, gap 28-60+ dB. All 4 whole-clip passes returned **only the VO** and none of his
+  three lines, so a clean whole-clip transcript of game dialogue doesn't mean he is silent: find his loudness jumps (15-20 dB) and cut tight to them. A wider window (1.2-3.3 s) let the VO change the ending ("what's this guy doing?").
+  Mix and stem agreed on the main words.
+
+- 2026-12-24 samplevideo7, **second batch** (new video under the same file name: band cutscene with guitars and drums, 24.52 s): 8 cues (okay, / event! / oh, it's a / comic style! / so what / will they / play / this time?), 0.12-16.80 s; "okay," is the hook.
+  No singing, game voice or laugh found: the stem is near silent outside his three lines (0.12-1.0, 7.2-8.4, 14.36-16.6 s), and his mouth is closed there. The rest is instrumental music. Plain English; mix and stem agreed on lines 1 and 3.
+  His speech: -11 to -28 dB, gap 15-38 dB. For a short unclear word, the whole-clip pass can beat the tight windows. Two web searches did not settle "comic".
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler
