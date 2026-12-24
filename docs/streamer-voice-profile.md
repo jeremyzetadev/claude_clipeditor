@@ -99,6 +99,48 @@ Add names, game terms and catchphrases here, with how whisper mishears them.
 - "it's a trap!" (samplevideo2, 7.15–7.65 s, reacting to a suspicious letter in the story game): plain-mix `en` on the tight 6.8–7.9 window and `tl` on
   6.5–8.3 both gave "It's a trap."; `en` on the wider window mixed in the game VO ("They much beyond that. - Sit drop."), `auto` gave Turkish "Sıfır at.".
   Lesson: when a window starts inside game VO, cut it tight to his bursts.
+- "cinematic" (new samplevideo1, 2026-12-24, 2.04-2.50 s, cutscene start): identical on every pass (en/tl/auto).
+- "is this a teleport device?" (same clip, 11.24-12.12 s, said very fast, about 0.9 s, magic-circle cutscene): **unconfirmed, likely.** Heard by whole-clip `tl` on the mix
+  and whole-clip `en` on the Demucs stem; whole-clip `en` on the mix gave "This is a teleporter device". Tight windows garbled it: "I don't know if that's the only place in the country",
+  "Is this the end of your country?", "This is a title for the device", "sa isa talaga po ito yung paris" (tl).
+- "oh, she could become a bird" (new samplevideo3, 2026-12-24, 1.64-4.0 s, Blackbird scene): **"could" is likely, unconfirmed.** "she could become a bird" on 4 passes (whole-clip stem en + tl, stem window en,
+  mix 0-5 s en); "she became a" / "she become a" on the others; the tight mix window garbled it ("I forgot to pick up a bird", auto gave Indonesian). "bird" is solid.
+- "she's a crow" (same clip, 14.0-14.6 s): "crow" on 8 of 9 passes, "girl" once (tl, tight mix window).
+- "it's haunted" (new samplevideo4, 2026-12-24, 3.5-4.1 s): identical on every pass. He **finishes the character's unfinished line** as a joke ("This place... ugh." -> "it's haunted").
+- "it's trap!" (same clip, 14.5-14.9 s, finishing "This must be what they call..."): **"trap" is likely, unconfirmed.** Passes: "Strap!" (whole clip en + tl, mix and stem; tl windows),
+  "It's Thrat!" (en + auto, tight mix window), "Slap!" (en, stem and wide windows). The sound is a faint click, "s", a stop gap, then "tr...", with no "a" heard, so "a" was not added.
+- "they are burning someone, who's that bird?" (new samplevideo5, 2026-12-24, 0.56-2.36 s, villagers with torches, a figure at a tree): "they are burning someone" is solid.
+  **"who's that bird" is likely, unconfirmed**: 8 of 8 passes with the full sentence agree (whole clip + 0-2.9 window, mix and stem, en/tl/auto), but cuts of only the tail gave "Is that really?" (en, tl) and
+  "So that's brilliant." (en, tl), and no bird is visible on screen.
+- "Fadia" (new samplevideo6, 2026-12-24, 0.7-1.2 s, "shit, it's Fadia, right?"): a character of this story game (Neverness to Everness). **Likely, unconfirmed.** Whisper hears "Padilla" (en, stem) /
+  "Spadia" (tl, auto). Chosen because the chained woman on screen (lavender hair with gold strands, pink eyes, thin glasses) matches her published description.
+- "masochist" (same clip, 5.8-6.5 s, stretched "ma-so-kist"): **likely, unconfirmed.** No pass wrote it: "Mass of kiss-" / "Mass of his-" (en), "Masok is..." / "Masok isa" (tl, auto). Fits the grinning character in chains.
+- "Fadia" / "masochist" again (new samplevideo7, 2026-12-24, 7.88-8.36 s and 10.36-11.2 s, boss fight): **still likely, unconfirmed.** "Fadia" came out as "Adia" / "Pag-iya" / "Oh yeah" / "I need ya" / "Aduh iya",
+  "masochist" as "Massacis" / "Masakis" / "Masok is" / "mass of peace" / "Masuk, please". The spectrograms of both words closely resemble the samplevideo6 ones, so he likely says the same two words.
+- "masochist" (new samplevideo9, 2026-12-24, 14.70-15.36 s, said about Fadia): **now well supported** (not yet confirmed by the user). The tight 14.4-15.6 mix window in `en` wrote "Masochist." outright, `tl` / `auto` gave
+  "masokis" / "Masukis" / "Masok isposh", and the spectrogram matches the samplevideo6 and 7 ones. He says it "ma-so-kis(t)". "Fadia" is a real character name in this game: the samplevideo9 dialogue box shows it.
+- "Inquisitor?" (same clip, 0.82-1.50 s): clear on all whole-clip passes; the tight mix window garbled it ("Pink whisper?", "Pinky spot?"). It's the boss name on screen.
+- "NPC BOSS" (new samplevideo8, 2026-12-24, 0.40-1.25 s, said very fast, sword-vs-boss cutscene): **confirmed by the user 2026-12-24**; no pass wrote it. Whisper heard "Hindi siya pa." / "Hindi siya pa mas..." /
+  "Humpi siya pa." (tl), "I'm busy, but..." / "I don't think so." / "I don't know." (en), "C'est pas mal." (auto), and on slowed audio "Invisible" / "Invisibar" / "Invisibong" / "Ang pisipan".
+  Lesson: "N-P-C" spoken fast comes out as "...n-pi-si..." ("hindi siya", "invisi-", "-pisi-"), so try spelled-out gaming abbreviations when a fast line gives that sound.
+- "getting removed" / "it's unalive!" (new samplevideo10, 2026-12-24, 3.20-4.0 s and 5.44-6.5 s, joking on Annie's line "You're so worried about being removed"): **"unalive" is well supported**
+  ("It's unalive." on 10 of 10 passes of the 4.75-6.95 and 5.3-6.95 windows, mix and stem; the whole-clip passes shortened it to "Alive?" / "And alive."). **"getting removed" is likely, unconfirmed**: one pass wrote it
+  (3.12-6.95 window, stem, en); the others gave "Get in the room" / "Gating rin (yun)". Chosen because he repeats the dialogue's word. He **picks up a word from the dialogue box** for a joke, so check garbled words against it.
+- "she's a gossip" (new samplevideo11, 2026-12-24, 8.05-8.65 s, his comment on Abigail offering to trade secrets): identical on every pass that covers it (whole clip and windows, mix and stem, en/tl/auto).
+- "everyone's acting out!" (new samplevideo12, 2026-12-24, 9.44-10.52 s, laughing at Abigail and the girls faking fits): "everyone's" and "out" are solid. **"acting" is likely, unconfirmed**: the mix windows gave
+  "acting out" (4 passes) / "acting up" (1) / "opting out" (1); the stem and all whole-clip passes gave "opting out". Probably a Tagalog-style "akting" vowel; "acting out" is the reading that fits the scene.
+
+- "it's my duty!" (new samplevideo13, 2026-12-24, 1.76-2.50 s, joking in the hero's voice during the "Senpai" character's vow line): "It's my duty." on every whole-clip and window pass in `en`/`tl` that covered it,
+  except whole-clip `tl` on the mix, which dropped it. `auto` on the mix window translated it to Indonesian ("Itu tugas saya", same meaning).
+- "episode 4?" (new samplevideo14, 2026-12-24, 12.28-13.2 s, right after "this episode?"): identical on 6 of 6 window passes; whole-clip passes swallowed it into the game VO.
+- "favorite anime?" (same clip, 15.76-16.55 s, echoing the "Senpai" character's "This is your favorite anime."): **likely, unconfirmed.** Written by 3 mix passes (15.3-17.15 `tl`, 15.7-16.56 `en` + `auto`), and the
+  spectrogram fits; the other passes returned the game VO running under it ("We were born at the witch's house") or junk ("Babies can't work", "Pwede ba?", "May pagtanib").
+- "it's tragic" (new samplevideo15, 2026-12-24, 8.52-9.05 s, burning-crowd cutscene): identical on 6 of 6 window passes and both whole-clip `en` passes.
+- "that's her form!" (new samplevideo17, 2026-12-24, 6.96-7.76 s, witches merging in a cutscene): **"her form" is likely, unconfirmed.** 4 of 4 passes of the 5.75-8.2 window (mix and stem, en + tl) gave it; the wider windows and
+  the whole clip gave "that's helpful", a 6.68-8.2 cut gave "that's so cool". Chosen from the spectrogram ("her"-like vowel with a low third formant, then a long voiced "or" + m) and the scene.
+- "Inquisitor" again (same clip, 14.7-15.4 s): whisper also wrote "infestor" (whole clip, mix) and "his own riches" (stem window).
+- "game!" (new samplevideo18, 2026-12-24, 5.24-5.46 s, right after the boss's last hit, black screen): **likely, unconfirmed.** One 0.2 s syllable. The plain mix gave "Game." on 4 of 6 en/tl passes, the others "Sting!" / "Okay.";
+  the stem gave "Dang" / "Gah!" / "Kaya..." / "Okay." / "I can't."; `auto` gave Vietnamese and Portuguese junk. Chosen because it fits the win ("game!" = game over).
 
 ## Mis-hearings to check (unresolved)
 These sounds keep coming out as nonsense. When the user tells you what he really said, move them to the vocabulary list.
@@ -111,6 +153,13 @@ These sounds keep coming out as nonsense. When the user tells you what he really
   "duck" / "nap" / "nak" (tight windows). Maybe "knight" (the end card at ~20 s reads "...GON KNIGHT"), but it wasn't on screen yet. Left out; the subs show "it's a" ... "dragon armor!".
 - 3rd samplevideo 9.65–10.1 s: a loud centred shout, mouth moving: "Change!" (plain mix, en/tl/auto + tight window) vs "Sheesh!" (Demucs stem, all passes).
   Left out as uncertain. If the user says which it was, note which source was right.
+- New samplevideo2 (2026-12-24) 1.52-1.98 s: his voice (mid -13 to -23 dB, lips slightly parted), one syllable. Plain mix = "Hmm." (4 of 4 window passes),
+  Demucs stem = "Truth." / "True, true." / "True." There is a 3-4 kHz noise burst at 1.52-1.65 s, then a low voiced sound to 1.98 s. Could be "hmm" or "true". Left out; ask the user.
+- New samplevideo5 (2026-12-24) 0.12-0.24 s: one very short centred sound before his line, mouth closed. One tight `en` pass gave "Hm?", every wider pass ignored it. Left out.
+- New samplevideo15 (2026-12-24) about 2.95-3.95 s: "That's what happened in ___" (burning-tree / witch cutscene). The start is solid; the ending is probably a name or title and is unresolved:
+  "Sintano, Magdalena" / "Sintano, Magdal" (stem), "Fintano, magiging talagang" (mix, tl), "Sinti Anong, my good friend" / "Cindano Magital" (whole clip). Two web searches found no match. Left out; ask the user.
+- New samplevideo18 (2026-12-24) 6.60-7.20 s: a faint centred sound (-28 to -40 dB, gap up to 40 dB), mouth closed until about 7.2 s, then parted to 7.5 s. "I don't know." on the `en` window (mix and stem), "Thank you for watching!" (tl),
+  nothing on the whole-clip passes. Could be a mumble or a game sound. Left out; ask the user.
 
 ## Learning log (one line per clip: what worked, what was missed, what the user corrected)
 - 2026-12-19 samplevideo: 4 cues kept. The first ~5 words were missed (under music, plus "Habochinko"). Fixes: window
@@ -138,6 +187,66 @@ These sounds keep coming out as nonsense. When the user tells you what he really
   what's known as an Oracle Stone."): dialogue box word for word, mouth closed, mid -41 to -47 dB, gap 15–28 dB. His line was -28 to -32 dB mid with a 30–35 dB gap,
   so in this game loudness + gap did separate them. The whole-clip `en` pass alone gave both lines correctly; one window (16.2–19.52) en + tl confirmed. tl added
   a leading "Hmm" (mouth still closed at 16.8): left out. No hook in the first 2 s. +16 dB WAV boost, no Demucs.
+- 2026-12-24 samplevideo1 (new video under the same file name: witch cutscene, 12.96 s): 4 cues (cinematic! / is this a / teleport / device?). For a very fast line, the short windows
+  were worse than the **whole-clip** passes, so run whole-clip `en` + `tl` on mix and stem as candidates and check them against the scene and the syllable bursts. Demucs helped a little (its whole-clip
+  `en` pass agreed with `tl` on the mix). Dropped: gasp/effort sounds at 3.7-4.0 and 6.3-7.0 s (mouth closed). His speech: -16 to -20 dB, gap 15-37 dB. No speech before 2.0 s. No WAV boost needed.
+- 2026-12-24 samplevideo2 (new video under the same file name: chain/magic-circle cutscene, 13.24 s): 2 cues (oh, it's a / pact!), 10.52-12.00 s. No game VO found in the passes.
+  The last word is **unconfirmed**: passes gave "bat" (en, mix + one stem window), "pack" (en, stem), "sapat" / "isa pa" (tl); no pass wrote "pact". Chosen from the scene (chains binding two hands),
+  the unvoiced gap before the word (p, not b) and a second release at 11.32 s. Web searches did not settle it. Lip-sync lagged his audio by about 0.15-0.2 s. The 1.52 s syllable was left out, so there is no hook cue.
+- 2026-12-24 samplevideo3 (new video under the same file name: Blackbird lands and turns into a woman, 16.44 s): 6 cues (oh, / she could / become a / bird / she's a / crow), 1.64-14.96 s; "oh," is the hook.
+  Dropped as game VO: "I'm here, Appraiser." (0-0.9 s) and "Sorry about that. Once I stepped out of the house..." (13.0-13.7, 14.9-16.0 s): dialogue box word for word, mouth closed, -33 to -40 dB vs his -14 to -25 dB.
+  Demucs **helped**: the stem gave the same line on whole clip and window where the mix window garbled. A 1.9 s cut ending mid-sentence was useless in all 3 languages: keep the full sentence in the window.
+  Lip-sync lagged his audio by about 0.1-0.2 s. Web search did not help with "crow"/"girl".
+- 2026-12-24 samplevideo4 (new video under the same file name: Blackbird headache scene, 16.6 s): 3 cues (it's / haunted / it's trap!), 3.40-15.12 s. Dropped as game VO, all matching the dialogue
+  box with his mouth closed: "I got a headache. This place... ugh" (0.2-2.7 s), "Is it bad? You can lean on me for a bit." ("Senpai" character, about 6.5-9.9 s), "I knew it. This must be what they call..." (10.4-13.6 s).
+  Loudness and gap separated them clearly: him -12 to -28 dB, gap 22-41 dB; VO -32 to -41 dB, gap 8-21 dB. No line from him in the first 2 s, so no hook cue. Demucs gave no better words. Web search did not settle "trap".
+- 2026-12-24 samplevideo5 (new video under the same file name: torch crowd / burning cutscene, 11.16 s): 5 cues (they are / burning / someone / who's that / bird?), 0.56-2.80 s; "they are" is the hook.
+  No game VO words found; 2.4-11.16 s is music/effects with his mouth closed (no words on any pass, "♪ ♪" on the 6.8-11.15 window). His speech: -15 to -22 dB, gap 30-60 dB. Demucs gave the same words as the mix;
+  its 20 ms loudness placed the chunks. Cuts of 1 s or less garbled the end of the sentence again: keep the full sentence. Web searches did not settle "bird".
+- 2026-12-24 samplevideo6 (new video under the same file name: Fadia in chains, 7.08 s): 5 cues (shit, / it's Fadia, / right? / *laughs* / masochist!), 0.08-6.80 s; "shit," is the hook (heard by the 3 whole-clip mix passes,
+  dropped by the stem and the 0-2.0 window). His laugh at 4.04-5.12 s is four regular breathy bursts with the mouth open and eyes shut; short windows misread it as "What's that?" / "What the...", so look at the spectrogram
+  before trusting words there. Dropped: the character's soft gasps (2.7-4.0 s and 6.7-7.0 s, about -29 dB vs his -8 to -20 dB, mouth closed). Demucs gave no better words but a clean spectrogram for chunk edges.
+  When every pass gives a near-word, say it aloud and check the game's character names.
+- 2026-12-24 samplevideo7 (new video under the same file name: Inquisitor boss fight, 15.76 s): 3 cues (Inquisitor? / Fadia / masochist!), 0.80-11.28 s; "Inquisitor?" is the hook. His speech: -11 to -22 dB, gap 19-30 dB.
+  Dropped: the boss's voiced line (about 2.4-7 s, "...the Devil's work", matches the dialogue box, -20 to -28 dB, gap 8-22 dB) and combat shouts after 11.2 s ("Let me teach you.", mouth closed). His mouth hangs open
+  6.5-7.6 s with no audible speech, so an open mouth alone isn't speech. The whole-clip stem pass looped ("He's in the bush."). Comparing a word's spectrogram with an earlier clip's helped with garbled repeat words.
+- 2026-12-24 samplevideo8 (new video under the same file name: sword-vs-boss cutscene, 16.6 s): 1 cue (NPC BOSS), 0.40-1.60 s, the hook. His only line (0.40-1.25 s) stayed unresolved after about 20 passes; the user supplied the words (see the vocabulary).
+  1.3-16.6 s: mouth closed, music, effects and wordless game combat shouts (about 2.6, 7.7, 10.3, 13.0 s). Demucs gave a clean stem but no better words. Slowing the audio (`atempo` 0.65-0.85) changed the
+  wording each time instead of settling it, so don't treat a slowed pass as proof.
+- 2026-12-24 samplevideo9 (new video under the same file name: Fadia dialogue scene, 16.52 s): 2 cues (*laughs* / masochist!), 12.08-15.60 s. No hook cue: his mouth is closed and only game VO plays until 11.5 s.
+  Dropped as game VO, matching the dialogue box: Fadia 0-7.3 s, "Senpai" character 8.0-11.1 s and 11.6-16.5 s (-31 to -40 dB; his -10 to -29 dB). The last VO line runs under his voice, so windows there return the VO
+  instead of him: cut tight to his bursts. The laugh (12.10, 12.36 breathy, then 13.12-13.66 "ha" bursts falling in pitch, mouth open, eyes narrowing) is **likely, unconfirmed**: passes invented different words for it
+  ("Habi-gita", "I'll be good", "I'll make it"). Demucs gave no better words but clean loudness for the edges.
+- 2026-12-24 samplevideo10 (new video under the same file name: Annie dialogue scene, 7.24 s): 5 cues (getting / removed / *laughs* / it's / unalive!), 3.20-6.60 s. No hook cue: mouth closed and only game VO in the first 2 s.
+  Dropped as game VO: Annie's line (0-1.35 s and 2.25 to about 4.45 s, running under his voice) and the start of the next character's line (6.95 s on): -30 to -40 dB vs his -9 to -20 dB. The laugh (4.44-5.08 s: a quick double burst,
+  then a breath, smirk then open mouth) is **likely, unconfirmed**: no pass tagged it, and that window alone gave only junk. A window starting in the pause between his two phrases fixed the second one.
+- 2026-12-24 samplevideo11 (new video under the same file name: Abigail trades secrets, 10.84 s): 2 cues (she's a / gossip), 8.00-9.04 s. No hook cue: mouth closed and only game VO in the first 2 s.
+  Dropped as game VO, matching the dialogue box: "Senpai" character 0-0.7 s and 8.9 s on, Abigail's giggle and line 1.0-4.8 s (her "(*Giggles*)" is hers, not a `*laughs*` cue), Blackbird 4.9-7.9 s; -30 to -40 dB, gap 15-24 dB,
+  vs his -13 to -27 dB, gap 30-65 dB. His mouth also opened at 6.4-7.2 s (only a 0.1 s mic pop at 6.6 s) and 10.0-10.8 s (no audible speech of his). Demucs gave the same words as the mix.
+  Whole-clip passes blended two game lines ("If you tell the appraiser") where the dialogue was skipped.
+- 2026-12-24 samplevideo12 (new video under the same file name: Abigail and the girls scream "Save me!", 12.4 s): 3 cues (*laughs* / everyone's / acting out!), 8.12-10.76 s. No hook cue: only game VO in the first 2 s.
+  Dropped as game VO, matching the dialogue box: Victor (about 1.2-2.8 s), Abigail (3.6-5.4 s), Girls (5.9 s on); -31 to -41 dB, gap 5-15 dB, vs his -13 to -29 dB, gap 16-38 dB. His mouth hung open and still 1.4-7.4 s
+  with no speech of his. The laugh (breath at 8.15, bursts at 8.74, 8.96, 9.26 s, smiling) was tagged "*laughter*" / "hihihi" on the 7.6-9.4 window; whole-clip passes ignored it. Demucs was worse on the disputed word.
+  Web search did not settle "acting"/"opting".
+
+- 2026-12-24 samplevideo13 (new video under the same file name: "Senpai" character's vow about Blackbird, 6.84 s): 2 cues (it's my / duty!), 1.76-2.84 s; "it's my" is the hook. He speaks in the pause between two game lines.
+  Dropped as game VO, matching the dialogue box with his mouth closed: "I'd keep Blackbird safe" (0-1.4 s), "I'm not leaving until the commission is complete" (2.64-4.5 s), "I have to bring Blackbird home" (5.0-6.5 s);
+  about -31 to -40 dB, gap 8-19 dB, vs his -16 to -25 dB, gap 17-29 dB. His line isn't in the dialogue box, so a phrase in character style can still be his: check box, mouth and loudness. Demucs gave the same words.
+- 2026-12-24 samplevideo14 (new video under the same file name: Merula and the crystal-ball anime, 18.24 s): 5 cues (this / episode? / episode 4? / favorite / anime?), 11.40-17.00 s. No hook cue: mouth closed and only game VO until 11 s.
+  Dropped as game VO, matching the dialogue box: Merula (0-3 s, 4.9-11.1 s) and the "Senpai" character (13.4-15.1 s and about 15.9 s on); -32 to -40 dB, gap 7-20 dB, vs his -11 to -28 dB, gap 18-37 dB.
+  He **echoes the dialogue's words as a question**, so his line can match the box: loudness and mouth decide. His mouth hung open 14-15.6 s and 17-18.2 s with no speech of his. Demucs was worse on the VO-overlapped line.
+- 2026-12-24 samplevideo15 (new video under the same file name: burning crowd, a bird turns into a witch, 24.76 s): 3 cues (that's what / happened / it's tragic), 2.00-9.40 s. No hook cue: his first sound is at about 2.0 s.
+  Dropped as game VO, matching the on-screen subtitle: the witch's "I will help you... quell all the madness." (18.0-20.2 s and 22.7-23.9 s). His mouth hung open and still 17.6-19.2 s (head tilted down), so lip-sync misled there;
+  **pitch** helped: his lines run about 125-180 Hz, hers mostly 160-245 Hz, and hers were about 10 dB quieter. Whole-clip `tl` returned only the game line. Cutting just the unclear tail garbled it further.
+- 2026-12-24 samplevideo16 (new video under the same file name: witch / burning-tree cutscene, 10.44 s): **0 cues, he doesn't speak or laugh.** Dropped as game VO, all matching the on-screen subtitle with his mouth closed:
+  "(I will use my way to) make our wish come true" (0-1.4 s), "and end our pain" (2.4-3.7 s), "Merula," (9.0-9.6 s; whisper wrote "Barola" / "Gorilla" / "The ruler" / "Urola"). -25 to -36 dB, gap 8-21 dB, pitch about 165-260 Hz
+  (above his usual 125-180 Hz). The Demucs stem was near silent everywhere else, which quickly confirmed there was no line of his.
+- 2026-12-24 samplevideo17 (new video under the same file name: unburning-witches cutscene, 16.72 s): 9 cues (or did they / combine? / oh, they / combine! / oh, that's / her form! / okay, we / fight the / Inquisitor!), 1.48-15.80 s;
+  "or did they" is the hook. The lead word is "or" (stem and whole-clip passes) or "Oh" (mix window). Dropped as game VO: "we are" (10.56-11.3 s, matches the on-screen subtitle, mouth closed, -24 to -31 dB, gap 4-11 dB) vs his
+  -13 to -25 dB, gap 10-22 dB. Demucs was near silent between lines (good for finding windows) but garbled the last line on its own window ("He is fighting for his own riches"); the mix window and all whole-clip passes had it.
+- 2026-12-24 samplevideo18 (new video under the same file name: Fallen Inquisitor fight, then the sunrise cutscene, 23.68 s): 2 cues (game! / oh!), 5.24-23.64 s. No hook cue: mouth closed and only a combat voice in the first 2 s.
+  "oh!" (23.42 s to the end) is cut off by the end of the video; the stem's whole-clip "Oh, please." was invented. Dropped as game VO: "Rest. I'll take over." (0-1.4 s, mouth closed) and "The sunrise in Hethereau, what a sight to behold!"
+  (19.8-21.8 s, matches the on-screen subtitle; whisper heard "is beautiful"). His -10 to -17 dB at the peaks, VO -27 to -42 dB; the VO's gap (up to 45 dB) was as wide as his, so gap alone did not separate them here.
 
 ## Upgrades to catch more of his voice (ranked)
 1. **Record the mic on its own audio track** (the user will try this later; most originals now come from social media, mixed) (OBS: Settings → Output → Recording → Audio Track 2 = mic only). Then the subtitler

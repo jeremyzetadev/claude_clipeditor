@@ -1,2 +1,4 @@
 # Originals and their rendered clips change every run; keep them out of git.
 originalvideo/
+# Working files (previews, wavs, transcripts) are rebuilt every run.
+work/

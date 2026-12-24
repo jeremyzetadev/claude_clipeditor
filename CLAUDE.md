@@ -79,6 +79,7 @@ Rules:
 - Audio level: the originals are quiet, so every clip is leveled to sit around **-20 to -9 dB** on the meter: clip-creator sets a
   Gain filter on V1 (median 0.1 s peak → about -17 dBFS) and the template's Limiter on the main tractor (Output) caps the mix at -9 dBFS.
 - Meme sounds: sparing (about 1 per 3–6 s), on punchlines, **a little louder than the voice (about +1 to +3 dB) so they're pronounced**, no duplicate sounds in one clip.
+- Favorite meme sounds: **Fahhh, bua wa wa wa, YEET and Vine Boom** appear about 50% more often than the other sounds across a batch, where they fit (rule in `clip-memer`).
 - One render, at the end, from the final .mlt, giving exactly 2 output files.
 
 ## Shotcut vs our .mlt (discrepancy check)
@@ -93,10 +94,10 @@ Rules:
 ## Git (milestone commits)
 - The remote `origin` (https://github.com/jeremyzetadev/claude_shotcut_clipeditor, `main`) is a full copy of the project,
   media included (reference videos, sounds, templates), so the setup can be rebuilt if this PC is lost.
-  **Exception:** `.gitignore` excludes `originalvideo/` (originals and their rendered clips change every run, so they're not versioned).
+  **Exceptions:** `.gitignore` excludes `originalvideo/` (originals and their rendered clips) and `work/` (working files), because they change every run.
 - After every milestone or big update, use the `milestone-commit` skill (`.claude/skills/milestone-commit/SKILL.md`):
   it reviews, commits and pushes. Milestones: agent/command/skill changes, CLAUDE.md rule changes, reference/template/notes
-  changes, a verified clip render (commits the agent/profile/notes changes and `work/`; the clip itself stays local in `originalvideo/`), a verified fix.
+  changes, a verified clip render (commits the agent/profile/notes changes; the clip itself and `work/` stay local), a verified fix.
 
 ## Gotchas
 - Render with `width=1080 height=1920 sample_aspect_num=1 sample_aspect_den=1 display_aspect_num=9 display_aspect_den=16 progressive=1`.

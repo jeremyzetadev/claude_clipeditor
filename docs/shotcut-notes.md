@@ -59,3 +59,7 @@ and adds a dated entry when it finds a new one.** The user adds entries after op
   (`volume`, `level` = -17 - median 0.1 s peak) and Shotcut's Limiter (`ladspa.1913`, limit -9) on the main tractor. Tested in melt:
   samplevideo1–3 come out with a median 0.1 s peak of -17 dBFS and max -9.0 dBFS, meme sounds included. The bundled melt has
   `ladspa.1913`, so the Shotcut Limiter renders headless. Not yet checked by opening in Shotcut (the filter should show under Output).
+- 2026-12-24: When the container duration is longer than the video stream (samplevideo7: format 15.786 s from the audio, video 15.767 s,
+  last frame pts 15.750), rounding the format duration to 25 fps gives one frame too many and melt renders the last frame blank
+  (watermark on transparent). Take the clip length from the video stream: its last frame (out) must start before the video ends.
+  samplevideo7_clip: 394 frames, out 00:00:15.720. (Found by clip-creator.)

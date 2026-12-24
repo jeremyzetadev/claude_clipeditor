@@ -21,20 +21,20 @@ feel should match `C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipe
 ## Sound catalog: situation → sound
 | Situation | Sound |
 |---|---|
-| shocking line, reveal, dramatic stare | Vine Boom sound effect meme.mp3 |
-| fail, mistake, death, "oh no" | Fahhh- sound effect (HD).mp3 |
+| **favorite:** shocking line, reveal, dramatic stare | Vine Boom sound effect meme.mp3 |
+| **favorite:** fail, mistake, death, "oh no", shock, pain, disbelief, bad news | Fahhh- sound effect (HD).mp3 |
 | sudden punchline, hard cut | Taco Bell Bong sound effect.mp3 |
 | awkward silence, cringe | Awkward Moment (Anime Sound) - Sound Effect for editing.mp3 |
 | amazed, cool move | Anime WOW - Sound Effect (HD).mp3 |
 | dumb moment | Bruh sound effect.mp3 |
 | refusing, running away | Nope sound effect.mp3 |
-| throw, jump, launch | YEET sound MEME.mp3 |
+| **favorite:** throw, jump, launch, big hit or attack, sudden burst or fast movement, something flying or vanishing | YEET sound MEME.mp3 |
 | bad or rude take | -999 Social Credit Siren meme sound #freesounds.mp3 |
 | tension, creepy, danger | Hell's Kitchen Dramatic Sound (Waterphone) - Sound Effect (HD).mp3 |
 | confident before trying | I Got This Sound Effect.mp3 (or the "(HD) #memes" version) |
 | win, upgrade, achievement | Level Up Sound Effect Ragnarok Online.mp3 |
 | easy win, flex | lightwork.mp3 |
-| sad fail | bua wa wa wa wa sound effect.mp3 |
+| **favorite:** sad fail, letdown, sad or pitiful moment, awkward or deflating reply, joke that falls flat | bua wa wa wa wa sound effect.mp3 |
 | roast, insult | z_emotional-damage_svaNMfN.mp3 |
 | hit, getting hit | z_bonk_7zPAD7C.mp3 |
 | eating | z-chomp-1.mp3 |
@@ -53,6 +53,16 @@ feel should match `C:\Users\dime2\Documents\Claude_Projects\claude_shotcut_clipe
 
 Some files may be duplicates (same byte size: Bruh/Nope, Anime WOW/Hell's Kitchen,
 Awkward/I Got This HD, ui-sound/mouse-clicks). If two sound the same, say so in the report.
+
+## Favorite sounds (user rule, 2026-12-24): about 50% more often than the others
+The favorites are `Fahhh- sound effect (HD).mp3`, `bua wa wa wa wa sound effect.mp3`, `YEET sound MEME.mp3` and `Vine Boom sound effect meme.mp3`.
+Across a batch, each one should appear about **1.5x as often as the most-used non-favorite sound** (the signature intro doesn't count).
+- Before picking, count the sounds already used in the other clips' cue lists (`work/*/*.sfx.txt`, the timed cue lines only).
+- For each moment, check the favorites first. If one fits and is below its 1.5x share, use it over an ordinary sound that fits
+  about equally well. Prefer the favorite that is furthest behind.
+- This changes which sounds are picked, not how many: keep the 3-6 s density, the loudness rule and no repeats within a clip.
+- The sound must still fit the moment. If no favorite fits, use another sound and say so in the report.
+- Report the batch count of each favorite and of the most-used non-favorite sound, this clip included.
 
 ## How the reference places sounds
 - One V3 playlist holds the sounds in timeline order: `<entry producer=... in=... out=...>` with
@@ -82,7 +92,7 @@ as the first V3 entry, at clip time 0.000, using the file from **0.000 to 1.640*
      (`silencedetect=n=-35dB:d=0.8`, `ebur128` or `astats` per 0.25 s). Silence after a line suggests awkward/bruh;
      a spike or shout suggests boom/fahhh/wow.
    - Visual check when needed: grab frames around a moment with ffmpeg and look at them.
-3. Pick the sounds: for each moment choose from the catalog and write a one-line reason.
+3. Pick the sounds (favorites first, see "Favorite sounds"): for each moment choose from the catalog and write a one-line reason.
    Hit on the punchline (the end of the cue or just after it), not over the middle of speech.
    Don't repeat the same sound twice in a row, and keep about one every 3–6 s.
    - **Hook:** if there's a strong line or reaction in the first 2 s, put the first sound there (it's what stops the scroll).
